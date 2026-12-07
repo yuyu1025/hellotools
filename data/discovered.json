@@ -1,4 +1,54 @@
 {
+  "0xdeadf1sh/AssemblyForNeovim": {
+    "full_name": "0xdeadf1sh/AssemblyForNeovim",
+    "name": "AssemblyForNeovim",
+    "url": "https://github.com/0xdeadf1sh/AssemblyForNeovim",
+    "source": "show-hn",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50453229",
+    "description": "",
+    "descriptionEn": "Small lua script that shows inline assembly in neovim (x64, aarch64) for C, C++, and Rust.",
+    "firstSeen": "2026-11-11"
+  },
+  "adrbn/bo2-mac": {
+    "full_name": "adrbn/bo2-mac",
+    "name": "bo2-mac",
+    "url": "https://github.com/adrbn/bo2-mac",
+    "source": "show-hn",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50449891",
+    "description": "",
+    "descriptionEn": "Call of Duty: Black Ops II statically recompiled from 32-bit x86 Windows to native ARM64 macOS: Remill → LLVM IR, a hand-written Win32 runtime, Direct3D 11 drawn by Metal. No Wine, no game files.",
+    "firstSeen": "2026-11-11"
+  },
+  "AGGIB/Stroq": {
+    "full_name": "AGGIB/Stroq",
+    "name": "Stroq",
+    "url": "https://github.com/AGGIB/Stroq",
+    "source": "show-hn",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50380704",
+    "description": "",
+    "descriptionEn": "Find known secrets in your AI coding agent sessions (Claude Code, Codex, Cursor), then guard the next one with local hooks that trace risky commands to the content that dictated them. Open source, no telemetry.",
+    "firstSeen": "2026-11-05"
+  },
+  "anefzaoui/misterdownloadmanager": {
+    "full_name": "anefzaoui/misterdownloadmanager",
+    "name": "misterdownloadmanager",
+    "url": "https://github.com/anefzaoui/misterdownloadmanager",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "misterdownloadmanager: The ultimate open-source, clean-room download manager written from scratch in pure Rust for Windows, Mac, and Linux",
+    "firstSeen": "2026-12-07"
+  },
+  "anhao/ai-pose-gallery-zh": {
+    "full_name": "anhao/ai-pose-gallery-zh",
+    "name": "ai-pose-gallery-zh",
+    "url": "https://github.com/anhao/ai-pose-gallery-zh",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "中文版 AI 姿势参考图库 · 1439 组 / 2878 张图片 / 完整汉化 · 零依赖静态画廊",
+    "firstSeen": "2026-12-07"
+  },
   "anywhere-labs/dsh-desktop": {
     "full_name": "anywhere-labs/dsh-desktop",
     "name": "dsh-desktop",
@@ -8,6 +58,16 @@
     "description": "面向 DeepSeek Harness 插件生态的桌面端客户端，将桌面能力统一插件化。",
     "descriptionEn": "为 DeepSeek Harness (DSH) 插件生态打造的现代化桌面端解决方案。万物皆「插件」，桌面本身也是「插件」。",
     "firstSeen": "2026-12-07"
+  },
+  "aryamandarda/tamserve": {
+    "full_name": "aryamandarda/tamserve",
+    "name": "tamserve",
+    "url": "https://github.com/aryamandarda/tamserve",
+    "source": "show-hn",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50523377",
+    "description": "",
+    "descriptionEn": "Live, multi-camera object tracking with SAM3, SAM 2 and EdgeTAM, on one GPU or many. One model per GPU serves every camera: faster than the original code, about 4x less GPU memory, the same accuracy.",
+    "firstSeen": "2026-11-16"
   },
   "BaaRai/ARTEX": {
     "full_name": "BaaRai/ARTEX",
@@ -99,6 +159,16 @@
     "descriptionEn": "An NES CPU compiled into the weights of a stock Qwen3.5 model",
     "firstSeen": "2026-10-30"
   },
+  "deepseek-ai/dsh-superagent-prototype": {
+    "full_name": "deepseek-ai/dsh-superagent-prototype",
+    "name": "dsh-superagent-prototype",
+    "url": "https://github.com/deepseek-ai/dsh-superagent-prototype",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "Towards a More Autonomous Agent System",
+    "firstSeen": "2026-12-07"
+  },
   "devdotfast/whiteboard": {
     "full_name": "devdotfast/whiteboard",
     "name": "whiteboard",
@@ -108,6 +178,16 @@
     "description": "面向软件架构与设计思考的开源交互式白板画布。",
     "descriptionEn": "open-source canvas for thoughtful software design",
     "firstSeen": "2026-09-24"
+  },
+  "diggerhq/opencomputer": {
+    "full_name": "diggerhq/opencomputer",
+    "name": "opencomputer",
+    "url": "https://github.com/diggerhq/opencomputer",
+    "source": "show-hn",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50581403",
+    "description": "",
+    "descriptionEn": "An open-source, faster Devin alternative",
+    "firstSeen": "2026-11-20"
   },
   "drumih/turbo-fieldfare": {
     "full_name": "drumih/turbo-fieldfare",
@@ -139,6 +219,26 @@
     "descriptionEn": "Open-source Grok Bot alternative. Choose your own model and sandbox.",
     "firstSeen": "2026-12-07"
   },
+  "ersinkoc/phonebox": {
+    "full_name": "ersinkoc/phonebox",
+    "name": "phonebox",
+    "url": "https://github.com/ersinkoc/phonebox",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates for system stats, AI coding, media and automation, in 13 languages. USB or paired Wi-Fi. No cloud required.",
+    "firstSeen": "2026-12-07"
+  },
+  "finic-ai/kairos": {
+    "full_name": "finic-ai/kairos",
+    "name": "kairos",
+    "url": "https://github.com/finic-ai/kairos",
+    "source": "show-hn",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50358314",
+    "description": "",
+    "descriptionEn": "Real time event intelligence, fraud and risk decisioning for financial behavior.",
+    "firstSeen": "2026-11-03"
+  },
   "franzenzenhofer/big-arrow-on-the-screen": {
     "full_name": "franzenzenhofer/big-arrow-on-the-screen",
     "name": "big-arrow-on-the-screen",
@@ -148,6 +248,16 @@
     "description": "让 AI Agent 通过 CLI 在 macOS 屏幕上绘制穿透式箭头、标注框与提示文字。",
     "descriptionEn": "Let your AI agents paint big arrows, boxes and text on your Mac screen. One CLI, click-through, gone by itself. Skill for Claude Code and Codex. MIT.",
     "firstSeen": "2026-10-09"
+  },
+  "FrigadeHQ/hob": {
+    "full_name": "FrigadeHQ/hob",
+    "name": "hob",
+    "url": "https://github.com/FrigadeHQ/hob",
+    "source": "show-hn",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50246238",
+    "description": "",
+    "descriptionEn": "An easier way to use AI on your own computer. A free, open-source alternative to Claude and ChatGPT that runs open-weight models like Gemma and gpt-oss locally on Mac, Windows and Linux. Private, and works offline.",
+    "firstSeen": "2026-10-26"
   },
   "FrigadeHQ/yogurt": {
     "full_name": "FrigadeHQ/yogurt",
@@ -189,6 +299,16 @@
     "descriptionEn": "The open-source neuro-symbolic AI agent framework.",
     "firstSeen": "2026-09-04"
   },
+  "giovantenne/nixorium": {
+    "full_name": "giovantenne/nixorium",
+    "name": "nixorium",
+    "url": "https://github.com/giovantenne/nixorium",
+    "source": "show-hn",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50746009",
+    "description": "",
+    "descriptionEn": "Manages a multi-PC NixOS lab, optimized for network installation (Netboot) with no internet access and a master PC acting as the local controller.",
+    "firstSeen": "2026-12-03"
+  },
   "gulivan/worker755": {
     "full_name": "gulivan/worker755",
     "name": "worker755",
@@ -199,6 +319,16 @@
     "descriptionEn": "A browser game where an AI manager thinks you are its subagent. Play at worker755.com",
     "firstSeen": "2026-11-22"
   },
+  "havenicec/google-qr-sms-helper": {
+    "full_name": "havenicec/google-qr-sms-helper",
+    "name": "google-qr-sms-helper",
+    "url": "https://github.com/havenicec/google-qr-sms-helper",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "Chrome Extension (MV3) to switch Google's mandatory QR code verification back to standard 6-digit SMS verification via iPad Mini profile & [3,null,4] RPC fallback.",
+    "firstSeen": "2026-12-07"
+  },
   "HKUDS/CLI-Anything": {
     "full_name": "HKUDS/CLI-Anything",
     "name": "CLI-Anything",
@@ -207,6 +337,26 @@
     "sourceUrl": "https://github.com/trending?since=monthly",
     "description": "自动将各类桌面与应用软件封装成 Agent 原生命令行接口的工具集。",
     "descriptionEn": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+    "firstSeen": "2026-12-07"
+  },
+  "HolyArrs/HolyArrs": {
+    "full_name": "HolyArrs/HolyArrs",
+    "name": "HolyArrs",
+    "url": "https://github.com/HolyArrs/HolyArrs",
+    "source": "show-hn",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50439000",
+    "description": "",
+    "descriptionEn": "One self-hosted app for your shows, movies and music.",
+    "firstSeen": "2026-11-10"
+  },
+  "huami1314/GestaltX": {
+    "full_name": "huami1314/GestaltX",
+    "name": "GestaltX",
+    "url": "https://github.com/huami1314/GestaltX",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "An MobileGestalt editor for iOS 27.x, featuring region-code tweaks, device presets, backups.",
     "firstSeen": "2026-12-07"
   },
   "hypit-ai/hypit": {
@@ -219,6 +369,16 @@
     "descriptionEn": "Clone any viral video with AI agents. Not just a script, the whole workflow: swap the face, the words, the B-roll, ship 100 variants in one command, and get your 100M views.",
     "firstSeen": "2026-12-07"
   },
+  "hyscaler/HyScribe": {
+    "full_name": "hyscaler/HyScribe",
+    "name": "HyScribe",
+    "url": "https://github.com/hyscaler/HyScribe",
+    "source": "show-hn",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50744619",
+    "description": "",
+    "descriptionEn": "HyScribe: Drop-in WordPress Rust replacement",
+    "firstSeen": "2026-12-03"
+  },
   "ivankovic/omnidiff": {
     "full_name": "ivankovic/omnidiff",
     "name": "omnidiff",
@@ -228,6 +388,16 @@
     "description": "高速、精准的多场景文本与代码差异对比工具。",
     "descriptionEn": "Fast, robust, accurate diffing",
     "firstSeen": "2026-11-01"
+  },
+  "jesdga95/basalt": {
+    "full_name": "jesdga95/basalt",
+    "name": "basalt",
+    "url": "https://github.com/jesdga95/basalt",
+    "source": "github-trending",
+    "sourceUrl": "https://github.com/trending?since=weekly",
+    "description": "",
+    "descriptionEn": "Local inference engine optimized for NVIDIA Blackwell",
+    "firstSeen": "2026-12-07"
   },
   "jub0t/Concat": {
     "full_name": "jub0t/Concat",
@@ -259,6 +429,16 @@
     "descriptionEn": "The IDE you know, rebuilt in Rust. IntelliJ IDEA–style keymap, tool windows and search-everywhere in a fast native app: editor, code insight, debugger, Git, terminal, database and HTTP clients for 60+ languages.",
     "firstSeen": "2026-12-07"
   },
+  "Lee-xeo/Claude-Cage": {
+    "full_name": "Lee-xeo/Claude-Cage",
+    "name": "Claude-Cage",
+    "url": "https://github.com/Lee-xeo/Claude-Cage",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "Cage：为 Claude 特化的轻量化虚拟机，彻底杜绝网络泄露。多平台适配，支持多账号管理、远程部署、移动端操控。",
+    "firstSeen": "2026-12-07"
+  },
   "leonickson1/Swiftlet": {
     "full_name": "leonickson1/Swiftlet",
     "name": "Swiftlet",
@@ -268,6 +448,16 @@
     "description": "基于 Swift 与 Metal 的 Apple Silicon 本地推理引擎，专为大型 Qwen MoE 模型优化。",
     "descriptionEn": "Swiftlet is a Swift and Metal runtime that runs large Qwen Mixture-of-Experts models locally on Apple devices by streaming expert weights from storage, enabling 35B and 80B models to run with low RAM, including on iPhone.",
     "firstSeen": "2026-08-03"
+  },
+  "libracoder/kiri": {
+    "full_name": "libracoder/kiri",
+    "name": "kiri",
+    "url": "https://github.com/libracoder/kiri",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "Small, fast containers on macOS, Windows and Linux, plus free public links to share what you're running.",
+    "firstSeen": "2026-12-07"
   },
   "lidge-jun/opencodex": {
     "full_name": "lidge-jun/opencodex",
@@ -297,6 +487,16 @@
     "sourceUrl": "https://github.com/trending?since=monthly",
     "description": "自带隔离虚拟机的开源自主 Agent，让机器人安全操作完整系统环境。",
     "descriptionEn": "Open-source Grok Bot alternative with a virtual machine that bots can use",
+    "firstSeen": "2026-12-07"
+  },
+  "Minireel/HGhub": {
+    "full_name": "Minireel/HGhub",
+    "name": "HGhub",
+    "url": "https://github.com/Minireel/HGhub",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "Plug-in media player",
     "firstSeen": "2026-12-07"
   },
   "NandhaKishorM/laya": {
@@ -349,6 +549,16 @@
     "descriptionEn": "Omnigent is an open-source AI agent framework and meta-harness: orchestrate Claude Code, Codex, Cursor, Pi, and custom agents — swap harnesses without rewriting, enforce policies and sandboxing, and collaborate in real time from any device.",
     "firstSeen": "2026-12-07"
   },
+  "OmniJev/Flide": {
+    "full_name": "OmniJev/Flide",
+    "name": "Flide",
+    "url": "https://github.com/OmniJev/Flide",
+    "source": "show-hn",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50421155",
+    "description": "",
+    "descriptionEn": "🔥🔥 The extremely fast inference engine for Jev-style decision models, up to 9.5x faster than vLLM and SGLang",
+    "firstSeen": "2026-11-09"
+  },
   "openai/codex-security": {
     "full_name": "openai/codex-security",
     "name": "codex-security",
@@ -358,6 +568,26 @@
     "description": "OpenAI 开源的安全审计 CLI 与 TypeScript SDK，用于自动发现、验证并修复代码漏洞。",
     "descriptionEn": "OpenAI's Codex Security CLI and TypeScript SDK for finding, validating, and fixing security vulnerabilities. npm: https://www.npmjs.com/package/@openai/codex-security",
     "firstSeen": "2026-12-07"
+  },
+  "Parcha-ai/agentrun": {
+    "full_name": "Parcha-ai/agentrun",
+    "name": "agentrun",
+    "url": "https://github.com/Parcha-ai/agentrun",
+    "source": "show-hn",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50471650",
+    "description": "",
+    "descriptionEn": "AgentRun is an open-source agent operating system that supercharges your agents. It adds self-improvement, durable execution and a control plane on top of your choice of agent harness, compute and models. Your agents become smarter, more fault-tolerant, and use fewer tokens with every run.",
+    "firstSeen": "2026-11-12"
+  },
+  "paul-nameless/agweb": {
+    "full_name": "paul-nameless/agweb",
+    "name": "agweb",
+    "url": "https://github.com/paul-nameless/agweb",
+    "source": "show-hn",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50497147",
+    "description": "",
+    "descriptionEn": "A browser built for agents - no focus stealing, a tiny footprint, all tabs in one view.",
+    "firstSeen": "2026-11-14"
   },
   "peach-mitao/peach": {
     "full_name": "peach-mitao/peach",
@@ -379,6 +609,16 @@
     "descriptionEn": "The best way to control Claude Code, Codex and more from any computer or phone",
     "firstSeen": "2026-12-07"
   },
+  "rddmwmddr/android-ad-cleaner": {
+    "full_name": "rddmwmddr/android-ad-cleaner",
+    "name": "android-ad-cleaner",
+    "url": "https://github.com/rddmwmddr/android-ad-cleaner",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "关掉国产安卓手机系统里的广告、热搜、资讯推荐和营销推送。不 root，可还原，支持 AI 智能体一键执行。",
+    "firstSeen": "2026-12-07"
+  },
   "reladraw/reladraw": {
     "full_name": "reladraw/reladraw",
     "name": "reladraw",
@@ -388,6 +628,16 @@
     "description": "用相对位置描述绘图的纯文本图表语言，精准控制架构图元素布局。",
     "descriptionEn": "A text diagram language where you say where things go. Playground: reladraw.github.io/reladraw",
     "firstSeen": "2026-09-26"
+  },
+  "RoutineMiku/apkstart": {
+    "full_name": "RoutineMiku/apkstart",
+    "name": "apkstart",
+    "url": "https://github.com/RoutineMiku/apkstart",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "Windows 上的安卓应用运行器：双击 APK 即装，应用以独立窗口与桌面图标运行，自持 QEMU 运行时",
+    "firstSeen": "2026-12-07"
   },
   "simpsoka/zigzag": {
     "full_name": "simpsoka/zigzag",
@@ -469,6 +719,16 @@
     "descriptionEn": "Backchannel brings the internet's conversations into whatever you're reading. It blends Hacker News, Bluesky, Reddit, and more into a single discussion thread beside any page, then brings those sources together into a blended front page when you're ready to find something new.",
     "firstSeen": "2026-07-28"
   },
+  "valentderah/totk-pc-recomp": {
+    "full_name": "valentderah/totk-pc-recomp",
+    "name": "totk-pc-recomp",
+    "url": "https://github.com/valentderah/totk-pc-recomp",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
+    "firstSeen": "2026-12-07"
+  },
   "vorssaint/vorssaint-utils": {
     "full_name": "vorssaint/vorssaint-utils",
     "name": "vorssaint-utils",
@@ -477,6 +737,16 @@
     "sourceUrl": null,
     "description": "免费开源的 macOS 菜单栏实用工具合集。",
     "descriptionEn": "Free and open-source macOS menu bar toolkit.",
+    "firstSeen": "2026-12-07"
+  },
+  "wangzan101/Mika": {
+    "full_name": "wangzan101/Mika",
+    "name": "Mika",
+    "url": "https://github.com/wangzan101/Mika",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "An on-device AI agent for Android that operates apps and the web to get things done for you.",
     "firstSeen": "2026-12-07"
   },
   "weavon/weavon": {
@@ -508,6 +778,16 @@
     "description": "面向 Linux ARM64 的用户态 macOS 应用兼容转译层。",
     "descriptionEn": "Userspace macOS translation layer for Linux ARM64",
     "firstSeen": "2026-08-02"
+  },
+  "wrong-nebula/forma": {
+    "full_name": "wrong-nebula/forma",
+    "name": "forma",
+    "url": "https://github.com/wrong-nebula/forma",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+    "firstSeen": "2026-12-07"
   },
   "Wyzer-Lang/wyzer": {
     "full_name": "Wyzer-Lang/wyzer",
@@ -557,6 +837,26 @@
     "sourceUrl": "https://github.com/trending?since=weekly",
     "description": "本地优先的开源 OpusClip 替代品，支持 AI 自动剪辑高光片段并内置 MCP 服务。",
     "descriptionEn": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+    "firstSeen": "2026-12-07"
+  },
+  "ZigaoWang/zigzag": {
+    "full_name": "ZigaoWang/zigzag",
+    "name": "zigzag",
+    "url": "https://github.com/ZigaoWang/zigzag",
+    "source": "show-hn",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50496787",
+    "description": "",
+    "descriptionEn": "Feels great. Weighs nothing. The lightweight browser for Mac.",
+    "firstSeen": "2026-11-14"
+  },
+  "zortos293/Lichii": {
+    "full_name": "zortos293/Lichii",
+    "name": "Lichii",
+    "url": "https://github.com/zortos293/Lichii",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "VERY experimental Nintendo Switch 2 emulator",
     "firstSeen": "2026-12-07"
   }
 }
