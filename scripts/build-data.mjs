@@ -127,9 +127,10 @@ async function main() {
       note: own.note || null,
       featured: own.featured === true,
       verified: state.verified?.includes(tool.full_name) === true,
-      source: 'hellogithub',
+      source: tool.source || 'hellogithub',
+      sourceUrl: tool.sourceUrl ?? null,
       firstSeen: tool.publishedAt,
-      volume: tool.volume,
+      volume: tool.volume ?? null,
       language: fact.language,
       topics: (fact.topics ?? []).slice(0, 6),
       stars: fact.stars,
@@ -145,6 +146,7 @@ async function main() {
   out.sort((a, b) => Number(b.featured) - Number(a.featured) || b.stars - a.stars);
   await writeFile('data/tools.json', JSON.stringify(out, null, 0));
 
+  const bySource = out.reduce((acc, t) => ((acc[t.source] = (acc[t.source] || 0) + 1), acc), {});
   const fresh = new Date().toISOString();
   await writeFile(
     'data/meta.json',
@@ -158,6 +160,7 @@ async function main() {
       byState: Object.fromEntries(
         ['live', 'busy', 'dormant', 'stale', 'archived'].map((s) => [s, out.filter((t) => t.state === s).length]),
       ),
+      bySource,
     }) + '\n',
   );
 

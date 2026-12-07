@@ -1,0 +1,562 @@
+{
+  "anywhere-labs/dsh-desktop": {
+    "full_name": "anywhere-labs/dsh-desktop",
+    "name": "dsh-desktop",
+    "url": "https://github.com/anywhere-labs/dsh-desktop",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "面向 DeepSeek Harness 插件生态的桌面端客户端，将桌面能力统一插件化。",
+    "descriptionEn": "为 DeepSeek Harness (DSH) 插件生态打造的现代化桌面端解决方案。万物皆「插件」，桌面本身也是「插件」。",
+    "firstSeen": "2026-12-07"
+  },
+  "BaaRai/ARTEX": {
+    "full_name": "BaaRai/ARTEX",
+    "name": "ARTEX",
+    "url": "https://github.com/BaaRai/ARTEX",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "自托管的 AI 自主渗透测试系统，支持多模型并提供带证据链的安全发现。",
+    "descriptionEn": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+    "firstSeen": "2026-12-07"
+  },
+  "baidu/Unlimited-OCR": {
+    "full_name": "baidu/Unlimited-OCR",
+    "name": "Unlimited-OCR",
+    "url": "https://github.com/baidu/Unlimited-OCR",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "百度开源的长文档一次性端到端 OCR 解析引擎。",
+    "descriptionEn": "Unlimited OCR Works: Welcome the Era of One-shot Long-horizon Parsing.",
+    "firstSeen": "2026-12-07"
+  },
+  "bilawalsidhu/gods-eye-view": {
+    "full_name": "bilawalsidhu/gods-eye-view",
+    "name": "gods-eye-view",
+    "url": "https://github.com/bilawalsidhu/gods-eye-view",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "基于真实公开卫星与地理数据的浏览器端「上帝视角」卫星模拟器。",
+    "descriptionEn": "God's Eye View: a spy satellite simulator in your browser, except the data is real. Live open source spatial intelligence on a photorealistic 3D globe. Official site: godseyeview.ai",
+    "firstSeen": "2026-12-07"
+  },
+  "bitcoin/bitcoin": {
+    "full_name": "bitcoin/bitcoin",
+    "name": "bitcoin",
+    "url": "https://github.com/bitcoin/bitcoin",
+    "source": "github-trending",
+    "sourceUrl": "https://github.com/trending?since=weekly",
+    "description": "比特币核心全节点客户端与参考实现（Bitcoin Core）。",
+    "descriptionEn": "Bitcoin Core integration/staging tree",
+    "firstSeen": "2026-12-07"
+  },
+  "boykopovar/AnyPS5": {
+    "full_name": "boykopovar/AnyPS5",
+    "name": "AnyPS5",
+    "url": "https://github.com/boykopovar/AnyPS5",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "自动将 PS5 可执行程序移植到 Linux 与 Windows 运行的转换工具。",
+    "descriptionEn": "Tool for automatic PS5 executables porting to Linux and Windows",
+    "firstSeen": "2026-12-07"
+  },
+  "carloslfu/slotstream": {
+    "full_name": "carloslfu/slotstream",
+    "name": "slotstream",
+    "url": "https://github.com/carloslfu/slotstream",
+    "source": "show-hn",
+    "sourceUrl": "https://news.ycombinator.com/item?id=49524447",
+    "description": "在 16GB 内存 Mac 上通过 SSD 流式加载运行超百 GB 级量化大模型的推理工具。",
+    "descriptionEn": "Run a 105 GB AI model on a Mac that can't hold it. Qwen3.8-Flash-Next 4-bit, streamed from SSD on 16–64 GB Apple Silicon Macs. Fully native Swift, MLX and Metal. Offline, no Python. CLI, Swift library, and Ollama/OpenAI/Anthropic APIs. Works with Claude Code and Codex.",
+    "firstSeen": "2026-09-01"
+  },
+  "ccch1mneyyy/dsh-Go": {
+    "full_name": "ccch1mneyyy/dsh-Go",
+    "name": "dsh-Go",
+    "url": "https://github.com/ccch1mneyyy/dsh-Go",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "DeepSeek Harness 移动端与远程控制工具，支持手机本机运行或遥控电脑。",
+    "descriptionEn": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+    "firstSeen": "2026-12-07"
+  },
+  "clawkwork/clawk": {
+    "full_name": "clawkwork/clawk",
+    "name": "clawk",
+    "url": "https://github.com/clawkwork/clawk",
+    "source": "show-hn",
+    "sourceUrl": "https://news.ycombinator.com/item?id=48892859",
+    "description": "为编程 Agent 提供一次性隔离 Linux 虚拟机的安全沙箱，不直接碰宿主机。",
+    "descriptionEn": "Give coding agents a disposable Linux VM, not your laptop",
+    "firstSeen": "2026-07-13"
+  },
+  "dbreunig/nesformer": {
+    "full_name": "dbreunig/nesformer",
+    "name": "nesformer",
+    "url": "https://github.com/dbreunig/nesformer",
+    "source": "show-hn",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50306442",
+    "description": "把完整 NES 处理器逻辑编译进开源大语言模型权重里的硬核实验项目。",
+    "descriptionEn": "An NES CPU compiled into the weights of a stock Qwen3.5 model",
+    "firstSeen": "2026-10-30"
+  },
+  "devdotfast/whiteboard": {
+    "full_name": "devdotfast/whiteboard",
+    "name": "whiteboard",
+    "url": "https://github.com/devdotfast/whiteboard",
+    "source": "show-hn",
+    "sourceUrl": "https://news.ycombinator.com/item?id=49833867",
+    "description": "面向软件架构与设计思考的开源交互式白板画布。",
+    "descriptionEn": "open-source canvas for thoughtful software design",
+    "firstSeen": "2026-09-24"
+  },
+  "drumih/turbo-fieldfare": {
+    "full_name": "drumih/turbo-fieldfare",
+    "name": "turbo-fieldfare",
+    "url": "https://github.com/drumih/turbo-fieldfare",
+    "source": "show-hn",
+    "sourceUrl": "https://news.ycombinator.com/item?id=49098510",
+    "description": "在任意 Apple Silicon Mac 上用约 2GB 内存跑起 Gemma 4 26B 的轻量化推理引擎。",
+    "descriptionEn": "Gemma 4 26B-A4B inference in ~2 GB of RAM on any M-series MacBook",
+    "firstSeen": "2026-07-29"
+  },
+  "dsmurrell/onkey": {
+    "full_name": "dsmurrell/onkey",
+    "name": "onkey",
+    "url": "https://github.com/dsmurrell/onkey",
+    "source": "show-hn",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50195488",
+    "description": "免费开源的 macOS 声乐练唱工具，实时监听伴奏并反馈音准。",
+    "descriptionEn": "Learn to sing the songs you love. A free, open-source singing trainer for Mac that listens to the music you play.",
+    "firstSeen": "2026-10-22"
+  },
+  "elie222/rakazo": {
+    "full_name": "elie222/rakazo",
+    "name": "rakazo",
+    "url": "https://github.com/elie222/rakazo",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "开源的自主对话与执行机器人，可自由切换模型与隔离沙箱。",
+    "descriptionEn": "Open-source Grok Bot alternative. Choose your own model and sandbox.",
+    "firstSeen": "2026-12-07"
+  },
+  "franzenzenhofer/big-arrow-on-the-screen": {
+    "full_name": "franzenzenhofer/big-arrow-on-the-screen",
+    "name": "big-arrow-on-the-screen",
+    "url": "https://github.com/franzenzenhofer/big-arrow-on-the-screen",
+    "source": "show-hn",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50018817",
+    "description": "让 AI Agent 通过 CLI 在 macOS 屏幕上绘制穿透式箭头、标注框与提示文字。",
+    "descriptionEn": "Let your AI agents paint big arrows, boxes and text on your Mac screen. One CLI, click-through, gone by itself. Skill for Claude Code and Codex. MIT.",
+    "firstSeen": "2026-10-09"
+  },
+  "FrigadeHQ/yogurt": {
+    "full_name": "FrigadeHQ/yogurt",
+    "name": "yogurt",
+    "url": "https://github.com/FrigadeHQ/yogurt",
+    "source": "show-hn",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50454625",
+    "description": "纯本地运行的开源 AI 会议纪要软件，无需拉机器人入会，支持 Mac 与 Windows。",
+    "descriptionEn": "Private AI meeting notes that stay on your computer. No meeting bot. Free and open source for Mac, Windows and Linux. An alternative to Granola, Otter and Fireflies.",
+    "firstSeen": "2026-11-11"
+  },
+  "gary23w/f-ck_data_brokers": {
+    "full_name": "gary23w/f-ck_data_brokers",
+    "name": "f-ck_data_brokers",
+    "url": "https://github.com/gary23w/f-ck_data_brokers",
+    "source": "show-hn",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50658191",
+    "description": "开源 Python 隐私脚本，自动向数据经纪商批量发送个人信息退出与删除请求。",
+    "descriptionEn": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+    "firstSeen": "2026-11-26"
+  },
+  "Gathin23/cleanyourtv": {
+    "full_name": "Gathin23/cleanyourtv",
+    "name": "cleanyourtv",
+    "url": "https://github.com/Gathin23/cleanyourtv",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "通过 Wi-Fi 一键精简 Android / Google TV 预装应用，打造清爽桌面。",
+    "descriptionEn": "Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.",
+    "firstSeen": "2026-12-07"
+  },
+  "gioblu/NPC-Forge": {
+    "full_name": "gioblu/NPC-Forge",
+    "name": "NPC-Forge",
+    "url": "https://github.com/gioblu/NPC-Forge",
+    "source": "show-hn",
+    "sourceUrl": "https://news.ycombinator.com/item?id=49562219",
+    "description": "开源神经符号（Neuro-Symbolic）AI Agent 开发与运行框架。",
+    "descriptionEn": "The open-source neuro-symbolic AI agent framework.",
+    "firstSeen": "2026-09-04"
+  },
+  "gulivan/worker755": {
+    "full_name": "gulivan/worker755",
+    "name": "worker755",
+    "url": "https://github.com/gulivan/worker755",
+    "source": "show-hn",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50599762",
+    "description": "反套路浏览器游戏：扮演被 AI 经理当成「子 Agent」派活的打工人。",
+    "descriptionEn": "A browser game where an AI manager thinks you are its subagent. Play at worker755.com",
+    "firstSeen": "2026-11-22"
+  },
+  "HKUDS/CLI-Anything": {
+    "full_name": "HKUDS/CLI-Anything",
+    "name": "CLI-Anything",
+    "url": "https://github.com/HKUDS/CLI-Anything",
+    "source": "github-trending",
+    "sourceUrl": "https://github.com/trending?since=monthly",
+    "description": "自动将各类桌面与应用软件封装成 Agent 原生命令行接口的工具集。",
+    "descriptionEn": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+    "firstSeen": "2026-12-07"
+  },
+  "hypit-ai/hypit": {
+    "full_name": "hypit-ai/hypit",
+    "name": "hypit",
+    "url": "https://github.com/hypit-ai/hypit",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "开源 AI 短视频复刻工作流，串联换脸、改词与成片自动化生成。",
+    "descriptionEn": "Clone any viral video with AI agents. Not just a script, the whole workflow: swap the face, the words, the B-roll, ship 100 variants in one command, and get your 100M views.",
+    "firstSeen": "2026-12-07"
+  },
+  "ivankovic/omnidiff": {
+    "full_name": "ivankovic/omnidiff",
+    "name": "omnidiff",
+    "url": "https://github.com/ivankovic/omnidiff",
+    "source": "show-hn",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50325253",
+    "description": "高速、精准的多场景文本与代码差异对比工具。",
+    "descriptionEn": "Fast, robust, accurate diffing",
+    "firstSeen": "2026-11-01"
+  },
+  "jub0t/Concat": {
+    "full_name": "jub0t/Concat",
+    "name": "Concat",
+    "url": "https://github.com/jub0t/Concat",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "面向桌面端的开源剪映（CapCut）替代品，支持多轨剪辑与特效。",
+    "descriptionEn": "The open-source CapCut alternative.",
+    "firstSeen": "2026-12-07"
+  },
+  "juggler-ai/juggler": {
+    "full_name": "juggler-ai/juggler",
+    "name": "juggler",
+    "url": "https://github.com/juggler-ai/juggler",
+    "source": "show-hn",
+    "sourceUrl": "https://news.ycombinator.com/item?id=48883305",
+    "description": "专注多任务协同的开源终端编程 Agent。",
+    "descriptionEn": "The Juggler Code Agent",
+    "firstSeen": "2026-07-12"
+  },
+  "l0ng-ai/openidea": {
+    "full_name": "l0ng-ai/openidea",
+    "name": "openidea",
+    "url": "https://github.com/l0ng-ai/openidea",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "用 Rust 从零重写的轻量级 IDE，保留 IntelliJ IDEA 键位与全局搜索体验。",
+    "descriptionEn": "The IDE you know, rebuilt in Rust. IntelliJ IDEA–style keymap, tool windows and search-everywhere in a fast native app: editor, code insight, debugger, Git, terminal, database and HTTP clients for 60+ languages.",
+    "firstSeen": "2026-12-07"
+  },
+  "leonickson1/Swiftlet": {
+    "full_name": "leonickson1/Swiftlet",
+    "name": "Swiftlet",
+    "url": "https://github.com/leonickson1/Swiftlet",
+    "source": "show-hn",
+    "sourceUrl": "https://news.ycombinator.com/item?id=49158333",
+    "description": "基于 Swift 与 Metal 的 Apple Silicon 本地推理引擎，专为大型 Qwen MoE 模型优化。",
+    "descriptionEn": "Swiftlet is a Swift and Metal runtime that runs large Qwen Mixture-of-Experts models locally on Apple devices by streaming expert weights from storage, enabling 35B and 80B models to run with low RAM, including on iPhone.",
+    "firstSeen": "2026-08-03"
+  },
+  "lidge-jun/opencodex": {
+    "full_name": "lidge-jun/opencodex",
+    "name": "opencodex",
+    "url": "https://github.com/lidge-jun/opencodex",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "面向 Codex 与 Claude Code 的通用模型代理，可无缝接入各类主流大模型。",
+    "descriptionEn": "Universal provider proxy for OpenAI Codex & Claude Code — use any LLM (Claude, Gemini, Grok, DeepSeek, Ollama…) with Codex CLI, App, SDK, and Claude Code",
+    "firstSeen": "2026-12-07"
+  },
+  "mdiri-ai/SoduWork": {
+    "full_name": "mdiri-ai/SoduWork",
+    "name": "SoduWork",
+    "url": "https://github.com/mdiri-ai/SoduWork",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "面向团队的自托管多 Agent 协作与多执行引擎调度平台。",
+    "descriptionEn": "The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted.",
+    "firstSeen": "2026-12-07"
+  },
+  "milind-soni/OpenMausBot": {
+    "full_name": "milind-soni/OpenMausBot",
+    "name": "OpenMausBot",
+    "url": "https://github.com/milind-soni/OpenMausBot",
+    "source": "github-trending",
+    "sourceUrl": "https://github.com/trending?since=monthly",
+    "description": "自带隔离虚拟机的开源自主 Agent，让机器人安全操作完整系统环境。",
+    "descriptionEn": "Open-source Grok Bot alternative with a virtual machine that bots can use",
+    "firstSeen": "2026-12-07"
+  },
+  "NandhaKishorM/laya": {
+    "full_name": "NandhaKishorM/laya",
+    "name": "laya",
+    "url": "https://github.com/NandhaKishorM/laya",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "非自回归「系统 1」快速决策引擎，可对任意文本输出强类型选择、打分与布尔判断。",
+    "descriptionEn": "Non-autoregressive System 1 decision engine. Typed choice, score and yes/no decisions over any text in a single forward pass, in 100+ languages, with a router that picks the right checkpoint per request.",
+    "firstSeen": "2026-12-07"
+  },
+  "Niko1221/Strata": {
+    "full_name": "Niko1221/Strata",
+    "name": "Strata",
+    "url": "https://github.com/Niko1221/Strata",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "面向消费级硬件的大模型本地推理软件，支持 Windows / Linux / Mac 一键安装。",
+    "descriptionEn": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+    "firstSeen": "2026-12-07"
+  },
+  "notaroomba/keybytes": {
+    "full_name": "notaroomba/keybytes",
+    "name": "keybytes",
+    "url": "https://github.com/notaroomba/keybytes",
+    "source": "show-hn",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50228115",
+    "description": "高度模块化的开源机械键盘硬件与固件设计项目。",
+    "descriptionEn": "A truly modular keyboard",
+    "firstSeen": "2026-10-25"
+  },
+  "nubjs/nub": {
+    "full_name": "nubjs/nub",
+    "name": "nub",
+    "url": "https://github.com/nubjs/nub",
+    "source": "show-hn",
+    "sourceUrl": "https://news.ycombinator.com/item?id=48660267",
+    "description": "高速一体化的 Node.js 开发与构建工具箱。",
+    "descriptionEn": "The fast all-in-one Node.js toolkit",
+    "firstSeen": "2026-06-24"
+  },
+  "omnigent-ai/omnigent": {
+    "full_name": "omnigent-ai/omnigent",
+    "name": "omnigent",
+    "url": "https://github.com/omnigent-ai/omnigent",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "开源多编程 Agent 编排器，统一调度 Claude Code、Codex 与 Cursor 等工具。",
+    "descriptionEn": "Omnigent is an open-source AI agent framework and meta-harness: orchestrate Claude Code, Codex, Cursor, Pi, and custom agents — swap harnesses without rewriting, enforce policies and sandboxing, and collaborate in real time from any device.",
+    "firstSeen": "2026-12-07"
+  },
+  "openai/codex-security": {
+    "full_name": "openai/codex-security",
+    "name": "codex-security",
+    "url": "https://github.com/openai/codex-security",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "OpenAI 开源的安全审计 CLI 与 TypeScript SDK，用于自动发现、验证并修复代码漏洞。",
+    "descriptionEn": "OpenAI's Codex Security CLI and TypeScript SDK for finding, validating, and fixing security vulnerabilities. npm: https://www.npmjs.com/package/@openai/codex-security",
+    "firstSeen": "2026-12-07"
+  },
+  "peach-mitao/peach": {
+    "full_name": "peach-mitao/peach",
+    "name": "peach",
+    "url": "https://github.com/peach-mitao/peach",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "本地优先的视频元数据刮削与个人媒体库管理工具。",
+    "descriptionEn": "Peach: Local-first video metadata scraper and media manager.",
+    "firstSeen": "2026-12-07"
+  },
+  "pingdotgg/t3code": {
+    "full_name": "pingdotgg/t3code",
+    "name": "t3code",
+    "url": "https://github.com/pingdotgg/t3code",
+    "source": "github-trending",
+    "sourceUrl": "https://github.com/trending?since=monthly",
+    "description": "从电脑或手机统一操控 Claude Code、Codex 等多个本地编程 Agent 的图形界面。",
+    "descriptionEn": "The best way to control Claude Code, Codex and more from any computer or phone",
+    "firstSeen": "2026-12-07"
+  },
+  "reladraw/reladraw": {
+    "full_name": "reladraw/reladraw",
+    "name": "reladraw",
+    "url": "https://github.com/reladraw/reladraw",
+    "source": "show-hn",
+    "sourceUrl": "https://news.ycombinator.com/item?id=49858513",
+    "description": "用相对位置描述绘图的纯文本图表语言，精准控制架构图元素布局。",
+    "descriptionEn": "A text diagram language where you say where things go. Playground: reladraw.github.io/reladraw",
+    "firstSeen": "2026-09-26"
+  },
+  "simpsoka/zigzag": {
+    "full_name": "simpsoka/zigzag",
+    "name": "zigzag",
+    "url": "https://github.com/simpsoka/zigzag",
+    "source": "show-hn",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50470488",
+    "description": "免费开源的跨平台刺绣制版软件，可将 SVG 矢量图转换为绣花机针迹文件。",
+    "descriptionEn": "Free, open-source embroidery software for Mac and Windows. Turn SVG artwork into machine embroidery, edit stitches visually, and create designs with AI agents via MCP.",
+    "firstSeen": "2026-11-12"
+  },
+  "snuri00/ps2-web-recomp": {
+    "full_name": "snuri00/ps2-web-recomp",
+    "name": "ps2-web-recomp",
+    "url": "https://github.com/snuri00/ps2-web-recomp",
+    "source": "show-hn",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50052251",
+    "description": "将 PS2 游戏静态重编译为 WebAssembly，直接在浏览器中以原生性能运行。",
+    "descriptionEn": "PS2 games in the browser: static recompilation to WebAssembly with a native runtime",
+    "firstSeen": "2026-10-12"
+  },
+  "storytold/craft-anything": {
+    "full_name": "storytold/craft-anything",
+    "name": "craft-anything",
+    "url": "https://github.com/storytold/craft-anything",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "帮助开发者拆解现有软件原理并快速复刻自建的工程辅助工具。",
+    "descriptionEn": "Craft Anything: understand how any software works, and craft your own.",
+    "firstSeen": "2026-12-07"
+  },
+  "storytold/photocraft": {
+    "full_name": "storytold/photocraft",
+    "name": "photocraft",
+    "url": "https://github.com/storytold/photocraft",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "纯 Rust 从零编写的高性能开源图片编辑软件。",
+    "descriptionEn": "PhotoCraft: An open-source photo editor written from scratch in pure Rust",
+    "firstSeen": "2026-12-07"
+  },
+  "superdesigndev/treg": {
+    "full_name": "superdesigndev/treg",
+    "name": "treg",
+    "url": "https://github.com/superdesigndev/treg",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "面向 AI Agent 工具调用的统一路由与注册聚合层。",
+    "descriptionEn": "OpenRouter for agent tools. Join community here: https://discord.gg/6mQYYfFMAn",
+    "firstSeen": "2026-12-07"
+  },
+  "thesysdev/openui": {
+    "full_name": "thesysdev/openui",
+    "name": "openui",
+    "url": "https://github.com/thesysdev/openui",
+    "source": "github-trending",
+    "sourceUrl": "https://github.com/trending?since=weekly",
+    "description": "面向生成式界面（Generative UI）的开放协议标准与前端组件库。",
+    "descriptionEn": "The Open Standard for Generative UI",
+    "firstSeen": "2026-12-07"
+  },
+  "trailhq/Trail-Code": {
+    "full_name": "trailhq/Trail-Code",
+    "name": "Trail-Code",
+    "url": "https://github.com/trailhq/Trail-Code",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "为团队内 Claude Code、Cursor 与 Codex 提供共享代码库记忆与上下文映射。",
+    "descriptionEn": "One shared memory for every coding agent on your team. Claude Code, Cursor and Codex get a map of your code and your team's past decisions, so they pick up where you left off.",
+    "firstSeen": "2026-12-07"
+  },
+  "Triglavis/Backchannel": {
+    "full_name": "Triglavis/Backchannel",
+    "name": "Backchannel",
+    "url": "https://github.com/Triglavis/Backchannel",
+    "source": "show-hn",
+    "sourceUrl": "https://news.ycombinator.com/item?id=49090607",
+    "description": "把 Hacker News 等社区讨论直接聚合到你正在阅读网页旁的浏览器伴侣工具。",
+    "descriptionEn": "Backchannel brings the internet's conversations into whatever you're reading. It blends Hacker News, Bluesky, Reddit, and more into a single discussion thread beside any page, then brings those sources together into a blended front page when you're ready to find something new.",
+    "firstSeen": "2026-07-28"
+  },
+  "vorssaint/vorssaint-utils": {
+    "full_name": "vorssaint/vorssaint-utils",
+    "name": "vorssaint-utils",
+    "url": "https://github.com/vorssaint/vorssaint-utils",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "免费开源的 macOS 菜单栏实用工具合集。",
+    "descriptionEn": "Free and open-source macOS menu bar toolkit.",
+    "firstSeen": "2026-12-07"
+  },
+  "weavon/weavon": {
+    "full_name": "weavon/weavon",
+    "name": "weavon",
+    "url": "https://github.com/weavon/weavon",
+    "source": "show-hn",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50762625",
+    "description": "用安全 Rust 实现的 Pandoc 直接替代品，支持 129 种文档格式转换与内置 PDF 渲染。",
+    "descriptionEn": "Drop-in Pandoc 3.13 replacement in safe Rust. 129 formats, Lua 5.4, citeproc, embedded PDF 1.7, RAG chunker, semantic diff, lint, and WebAssembly.",
+    "firstSeen": "2026-12-04"
+  },
+  "welcome-to-the-sunny-side/misa77": {
+    "full_name": "welcome-to-the-sunny-side/misa77",
+    "name": "misa77",
+    "url": "https://github.com/welcome-to-the-sunny-side/misa77",
+    "source": "show-hn",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50742379",
+    "description": "极致优化解压吞吐率的高性能开源数据压缩库。",
+    "descriptionEn": "A compression library that ruthlessly prioritises decode throughput. misa77 offers much faster decompression than LZ4 and zstd at equivalent ratios.",
+    "firstSeen": "2026-12-03"
+  },
+  "wie-project/kakehashi": {
+    "full_name": "wie-project/kakehashi",
+    "name": "kakehashi",
+    "url": "https://github.com/wie-project/kakehashi",
+    "source": "show-hn",
+    "sourceUrl": "https://news.ycombinator.com/item?id=49145937",
+    "description": "面向 Linux ARM64 的用户态 macOS 应用兼容转译层。",
+    "descriptionEn": "Userspace macOS translation layer for Linux ARM64",
+    "firstSeen": "2026-08-02"
+  },
+  "Wyzer-Lang/wyzer": {
+    "full_name": "Wyzer-Lang/wyzer",
+    "name": "wyzer",
+    "url": "https://github.com/Wyzer-Lang/wyzer",
+    "source": "show-hn",
+    "sourceUrl": "https://news.ycombinator.com/item?id=49209385",
+    "description": "简洁现代的开源编程语言 Wyzer 编译器与工具链。",
+    "descriptionEn": "The Wyzer Programming Language",
+    "firstSeen": "2026-08-07"
+  },
+  "xai-org/grok-build": {
+    "full_name": "xai-org/grok-build",
+    "name": "grok-build",
+    "url": "https://github.com/xai-org/grok-build",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "xAI 开源的全屏交互式终端编程 Agent 框架，支持鼠标操作与插件扩展。",
+    "descriptionEn": "SpaceXAI's coding agent harness and TUI. Fullscreen, mouse interactive, extensible.",
+    "firstSeen": "2026-12-07"
+  },
+  "xerj-org/xerj": {
+    "full_name": "xerj-org/xerj",
+    "name": "xerj",
+    "url": "https://github.com/xerj-org/xerj",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "单文件 Rust 本地 AI 搜索引擎与 MCP 服务，支持代码、文档、日志与 JSONL 索引。",
+    "descriptionEn": "AI search engine and MCP server for bots and agents. One Rust binary indexes code, docs, logs, JSONL/CSV and PDFs for BM25 full-text, vector and hybrid search, code search without grep, agent memory and RAG. Elasticsearch-compatible API; Corpus Hub serves hundreds of reference memory corpora.",
+    "firstSeen": "2026-12-07"
+  },
+  "yc-software/qm": {
+    "full_name": "yc-software/qm",
+    "name": "qm",
+    "url": "https://github.com/yc-software/qm",
+    "source": "github-trending",
+    "sourceUrl": "https://github.com/trending?since=weekly",
+    "description": "面向多人团队的实时协作编程 Agent 调度面板。",
+    "descriptionEn": "Multiplayer agent harness for teams",
+    "firstSeen": "2026-12-07"
+  },
+  "zhouxiaoka/autoclip": {
+    "full_name": "zhouxiaoka/autoclip",
+    "name": "autoclip",
+    "url": "https://github.com/zhouxiaoka/autoclip",
+    "source": "github-trending",
+    "sourceUrl": "https://github.com/trending?since=weekly",
+    "description": "本地优先的开源 OpusClip 替代品，支持 AI 自动剪辑高光片段并内置 MCP 服务。",
+    "descriptionEn": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+    "firstSeen": "2026-12-07"
+  }
+}

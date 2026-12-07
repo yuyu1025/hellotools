@@ -23,10 +23,10 @@ const meta = await getMeta();
     <div class="prose">
       <h2>数据从哪来</h2>
       <p>
-        条目来自 <a href={DATA_SOURCE} target="_blank" rel="noopener noreferrer">HelloGitHub</a>
-        历年月刊的推荐——那是国内做得最久的开源项目月刊，编辑已经做了 100 多期人工筛选。
-        我们把它每期推荐的仓库全部抓下来，去掉非软件类（书籍、清单、教程、模型权重）后，
-        剩 {meta.total} 个，再按用途分类。
+        条目由多个公开开源渠道持续汇总：日常自动从 <strong>Hacker News Show HN</strong>（Algolia 公开 API）、
+        <strong>GitHub Trending / GitHub Search API</strong> 与 <strong>Lobste.rs</strong> 发现新近活跃的开源软件，
+        叠加早期 <a href={DATA_SOURCE} target="_blank" rel="noopener noreferrer">HelloGitHub</a> 历史归档作为初始底库（不再定时抓取）。
+        去掉非软件类（书籍、awesome 清单、教程、提示词/技能包、模型权重）后，共收录 {meta.total} 个，再按用途分类。
       </p>
       <p>
         星数、Fork、开放 issue、最近提交时间、许可证、主要语言都来自 GitHub API，

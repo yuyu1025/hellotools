@@ -8,12 +8,12 @@
     "build": "ASTRO_TELEMETRY_DISABLED=1 astro build",
     "check": "ASTRO_TELEMETRY_DISABLED=1 astro check",
     "preview": "ASTRO_TELEMETRY_DISABLED=1 astro preview",
-    "data:crawl": "node scripts/crawl-hellogithub.mjs",
+    "data:discover": "node scripts/discover-sources.mjs",
     "data:collect": "node scripts/collect.mjs",
     "data:categorize": "node scripts/categorize.mjs",
     "data:enrich": "node scripts/enrich-github.mjs",
     "data:build": "node scripts/build-data.mjs",
-    "data": "npm run data:crawl && npm run data:collect && npm run data:categorize && npm run data:enrich && npm run data:build"
+    "data": "npm run data:discover && npm run data:collect && npm run data:categorize && npm run data:enrich && npm run data:build"
   },
   "dependencies": {
     "@astrojs/sitemap": "^3.3.0",

@@ -26,11 +26,11 @@ jobs:
 
       - run: npm ci
 
-      # Stars, licences and push dates move every day; the crawl itself hits
-      # HelloGitHub once per month page, so only pick up new volumes.
-      - name: Pull GitHub facts
+      # Discover new tools from open public APIs (Show HN, GitHub Trending,
+      # GitHub Search, Lobste.rs) and refresh live GitHub facts.
+      - name: Discover and refresh GitHub facts
         run: |
-          node scripts/crawl-hellogithub.mjs
+          node scripts/discover-sources.mjs
           node scripts/collect.mjs
           node scripts/categorize.mjs
           node scripts/enrich-github.mjs
@@ -43,12 +43,12 @@ jobs:
 
       - name: Commit if changed
         run: |
-          if [ -z "$(git status --porcelain data work/volumes)" ]; then
+          if [ -z "$(git status --porcelain data)" ]; then
             echo "no data changes"
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data work/volumes
-          git commit -m "chore(data): refresh GitHub facts"
+          git add data
+          git commit -m "chore(data): discover tools and refresh GitHub facts"
           git push

@@ -3,7 +3,7 @@
 
 import { readFile } from 'node:fs/promises';
 import { CATEGORY_IDS, maintenanceState } from './categories.mjs';
-import { CATEGORY_COPY, STATE_COPY } from './site';
+import { CATEGORY_COPY, STATE_COPY, SOURCE_LABELS } from './site';
 
 export interface ToolFacts {
   slug: string;
@@ -17,8 +17,9 @@ export interface ToolFacts {
   featured: boolean;
   verified: boolean;
   source: string;
+  sourceUrl?: string | null;
   firstSeen: string;
-  volume: number;
+  volume: number | null;
   language: string | null;
   topics: string[];
   stars: number;
@@ -36,6 +37,7 @@ export interface SiteMeta {
   verified: number;
   byCategory: Record<string, number>;
   byState: Record<string, number>;
+  bySource?: Record<string, number>;
 }
 
 let cache: ToolFacts[] | null = null;
@@ -96,8 +98,16 @@ export function byRecent(a: ToolFacts, b: ToolFacts): number {
   return b.pushedAt.localeCompare(a.pushedAt);
 }
 
+export function sourceLabel(source: string): string {
+  return SOURCE_LABELS[source] ?? source;
+}
+
 export function byFirstSeen(a: ToolFacts, b: ToolFacts): number {
-  return b.firstSeen.localeCompare(a.firstSeen) || b.volume - a.volume;
+  return (
+    b.firstSeen.localeCompare(a.firstSeen) ||
+    (b.volume ?? 0) - (a.volume ?? 0) ||
+    b.stars - a.stars
+  );
 }
 
 /** Categories in display order, each with its published tools. */

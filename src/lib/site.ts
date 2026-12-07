@@ -11,6 +11,15 @@ export const SITE_DESCRIPTION =
 export const REPO_URL = 'https://github.com/yuyu1025/hellotools';
 export const DATA_SOURCE = 'https://hellogithub.com';
 
+export const SOURCE_LABELS: Record<string, string> = {
+  'show-hn': 'Hacker News Show HN',
+  'github-trending': 'GitHub Trending',
+  'github-search': 'GitHub 开源趋势',
+  lobsters: 'Lobste.rs',
+  curated: '编辑收录',
+  hellogithub: 'HelloGitHub 归档',
+};
+
 // Chinese labels for the categories declared in ./categories.mjs (which owns the
 // ids, the health rules and the English blurbs used by the data scripts).
 export const CATEGORY_COPY = {

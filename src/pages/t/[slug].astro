@@ -1,7 +1,7 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ToolRow from '../../components/ToolRow.astro';
-import { getTools, rank, categoryLabel, byStars, stateLabel, stateHint } from '../../lib/data';
+import { getTools, rank, categoryLabel, byStars, stateLabel, stateHint, sourceLabel } from '../../lib/data';
 import { SITE_NAME, SITE_NOUNS } from '../../lib/site';
 
 export async function getStaticPaths() {
@@ -113,7 +113,17 @@ const created = tool.createdAt.slice(0, 10);
 
         <h2>收录信息</h2>
         <p>
-          这条记录来自 HelloGitHub 第 {tool.volume} 期（{tool.firstSeen}），
+          {tool.source === 'hellogithub' && tool.volume ? (
+            <>这条记录来自 HelloGitHub 历史归档第 {tool.volume} 期（{tool.firstSeen}），</>
+          ) : tool.sourceUrl ? (
+            <>
+              这条记录发现自{' '}
+              <a href={tool.sourceUrl} target="_blank" rel="noopener noreferrer">{sourceLabel(tool.source)}</a>
+              （{tool.firstSeen}），
+            </>
+          ) : (
+            <>这条记录发现自 {sourceLabel(tool.source)}（{tool.firstSeen}），</>
+          )}
           仓库创建于 {created}。星数与提交时间由 GitHub API 每天拉取，不是人工填写的。
         </p>
       </div>
@@ -150,7 +160,7 @@ const created = tool.createdAt.slice(0, 10);
         <dt>语言</dt><dd>{tool.language ?? '—'}</dd>
         <dt>分类</dt><dd><a href={`/c/${tool.category}/`}>{catLabel}</a></dd>
         <dt>状态</dt><dd>{stateLabel(tool.state)}（{stateHint(tool.state)}）</dd>
-        <dt>收录</dt><dd>第 {tool.volume} 期 · {tool.firstSeen}</dd>
+        <dt>收录</dt><dd>{tool.volume ? `归档第 ${tool.volume} 期` : sourceLabel(tool.source)} · {tool.firstSeen}</dd>
       </dl>
     </aside>
   </div>

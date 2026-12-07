@@ -1,13 +1,12 @@
 # HelloTools
 
-一个讲究实用的开源工具导航站：把 HelloGitHub 历年推荐的项目筛一遍，去掉书籍、清单和教程，
-只留能装的软件与能 import 的开发库，标上实时星数、许可证和维护状态。
+一个讲究实用的开源工具导航站：从 Hacker News Show HN、GitHub Trending、GitHub 开源趋势、Lobste.rs 以及早期 HelloGitHub 历史归档中筛出真正可安装的软件与可 import 的开发库，去掉书籍、清单、提示词包和教程，标上实时星数、许可证和维护状态。
 
 线上地址：<https://hellotools.distinctive.fun>
 
 ## 这个库的构成
 
-- **3412 个条目**，两类：`tool`（能安装或自建的软件，2511 个）与 `library`（被 import 的代码，901 个）。
+- **3400+ 个条目**，两类：`tool`（能安装或自建的软件）与 `library`（被 import 的代码）。
 - **13 个分类**：开发工具、人工智能、影音图像、网络、隐私与自托管、数据、效率、桌面与系统、
   运维部署、Web 应用、硬件与固件、有趣无用、开发库。每个项目只进一类。
 - **维护状态由数据算出来**，不手填：活跃 / 繁忙 / 缓更 / 停更 / 已归档。
@@ -15,14 +14,14 @@
 ## 数据管道
 
 ```
-HelloGitHub 月刊 (127 期)
-   │  scripts/crawl-hellogithub.mjs      抓每期的 __NEXT_DATA__ → work/volumes/
+多源开源发现（Show HN / GitHub Trending / GitHub Search / Lobste.rs）
+   │  scripts/discover-sources.mjs      过滤非软件类仓库、自动分类 → data/discovered.json
    ▼
-work/volumes/v*.json
-   │  scripts/collect.mjs               平铺、只留 tool/library，附上人工分类
+data/discovered.json + work/volumes/（历史归档，不再定时抓取）
+   │  scripts/collect.mjs               合并去重、只留 tool/library
    ▼
-work/items.json ──┬─ data/labels.json       每个项目的 kind（人工标注，已提交）
-                  └─ data/category-map.json 每个 tool 的分类（人工标注，已提交）
+work/items.json ──┬─ data/labels.json       每个项目的 kind（已提交）
+                  └─ data/category-map.json 每个 tool 的分类（已提交）
    │  scripts/enrich-github.mjs         条件请求刷新 stargazers/issues/pushed_at
    ▼
 data/facts.json（已提交）
@@ -31,7 +30,7 @@ data/facts.json（已提交）
 data/tools.json + data/meta.json        ← 站点唯一的数据源
 ```
 
-`work/` 是中间产物（已 gitignore）；`data/` 下的 `labels.json`、`category-map.json`、
+`work/items.json` 是中间产物；`data/` 下的 `discovered.json`、`labels.json`、`category-map.json`、
 `facts.json` 和标注文件都是提交进仓库的资产，重跑流水线不会覆盖人工标注。
 
 ### 为什么 stars 刷新能塞进 rate limit
