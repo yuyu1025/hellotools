@@ -9,6 +9,26 @@
     "descriptionEn": "Small lua script that shows inline assembly in neovim (x64, aarch64) for C, C++, and Rust.",
     "firstSeen": "2026-11-11"
   },
+  "21stware/bowel": {
+    "full_name": "21stware/bowel",
+    "name": "bowel",
+    "url": "https://github.com/21stware/bowel",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "Native mihomo (Clash Meta) client for macOS, Windows, Linux & Android: GPU-rendered Go UI, no Electron or WebView. Rules, TUN, gateway mode, CLI/TUI and a built-in MCP server.",
+    "firstSeen": "2026-12-08"
+  },
+  "4lwayz/portwatch-vi": {
+    "full_name": "4lwayz/portwatch-vi",
+    "name": "portwatch-vi",
+    "url": "https://github.com/4lwayz/portwatch-vi",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.",
+    "firstSeen": "2026-12-08"
+  },
   "adrbn/bo2-mac": {
     "full_name": "adrbn/bo2-mac",
     "name": "bo2-mac",
@@ -19,6 +39,16 @@
     "descriptionEn": "Call of Duty: Black Ops II statically recompiled from 32-bit x86 Windows to native ARM64 macOS: Remill → LLVM IR, a hand-written Win32 runtime, Direct3D 11 drawn by Metal. No Wine, no game files.",
     "firstSeen": "2026-11-11"
   },
+  "agentes-chat/agentes-chat": {
+    "full_name": "agentes-chat/agentes-chat",
+    "name": "agentes-chat",
+    "url": "https://github.com/agentes-chat/agentes-chat",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "Open-source, self-hosted Slack alternative where your team and AI agents work together in channels and DMs. Agents run on Claude, ChatGPT/Codex, Gemini or Grok, with MCP tools, their own computer and browser, routines, memory and approvals. Web, desktop and phone apps. Docker Compose + Postgres. AGPL-3.0.",
+    "firstSeen": "2026-12-08"
+  },
   "AGGIB/Stroq": {
     "full_name": "AGGIB/Stroq",
     "name": "Stroq",
@@ -28,6 +58,16 @@
     "description": "",
     "descriptionEn": "Find known secrets in your AI coding agent sessions (Claude Code, Codex, Cursor), then guard the next one with local hooks that trace risky commands to the content that dictated them. Open source, no telemetry.",
     "firstSeen": "2026-11-05"
+  },
+  "alexeyw/lot-map": {
+    "full_name": "alexeyw/lot-map",
+    "name": "lot-map",
+    "url": "https://github.com/alexeyw/lot-map",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "Lot Map for Claude Code: a live map beside the chat that shows what the agent is doing. Tool calls, model steps, hooks, skills and subagents light up as they happen. Local only, in 8 languages.",
+    "firstSeen": "2026-12-08"
   },
   "anefzaoui/misterdownloadmanager": {
     "full_name": "anefzaoui/misterdownloadmanager",
@@ -88,6 +128,16 @@
     "description": "百度开源的长文档一次性端到端 OCR 解析引擎。",
     "descriptionEn": "Unlimited OCR Works: Welcome the Era of One-shot Long-horizon Parsing.",
     "firstSeen": "2026-12-07"
+  },
+  "beautifulrem/tdl-next": {
+    "full_name": "beautifulrem/tdl-next",
+    "name": "tdl-next",
+    "url": "https://github.com/beautifulrem/tdl-next",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI.",
+    "firstSeen": "2026-12-08"
   },
   "bilawalsidhu/gods-eye-view": {
     "full_name": "bilawalsidhu/gods-eye-view",
@@ -219,6 +269,36 @@
     "descriptionEn": "Open-source Grok Bot alternative. Choose your own model and sandbox.",
     "firstSeen": "2026-12-07"
   },
+  "emanuele-em/kanzo": {
+    "full_name": "emanuele-em/kanzo",
+    "name": "kanzo",
+    "url": "https://github.com/emanuele-em/kanzo",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "Self-hosted, sharable kanban for humans and agents. One 4.7 MB binary, 5 MB of RAM, 10 to 60 tokens per agent reply, starts in 3 ms, zero setup.",
+    "firstSeen": "2026-12-08"
+  },
+  "emmilco/us-tax-model": {
+    "full_name": "emmilco/us-tax-model",
+    "name": "us-tax-model",
+    "url": "https://github.com/emmilco/us-tax-model",
+    "source": "show-hn",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50278678",
+    "description": "",
+    "descriptionEn": "US federal income tax forms and instructions as cited, executable, machine-checkable data.",
+    "firstSeen": "2026-10-28"
+  },
+  "erkamyaman/safe-anything": {
+    "full_name": "erkamyaman/safe-anything",
+    "name": "safe-anything",
+    "url": "https://github.com/erkamyaman/safe-anything",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "Find the holes before someone else does. A security reviewer for your code and your AI agent: 110 rules · 9 languages · 15 lockfile formats · MCP server, Claude Code plugin and GitHub Action. 100% Rust.",
+    "firstSeen": "2026-12-08"
+  },
   "ersinkoc/phonebox": {
     "full_name": "ersinkoc/phonebox",
     "name": "phonebox",
@@ -309,6 +389,26 @@
     "descriptionEn": "Manages a multi-PC NixOS lab, optimized for network installation (Netboot) with no internet access and a master PC acting as the local controller.",
     "firstSeen": "2026-12-03"
   },
+  "Goblinmine/homelab-diagram": {
+    "full_name": "Goblinmine/homelab-diagram",
+    "name": "homelab-diagram",
+    "url": "https://github.com/Goblinmine/homelab-diagram",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "Browser editor for homelab network diagrams that knows switch ports, VLANs, servers and VMs. Describe your lab or let an AI do it, then fine-tune by drag and drop. C#/Blazor.",
+    "firstSeen": "2026-12-08"
+  },
+  "govijr/terminal-mac": {
+    "full_name": "govijr/terminal-mac",
+    "name": "terminal-mac",
+    "url": "https://github.com/govijr/terminal-mac",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "Entire MacOS running in your terminal.",
+    "firstSeen": "2026-12-08"
+  },
   "gulivan/worker755": {
     "full_name": "gulivan/worker755",
     "name": "worker755",
@@ -328,6 +428,26 @@
     "description": "",
     "descriptionEn": "Chrome Extension (MV3) to switch Google's mandatory QR code verification back to standard 6-digit SMS verification via iPad Mini profile & [3,null,4] RPC fallback.",
     "firstSeen": "2026-12-07"
+  },
+  "haydenschmitty/floorplan": {
+    "full_name": "haydenschmitty/floorplan",
+    "name": "floorplan",
+    "url": "https://github.com/haydenschmitty/floorplan",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "See how your app actually fits together. An interactive, plain-English map of your codebase, drawn by Claude or Codex.",
+    "firstSeen": "2026-12-08"
+  },
+  "haziqahmedqasmi/PeakCut": {
+    "full_name": "haziqahmedqasmi/PeakCut",
+    "name": "PeakCut",
+    "url": "https://github.com/haziqahmedqasmi/PeakCut",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "AI clipping for long videos and live streams: captioned 9:16 clips for Shorts, Reels and TikTok. Self-hosted with your own AI key, or the full version at peakcut.live.",
+    "firstSeen": "2026-12-08"
   },
   "HKUDS/CLI-Anything": {
     "full_name": "HKUDS/CLI-Anything",
@@ -379,6 +499,16 @@
     "descriptionEn": "HyScribe: Drop-in WordPress Rust replacement",
     "firstSeen": "2026-12-03"
   },
+  "INK-Q/agy-fast": {
+    "full_name": "INK-Q/agy-fast",
+    "name": "agy-fast",
+    "url": "https://github.com/INK-Q/agy-fast",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40%) without affecting native UI or diffs.",
+    "firstSeen": "2026-12-08"
+  },
   "ivankovic/omnidiff": {
     "full_name": "ivankovic/omnidiff",
     "name": "omnidiff",
@@ -419,6 +549,36 @@
     "descriptionEn": "The Juggler Code Agent",
     "firstSeen": "2026-07-12"
   },
+  "jundot/omlx": {
+    "full_name": "jundot/omlx",
+    "name": "omlx",
+    "url": "https://github.com/jundot/omlx",
+    "source": "github-trending",
+    "sourceUrl": "https://github.com/trending?since=weekly",
+    "description": "",
+    "descriptionEn": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+    "firstSeen": "2026-12-08"
+  },
+  "KKKKhazix/agent-autoloop": {
+    "full_name": "KKKKhazix/agent-autoloop",
+    "name": "agent-autoloop",
+    "url": "https://github.com/KKKKhazix/agent-autoloop",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "让你的命令行 Agent 在后台自己接活、自己跟进到底；平时不烦你，遇到拿不准的事才发卡片找你拍板。",
+    "firstSeen": "2026-12-08"
+  },
+  "klad-app/klad": {
+    "full_name": "klad-app/klad",
+    "name": "klad",
+    "url": "https://github.com/klad-app/klad",
+    "source": "show-hn",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50454951",
+    "description": "",
+    "descriptionEn": "A drawing app built for agent/human collaboration",
+    "firstSeen": "2026-11-11"
+  },
   "l0ng-ai/openidea": {
     "full_name": "l0ng-ai/openidea",
     "name": "openidea",
@@ -428,6 +588,16 @@
     "description": "用 Rust 从零重写的轻量级 IDE，保留 IntelliJ IDEA 键位与全局搜索体验。",
     "descriptionEn": "The IDE you know, rebuilt in Rust. IntelliJ IDEA–style keymap, tool windows and search-everywhere in a fast native app: editor, code insight, debugger, Git, terminal, database and HTTP clients for 60+ languages.",
     "firstSeen": "2026-12-07"
+  },
+  "larpcity/larp": {
+    "full_name": "larpcity/larp",
+    "name": "larp",
+    "url": "https://github.com/larpcity/larp",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
+    "firstSeen": "2026-12-08"
   },
   "Lee-xeo/Claude-Cage": {
     "full_name": "Lee-xeo/Claude-Cage",
@@ -469,6 +639,16 @@
     "descriptionEn": "Universal provider proxy for OpenAI Codex & Claude Code — use any LLM (Claude, Gemini, Grok, DeepSeek, Ollama…) with Codex CLI, App, SDK, and Claude Code",
     "firstSeen": "2026-12-07"
   },
+  "magnitudedev/magnitude": {
+    "full_name": "magnitudedev/magnitude",
+    "name": "magnitude",
+    "url": "https://github.com/magnitudedev/magnitude",
+    "source": "github-trending",
+    "sourceUrl": "https://github.com/trending?since=weekly",
+    "description": "",
+    "descriptionEn": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+    "firstSeen": "2026-12-08"
+  },
   "mdiri-ai/SoduWork": {
     "full_name": "mdiri-ai/SoduWork",
     "name": "SoduWork",
@@ -478,6 +658,16 @@
     "description": "面向团队的自托管多 Agent 协作与多执行引擎调度平台。",
     "descriptionEn": "The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted.",
     "firstSeen": "2026-12-07"
+  },
+  "microsoft/FreeHand": {
+    "full_name": "microsoft/FreeHand",
+    "name": "FreeHand",
+    "url": "https://github.com/microsoft/FreeHand",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "An agent harness that leaves the decisions to the model: one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time. Preset workflows help weaker models but hold frontier ones back; with frontier models, Freehand is better, cheaper and faster than mainstream harnesses.",
+    "firstSeen": "2026-12-08"
   },
   "milind-soni/OpenMausBot": {
     "full_name": "milind-soni/OpenMausBot",
@@ -569,6 +759,16 @@
     "descriptionEn": "OpenAI's Codex Security CLI and TypeScript SDK for finding, validating, and fixing security vulnerabilities. npm: https://www.npmjs.com/package/@openai/codex-security",
     "firstSeen": "2026-12-07"
   },
+  "opensetlabs/openset-llm": {
+    "full_name": "opensetlabs/openset-llm",
+    "name": "openset-llm",
+    "url": "https://github.com/opensetlabs/openset-llm",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "Fast local LLM inference on plain CPUs. No GPU, 8 GB of RAM. OpenAI-compatible server.",
+    "firstSeen": "2026-12-08"
+  },
   "Parcha-ai/agentrun": {
     "full_name": "Parcha-ai/agentrun",
     "name": "agentrun",
@@ -598,6 +798,16 @@
     "description": "本地优先的视频元数据刮削与个人媒体库管理工具。",
     "descriptionEn": "Peach: Local-first video metadata scraper and media manager.",
     "firstSeen": "2026-12-07"
+  },
+  "piercefreeman/waymark": {
+    "full_name": "piercefreeman/waymark",
+    "name": "waymark",
+    "url": "https://github.com/piercefreeman/waymark",
+    "source": "show-hn",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50379221",
+    "description": "",
+    "descriptionEn": "🧭 Distributed background workflows, durably executed",
+    "firstSeen": "2026-11-05"
   },
   "pingdotgg/t3code": {
     "full_name": "pingdotgg/t3code",
@@ -629,6 +839,16 @@
     "descriptionEn": "A text diagram language where you say where things go. Playground: reladraw.github.io/reladraw",
     "firstSeen": "2026-09-26"
   },
+  "RMvdesi/obsidian-prism": {
+    "full_name": "RMvdesi/obsidian-prism",
+    "name": "obsidian-prism",
+    "url": "https://github.com/RMvdesi/obsidian-prism",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "Optical UI, damped-spring choreography, 512K shallow-water vial, pixel mascots & dual-mode thought suite for Antigravity (GPL-3.0)",
+    "firstSeen": "2026-12-08"
+  },
   "RoutineMiku/apkstart": {
     "full_name": "RoutineMiku/apkstart",
     "name": "apkstart",
@@ -638,6 +858,36 @@
     "description": "",
     "descriptionEn": "Windows 上的安卓应用运行器：双击 APK 即装，应用以独立窗口与桌面图标运行，自持 QEMU 运行时",
     "firstSeen": "2026-12-07"
+  },
+  "seeARMS/keystone": {
+    "full_name": "seeARMS/keystone",
+    "name": "keystone",
+    "url": "https://github.com/seeARMS/keystone",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models. By Colin Armstrong.",
+    "firstSeen": "2026-12-08"
+  },
+  "serveroshq/panel": {
+    "full_name": "serveroshq/panel",
+    "name": "panel",
+    "url": "https://github.com/serveroshq/panel",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "The open source ServerOS panel: one place to run the Linux servers you already own.",
+    "firstSeen": "2026-12-08"
+  },
+  "simplexai-labs/linger": {
+    "full_name": "simplexai-labs/linger",
+    "name": "linger",
+    "url": "https://github.com/simplexai-labs/linger",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "Linger is An Open-Source Personal Agent That Runs Fully on Your PC.  We aim to break Big Tech’s grip on AI by bringing powerful local AI to everyday computers through efficient model–harness co-design, so everyone can run their own.",
+    "firstSeen": "2026-12-08"
   },
   "simpsoka/zigzag": {
     "full_name": "simpsoka/zigzag",
@@ -729,6 +979,26 @@
     "descriptionEn": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
     "firstSeen": "2026-12-07"
   },
+  "Verlintas/NOIR": {
+    "full_name": "Verlintas/NOIR",
+    "name": "NOIR",
+    "url": "https://github.com/Verlintas/NOIR",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "手机隐私审计：用 adb 扫出 Android 应用的权限、上报端点与数据流向，并给出可回滚的处置。Desktop Android leak audit: permissions, endpoints, data flows, reversible fixes.",
+    "firstSeen": "2026-12-08"
+  },
+  "Video-Rebirth/hyperflow-h3-flash": {
+    "full_name": "Video-Rebirth/hyperflow-h3-flash",
+    "name": "hyperflow-h3-flash",
+    "url": "https://github.com/Video-Rebirth/hyperflow-h3-flash",
+    "source": "show-hn",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50405263",
+    "description": "",
+    "descriptionEn": "HyperFlow H3 Flash: Video Rebirth's 13.7B, 4- to 8-step compressed MiniMax-H3 for joint video and audio generation (INT8 and GGUF)",
+    "firstSeen": "2026-11-07"
+  },
   "vorssaint/vorssaint-utils": {
     "full_name": "vorssaint/vorssaint-utils",
     "name": "vorssaint-utils",
@@ -738,6 +1008,16 @@
     "description": "免费开源的 macOS 菜单栏实用工具合集。",
     "descriptionEn": "Free and open-source macOS menu bar toolkit.",
     "firstSeen": "2026-12-07"
+  },
+  "Wangdev0/ebti": {
+    "full_name": "Wangdev0/ebti",
+    "name": "ebti",
+    "url": "https://github.com/Wangdev0/ebti",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute.",
+    "firstSeen": "2026-12-08"
   },
   "wangzan101/Mika": {
     "full_name": "wangzan101/Mika",
@@ -789,6 +1069,16 @@
     "descriptionEn": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
     "firstSeen": "2026-12-07"
   },
+  "wrong-nebula/sculta": {
+    "full_name": "wrong-nebula/sculta",
+    "name": "sculta",
+    "url": "https://github.com/wrong-nebula/sculta",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+    "firstSeen": "2026-12-08"
+  },
   "Wyzer-Lang/wyzer": {
     "full_name": "Wyzer-Lang/wyzer",
     "name": "wyzer",
@@ -828,6 +1118,16 @@
     "description": "面向多人团队的实时协作编程 Agent 调度面板。",
     "descriptionEn": "Multiplayer agent harness for teams",
     "firstSeen": "2026-12-07"
+  },
+  "Zabaca/peat": {
+    "full_name": "Zabaca/peat",
+    "name": "peat",
+    "url": "https://github.com/Zabaca/peat",
+    "source": "show-hn",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50682897",
+    "description": "",
+    "descriptionEn": "Peat: a fork of Neon's open-source serverless Postgres, kept on the latest PostgreSQL (19), with a Kubernetes operator. Not affiliated with Neon or Databricks.",
+    "firstSeen": "2026-11-28"
   },
   "zhouxiaoka/autoclip": {
     "full_name": "zhouxiaoka/autoclip",
