@@ -69,6 +69,16 @@
     "descriptionEn": "Lot Map for Claude Code: a live map beside the chat that shows what the agent is doing. Tool calls, model steps, hooks, skills and subagents light up as they happen. Local only, in 8 languages.",
     "firstSeen": "2026-12-08"
   },
+  "AlexSergey/fresher": {
+    "full_name": "AlexSergey/fresher",
+    "name": "fresher",
+    "url": "https://github.com/AlexSergey/fresher",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "Free, open-source macOS disk cleaner made for developers' Macs. Explains every gigabyte in plain English with a danger level, never sends your data anywhere, and removes nothing you have not confirmed.",
+    "firstSeen": "2026-12-09"
+  },
   "anefzaoui/misterdownloadmanager": {
     "full_name": "anefzaoui/misterdownloadmanager",
     "name": "misterdownloadmanager",
@@ -89,6 +99,26 @@
     "descriptionEn": "中文版 AI 姿势参考图库 · 1439 组 / 2878 张图片 / 完整汉化 · 零依赖静态画廊",
     "firstSeen": "2026-12-07"
   },
+  "ankurmans/caldrin-search-oss": {
+    "full_name": "ankurmans/caldrin-search-oss",
+    "name": "caldrin-search-oss",
+    "url": "https://github.com/ankurmans/caldrin-search-oss",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "SEO and AI-visibility platform with an MCP server. Self-host on Cloudflare with your own provider keys.",
+    "firstSeen": "2026-12-09"
+  },
+  "ankurmans/vertov-screen-recorder": {
+    "full_name": "ankurmans/vertov-screen-recorder",
+    "name": "vertov-screen-recorder",
+    "url": "https://github.com/ankurmans/vertov-screen-recorder",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "Open-source screen recorder and video messaging for Show-First Work.",
+    "firstSeen": "2026-12-09"
+  },
   "anywhere-labs/dsh-desktop": {
     "full_name": "anywhere-labs/dsh-desktop",
     "name": "dsh-desktop",
@@ -99,6 +129,16 @@
     "descriptionEn": "为 DeepSeek Harness (DSH) 插件生态打造的现代化桌面端解决方案。万物皆「插件」，桌面本身也是「插件」。",
     "firstSeen": "2026-12-07"
   },
+  "ArnasDon/wacrm": {
+    "full_name": "ArnasDon/wacrm",
+    "name": "wacrm",
+    "url": "https://github.com/ArnasDon/wacrm",
+    "source": "github-trending",
+    "sourceUrl": "https://github.com/trending?since=weekly",
+    "description": "",
+    "descriptionEn": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+    "firstSeen": "2026-12-09"
+  },
   "aryamandarda/tamserve": {
     "full_name": "aryamandarda/tamserve",
     "name": "tamserve",
@@ -108,6 +148,16 @@
     "description": "",
     "descriptionEn": "Live, multi-camera object tracking with SAM3, SAM 2 and EdgeTAM, on one GPU or many. One model per GPU serves every camera: faster than the original code, about 4x less GPU memory, the same accuracy.",
     "firstSeen": "2026-11-16"
+  },
+  "Asymptote-Labs/agent-beacon": {
+    "full_name": "Asymptote-Labs/agent-beacon",
+    "name": "agent-beacon",
+    "url": "https://github.com/Asymptote-Labs/agent-beacon",
+    "source": "github-trending",
+    "sourceUrl": "https://github.com/trending?since=weekly",
+    "description": "",
+    "descriptionEn": "The cross-harness, self-improving memory layer for AI agents. Join our community: https://discord.com/invite/zdNChS2fBu",
+    "firstSeen": "2026-12-09"
   },
   "BaaRai/ARTEX": {
     "full_name": "BaaRai/ARTEX",
@@ -189,6 +239,16 @@
     "descriptionEn": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
     "firstSeen": "2026-12-07"
   },
+  "chutingyean/Agent-Cockpit": {
+    "full_name": "chutingyean/Agent-Cockpit",
+    "name": "Agent-Cockpit",
+    "url": "https://github.com/chutingyean/Agent-Cockpit",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "Evidence-chain whiteboard + MCP server for AI research agents: every claim traces back to the run and code that produced it. 讓 AI agent 做研究時，每個結論都能追到產生它的程式碼。Claude Code · Codex · Cursor · Gemini CLI",
+    "firstSeen": "2026-12-09"
+  },
   "clawkwork/clawk": {
     "full_name": "clawkwork/clawk",
     "name": "clawk",
@@ -198,6 +258,26 @@
     "description": "为编程 Agent 提供一次性隔离 Linux 虚拟机的安全沙箱，不直接碰宿主机。",
     "descriptionEn": "Give coding agents a disposable Linux VM, not your laptop",
     "firstSeen": "2026-07-13"
+  },
+  "cloveric/tarobird": {
+    "full_name": "cloveric/tarobird",
+    "name": "tarobird",
+    "url": "https://github.com/cloveric/tarobird",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "Open-source, self-hosted ADE (agentic development environment) that works like a chat app (IM). Supports Codex, Claude Code, DeepSeek and other terminal agents; your phone picks up any task from your computer at any time. Free on macOS, Windows, iOS, Android.",
+    "firstSeen": "2026-12-09"
+  },
+  "CybeDefend/cybedefend": {
+    "full_name": "CybeDefend/cybedefend",
+    "name": "cybedefend",
+    "url": "https://github.com/CybeDefend/cybedefend",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "Agentic ASPM, the open source Snyk alternative. A full security audit in one command",
+    "firstSeen": "2026-12-09"
   },
   "dbreunig/nesformer": {
     "full_name": "dbreunig/nesformer",
@@ -229,6 +309,16 @@
     "descriptionEn": "open-source canvas for thoughtful software design",
     "firstSeen": "2026-09-24"
   },
+  "devvmhq/devvm": {
+    "full_name": "devvmhq/devvm",
+    "name": "devvm",
+    "url": "https://github.com/devvmhq/devvm",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "One VM for every project. An isolated sandbox with your project’s toolchain, ready for you or a coding agent to start coding",
+    "firstSeen": "2026-12-09"
+  },
   "diggerhq/opencomputer": {
     "full_name": "diggerhq/opencomputer",
     "name": "opencomputer",
@@ -258,6 +348,26 @@
     "description": "免费开源的 macOS 声乐练唱工具，实时监听伴奏并反馈音准。",
     "descriptionEn": "Learn to sing the songs you love. A free, open-source singing trainer for Mac that listens to the music you play.",
     "firstSeen": "2026-10-22"
+  },
+  "DuskBotAI/duskbot": {
+    "full_name": "DuskBotAI/duskbot",
+    "name": "duskbot",
+    "url": "https://github.com/DuskBotAI/duskbot",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "Free Grok Bot alternative that runs on your own models. Use the ChatGPT, Claude, or Grok subscription you already pay for, and get a team of bots each with its own memory and computer.",
+    "firstSeen": "2026-12-09"
+  },
+  "EL4CTEO/shrink-anything": {
+    "full_name": "EL4CTEO/shrink-anything",
+    "name": "shrink-anything",
+    "url": "https://github.com/EL4CTEO/shrink-anything",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "Less code, same tests passing: delete the dead code, files, dependencies and assets in any codebase, and keep each cut only if your own tests still pass.",
+    "firstSeen": "2026-12-09"
   },
   "elie222/rakazo": {
     "full_name": "elie222/rakazo",
@@ -308,6 +418,26 @@
     "description": "",
     "descriptionEn": "Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates for system stats, AI coding, media and automation, in 13 languages. USB or paired Wi-Fi. No cloud required.",
     "firstSeen": "2026-12-07"
+  },
+  "Fanqi89/dsh-craft-anything": {
+    "full_name": "Fanqi89/dsh-craft-anything",
+    "name": "dsh-craft-anything",
+    "url": "https://github.com/Fanqi89/dsh-craft-anything",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "Craft Anything for DeepSeek Harness: mcp__craft__* MCP bridge to the local craft-anything CLI, with a clean-room/deep mode switch in the composer, a status page, a CLI runner and a SHA256-verified installer. 把 Craft Anything 接入 DSH 的插件。",
+    "firstSeen": "2026-12-09"
+  },
+  "figma/mcp-server-guide": {
+    "full_name": "figma/mcp-server-guide",
+    "name": "mcp-server-guide",
+    "url": "https://github.com/figma/mcp-server-guide",
+    "source": "github-trending",
+    "sourceUrl": "https://github.com/trending?since=weekly",
+    "description": "",
+    "descriptionEn": "A guide on how to use the Figma MCP server",
+    "firstSeen": "2026-12-09"
   },
   "finic-ai/kairos": {
     "full_name": "finic-ai/kairos",
@@ -368,6 +498,16 @@
     "description": "通过 Wi-Fi 一键精简 Android / Google TV 预装应用，打造清爽桌面。",
     "descriptionEn": "Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.",
     "firstSeen": "2026-12-07"
+  },
+  "Gentleman-Programming/gentle-shell-gpui": {
+    "full_name": "Gentleman-Programming/gentle-shell-gpui",
+    "name": "gentle-shell-gpui",
+    "url": "https://github.com/Gentleman-Programming/gentle-shell-gpui",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "Gentle Shell desktop app: a native Rust + GPUI workspace for AI coding agents, with tiling panes, terminals, Git, generative UI and an in-app browser. macOS, Windows and Linux. Powered by Gentle AI and Organic Driven Development (ODD).",
+    "firstSeen": "2026-12-09"
   },
   "gioblu/NPC-Forge": {
     "full_name": "gioblu/NPC-Forge",
@@ -449,6 +589,16 @@
     "descriptionEn": "AI clipping for long videos and live streams: captioned 9:16 clips for Shorts, Reels and TikTok. Self-hosted with your own AI key, or the full version at peakcut.live.",
     "firstSeen": "2026-12-08"
   },
+  "Henglie/Evihcra": {
+    "full_name": "Henglie/Evihcra",
+    "name": "Evihcra",
+    "url": "https://github.com/Henglie/Evihcra",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "不压缩包 Evihcra：生成更大的标准压缩包，不填充无效数据。C++ / Win32 + GDI+ / CLI。",
+    "firstSeen": "2026-12-09"
+  },
   "HKUDS/CLI-Anything": {
     "full_name": "HKUDS/CLI-Anything",
     "name": "CLI-Anything",
@@ -518,6 +668,26 @@
     "description": "高速、精准的多场景文本与代码差异对比工具。",
     "descriptionEn": "Fast, robust, accurate diffing",
     "firstSeen": "2026-11-01"
+  },
+  "jackson-cmd/claude-multi-desktop": {
+    "full_name": "jackson-cmd/claude-multi-desktop",
+    "name": "claude-multi-desktop",
+    "url": "https://github.com/jackson-cmd/claude-multi-desktop",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "Run multiple Claude Desktop accounts at the same time on Mac: separate sign-ins, custom icons, one shared Claude Code setup, and sessions that message each other across accounts. brew install jackson-cmd/tap/claude-multi-desktop",
+    "firstSeen": "2026-12-09"
+  },
+  "jackson-cmd/zeus-options-terminal": {
+    "full_name": "jackson-cmd/zeus-options-terminal",
+    "name": "zeus-options-terminal",
+    "url": "https://github.com/jackson-cmd/zeus-options-terminal",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "Self-hosted, all-in-one options trading terminal: live positions & Greeks, P/L and risk, exit alerts, paper trading, stock screener, bilingual news (Finviz · WSJ · MarketWatch · Benzinga), SEC filings, trade journal, MCP for AI agents. tastytrade, Alpaca, Public or a CSV. 宙斯期权终端：本地部署的美股期权交易终端",
+    "firstSeen": "2026-12-09"
   },
   "jesdga95/basalt": {
     "full_name": "jesdga95/basalt",
@@ -639,6 +809,26 @@
     "descriptionEn": "Universal provider proxy for OpenAI Codex & Claude Code — use any LLM (Claude, Gemini, Grok, DeepSeek, Ollama…) with Codex CLI, App, SDK, and Claude Code",
     "firstSeen": "2026-12-07"
   },
+  "lijiaqi-AI-Product-Manager/dsh-agent-compare": {
+    "full_name": "lijiaqi-AI-Product-Manager/dsh-agent-compare",
+    "name": "dsh-agent-compare",
+    "url": "https://github.com/lijiaqi-AI-Product-Manager/dsh-agent-compare",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "让同一想法，长出更多实现方案！鲸挑细选 AgentCompare：在 DSH Desktop/Web 主对话中比较 2–4 版回答、文件与网页；中英双语，同步上下文，保留选择理由并审查采用。Compare 2–4 answers, files or live pages in DSH.",
+    "firstSeen": "2026-12-09"
+  },
+  "Lumidarin/agy-capsule": {
+    "full_name": "Lumidarin/agy-capsule",
+    "name": "agy-capsule",
+    "url": "https://github.com/Lumidarin/agy-capsule",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "Context usage, model quotas, token breakdowns, and generation metrics — right in your Antigravity composer.",
+    "firstSeen": "2026-12-09"
+  },
   "magnitudedev/magnitude": {
     "full_name": "magnitudedev/magnitude",
     "name": "magnitude",
@@ -658,6 +848,16 @@
     "description": "面向团队的自托管多 Agent 协作与多执行引擎调度平台。",
     "descriptionEn": "The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted.",
     "firstSeen": "2026-12-07"
+  },
+  "Microck/openvector": {
+    "full_name": "Microck/openvector",
+    "name": "openvector",
+    "url": "https://github.com/Microck/openvector",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "raster-to-vector conversion in the browser, on the desktop, in the terminal, and in node.js",
+    "firstSeen": "2026-12-09"
   },
   "microsoft/FreeHand": {
     "full_name": "microsoft/FreeHand",
@@ -698,6 +898,16 @@
     "description": "非自回归「系统 1」快速决策引擎，可对任意文本输出强类型选择、打分与布尔判断。",
     "descriptionEn": "Non-autoregressive System 1 decision engine. Typed choice, score and yes/no decisions over any text in a single forward pass, in 100+ languages, with a router that picks the right checkpoint per request.",
     "firstSeen": "2026-12-07"
+  },
+  "nightly-labs/openbot": {
+    "full_name": "nightly-labs/openbot",
+    "name": "openbot",
+    "url": "https://github.com/nightly-labs/openbot",
+    "source": "github-trending",
+    "sourceUrl": "https://github.com/trending?since=monthly",
+    "description": "",
+    "descriptionEn": "A local-first desktop workspace for persistent AI teammates. Run Codex, Claude, and Grok with dedicated workspaces, task queues, file sharing, browser control, and agent-to-agent collaboration.",
+    "firstSeen": "2026-12-09"
   },
   "Niko1221/Strata": {
     "full_name": "Niko1221/Strata",
@@ -839,6 +1049,26 @@
     "descriptionEn": "A text diagram language where you say where things go. Playground: reladraw.github.io/reladraw",
     "firstSeen": "2026-09-26"
   },
+  "replit/datacat": {
+    "full_name": "replit/datacat",
+    "name": "datacat",
+    "url": "https://github.com/replit/datacat",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "Self-hosted observability: metrics, logs, traces, dashboards and alerts. Stores data in PostgreSQL or ClickHouse. Accepts OpenTelemetry data.",
+    "firstSeen": "2026-12-09"
+  },
+  "rivet-dev/open-orange": {
+    "full_name": "rivet-dev/open-orange",
+    "name": "open-orange",
+    "url": "https://github.com/rivet-dev/open-orange",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "Run Cloudflare Workers and Durable Objects unchanged on AWS, GCP, Azure or your own servers.",
+    "firstSeen": "2026-12-09"
+  },
   "RMvdesi/obsidian-prism": {
     "full_name": "RMvdesi/obsidian-prism",
     "name": "obsidian-prism",
@@ -878,6 +1108,16 @@
     "description": "",
     "descriptionEn": "The open source ServerOS panel: one place to run the Linux servers you already own.",
     "firstSeen": "2026-12-08"
+  },
+  "sherwinvishesh/clara": {
+    "full_name": "sherwinvishesh/clara",
+    "name": "clara",
+    "url": "https://github.com/sherwinvishesh/clara",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a CLI and a web board, agents use MCP.",
+    "firstSeen": "2026-12-09"
   },
   "simplexai-labs/linger": {
     "full_name": "simplexai-labs/linger",
@@ -929,6 +1169,16 @@
     "descriptionEn": "PhotoCraft: An open-source photo editor written from scratch in pure Rust",
     "firstSeen": "2026-12-07"
   },
+  "stubbi/asm": {
+    "full_name": "stubbi/asm",
+    "name": "asm",
+    "url": "https://github.com/stubbi/asm",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "The package registry and command-line tool for assembly projects.",
+    "firstSeen": "2026-12-09"
+  },
   "superdesigndev/treg": {
     "full_name": "superdesigndev/treg",
     "name": "treg",
@@ -979,6 +1229,16 @@
     "descriptionEn": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
     "firstSeen": "2026-12-07"
   },
+  "vercel-labs/ui": {
+    "full_name": "vercel-labs/ui",
+    "name": "ui",
+    "url": "https://github.com/vercel-labs/ui",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "A library of behaviors for agents to build and drive the next generation of user interfaces.",
+    "firstSeen": "2026-12-09"
+  },
   "Verlintas/NOIR": {
     "full_name": "Verlintas/NOIR",
     "name": "NOIR",
@@ -1008,6 +1268,16 @@
     "description": "免费开源的 macOS 菜单栏实用工具合集。",
     "descriptionEn": "Free and open-source macOS menu bar toolkit.",
     "firstSeen": "2026-12-07"
+  },
+  "w01fb0ss/PiBot": {
+    "full_name": "w01fb0ss/PiBot",
+    "name": "PiBot",
+    "url": "https://github.com/w01fb0ss/PiBot",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "Tell Pi what you need: a local-first AI agent team works on your own computer (macOS, Windows, Linux) and asks before anything risky, even from your phone. Group chats, Claude Code & Codex as Bots, computer use, browser, MCP. Open source, no telemetry.",
+    "firstSeen": "2026-12-09"
   },
   "Wangdev0/ebti": {
     "full_name": "Wangdev0/ebti",
@@ -1109,6 +1379,16 @@
     "descriptionEn": "AI search engine and MCP server for bots and agents. One Rust binary indexes code, docs, logs, JSONL/CSV and PDFs for BM25 full-text, vector and hybrid search, code search without grep, agent memory and RAG. Elasticsearch-compatible API; Corpus Hub serves hundreds of reference memory corpora.",
     "firstSeen": "2026-12-07"
   },
+  "yaojingang/GEOInflow": {
+    "full_name": "yaojingang/GEOInflow",
+    "name": "GEOInflow",
+    "url": "https://github.com/yaojingang/GEOInflow",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "Self-hosted web and AI crawler analytics for Generative Engine Optimization (GEO). Track visitors, AI search referrals, crawl logs, content coverage, and conversions. Jointly published by 猎看科技 · 北京日报社智源GEO. MIT licensed.",
+    "firstSeen": "2026-12-09"
+  },
   "yc-software/qm": {
     "full_name": "yc-software/qm",
     "name": "qm",
@@ -1119,6 +1399,16 @@
     "descriptionEn": "Multiplayer agent harness for teams",
     "firstSeen": "2026-12-07"
   },
+  "yungSNAT/reformed-agent": {
+    "full_name": "yungSNAT/reformed-agent",
+    "name": "reformed-agent",
+    "url": "https://github.com/yungSNAT/reformed-agent",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "Reformed Agent: a Rust port of Hermes Agent that runs without Python or Node.js.",
+    "firstSeen": "2026-12-09"
+  },
   "Zabaca/peat": {
     "full_name": "Zabaca/peat",
     "name": "peat",
@@ -1128,6 +1418,16 @@
     "description": "",
     "descriptionEn": "Peat: a fork of Neon's open-source serverless Postgres, kept on the latest PostgreSQL (19), with a Kubernetes operator. Not affiliated with Neon or Databricks.",
     "firstSeen": "2026-11-28"
+  },
+  "Zen-Labs-Corp/hatamoto": {
+    "full_name": "Zen-Labs-Corp/hatamoto",
+    "name": "hatamoto",
+    "url": "https://github.com/Zen-Labs-Corp/hatamoto",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "Hatamoto: a fast, secure, self-hosted CMS in Go, with signed WebAssembly plugins and auto-updates and built in AI analytics",
+    "firstSeen": "2026-12-09"
   },
   "zhouxiaoka/autoclip": {
     "full_name": "zhouxiaoka/autoclip",
