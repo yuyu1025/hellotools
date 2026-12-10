@@ -39,6 +39,16 @@
     "descriptionEn": "Call of Duty: Black Ops II statically recompiled from 32-bit x86 Windows to native ARM64 macOS: Remill → LLVM IR, a hand-written Win32 runtime, Direct3D 11 drawn by Metal. No Wine, no game files.",
     "firstSeen": "2026-11-11"
   },
+  "Aenvo/MuseLink": {
+    "full_name": "Aenvo/MuseLink",
+    "name": "MuseLink",
+    "url": "https://github.com/Aenvo/MuseLink",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "MuseLink securely connects Muse to Windows, Linux & macOS via Muse's official custom connector — no Muse account credentials. Per-Muse tokens, folder-scoped access, sandboxed commands, remote approval.",
+    "firstSeen": "2026-12-10"
+  },
   "agentes-chat/agentes-chat": {
     "full_name": "agentes-chat/agentes-chat",
     "name": "agentes-chat",
@@ -209,6 +219,16 @@
     "descriptionEn": "Bitcoin Core integration/staging tree",
     "firstSeen": "2026-12-07"
   },
+  "BitterSecurity/Decepticon": {
+    "full_name": "BitterSecurity/Decepticon",
+    "name": "Decepticon",
+    "url": "https://github.com/BitterSecurity/Decepticon",
+    "source": "github-trending",
+    "sourceUrl": "https://github.com/trending?since=weekly",
+    "description": "",
+    "descriptionEn": "Autonomous Hacking Agent for Red Team",
+    "firstSeen": "2026-12-10"
+  },
   "boykopovar/AnyPS5": {
     "full_name": "boykopovar/AnyPS5",
     "name": "AnyPS5",
@@ -268,6 +288,16 @@
     "description": "",
     "descriptionEn": "Open-source, self-hosted ADE (agentic development environment) that works like a chat app (IM). Supports Codex, Claude Code, DeepSeek and other terminal agents; your phone picks up any task from your computer at any time. Free on macOS, Windows, iOS, Android.",
     "firstSeen": "2026-12-09"
+  },
+  "Crokily/pi-durable-bot": {
+    "full_name": "Crokily/pi-durable-bot",
+    "name": "pi-durable-bot",
+    "url": "https://github.com/Crokily/pi-durable-bot",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "The open-source Grok Bot, without the app. The full personal agent, right inside the chat apps you already use, on the AI subscription you already pay for.",
+    "firstSeen": "2026-12-10"
   },
   "CybeDefend/cybedefend": {
     "full_name": "CybeDefend/cybedefend",
@@ -409,6 +439,16 @@
     "descriptionEn": "Find the holes before someone else does. A security reviewer for your code and your AI agent: 110 rules · 9 languages · 15 lockfile formats · MCP server, Claude Code plugin and GitHub Action. 100% Rust.",
     "firstSeen": "2026-12-08"
   },
+  "erkamyaman/sleepytoken": {
+    "full_name": "erkamyaman/sleepytoken",
+    "name": "sleepytoken",
+    "url": "https://github.com/erkamyaman/sleepytoken",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
+    "firstSeen": "2026-12-10"
+  },
   "ersinkoc/phonebox": {
     "full_name": "ersinkoc/phonebox",
     "name": "phonebox",
@@ -529,6 +569,16 @@
     "descriptionEn": "Manages a multi-PC NixOS lab, optimized for network installation (Netboot) with no internet access and a master PC acting as the local controller.",
     "firstSeen": "2026-12-03"
   },
+  "githubnext/projections": {
+    "full_name": "githubnext/projections",
+    "name": "projections",
+    "url": "https://github.com/githubnext/projections",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "Review code changes (without reviewing code)",
+    "firstSeen": "2026-12-10"
+  },
   "Goblinmine/homelab-diagram": {
     "full_name": "Goblinmine/homelab-diagram",
     "name": "homelab-diagram",
@@ -548,6 +598,16 @@
     "description": "",
     "descriptionEn": "Entire MacOS running in your terminal.",
     "firstSeen": "2026-12-08"
+  },
+  "govijr/terminal-phone": {
+    "full_name": "govijr/terminal-phone",
+    "name": "terminal-phone",
+    "url": "https://github.com/govijr/terminal-phone",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "Your Real iPhone or iOS Simulator in your Terminal.",
+    "firstSeen": "2026-12-10"
   },
   "gulivan/worker755": {
     "full_name": "gulivan/worker755",
@@ -659,6 +719,16 @@
     "descriptionEn": "Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40%) without affecting native UI or diffs.",
     "firstSeen": "2026-12-08"
   },
+  "itsthecsguy/ratchet": {
+    "full_name": "itsthecsguy/ratchet",
+    "name": "ratchet",
+    "url": "https://github.com/itsthecsguy/ratchet",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "Typecheck your skills. Turn CLAUDE.md, AGENTS.md, and SKILL.md guardrails into deterministic rules across coding-agent harnesses.",
+    "firstSeen": "2026-12-10"
+  },
   "ivankovic/omnidiff": {
     "full_name": "ivankovic/omnidiff",
     "name": "omnidiff",
@@ -688,6 +758,16 @@
     "description": "",
     "descriptionEn": "Self-hosted, all-in-one options trading terminal: live positions & Greeks, P/L and risk, exit alerts, paper trading, stock screener, bilingual news (Finviz · WSJ · MarketWatch · Benzinga), SEC filings, trade journal, MCP for AI agents. tastytrade, Alpaca, Public or a CSV. 宙斯期权终端：本地部署的美股期权交易终端",
     "firstSeen": "2026-12-09"
+  },
+  "jackulau/coding.sh": {
+    "full_name": "jackulau/coding.sh",
+    "name": "coding.sh",
+    "url": "https://github.com/jackulau/coding.sh",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "Open-source, local-first observability and evals for AI agents: see what Claude Code, Codex, Cursor and others did and what it cost.",
+    "firstSeen": "2026-12-10"
   },
   "jesdga95/basalt": {
     "full_name": "jesdga95/basalt",
@@ -749,6 +829,16 @@
     "descriptionEn": "A drawing app built for agent/human collaboration",
     "firstSeen": "2026-11-11"
   },
+  "Koimsurai/Arke": {
+    "full_name": "Koimsurai/Arke",
+    "name": "Arke",
+    "url": "https://github.com/Koimsurai/Arke",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
+    "firstSeen": "2026-12-10"
+  },
   "l0ng-ai/openidea": {
     "full_name": "l0ng-ai/openidea",
     "name": "openidea",
@@ -758,6 +848,36 @@
     "description": "用 Rust 从零重写的轻量级 IDE，保留 IntelliJ IDEA 键位与全局搜索体验。",
     "descriptionEn": "The IDE you know, rebuilt in Rust. IntelliJ IDEA–style keymap, tool windows and search-everywhere in a fast native app: editor, code insight, debugger, Git, terminal, database and HTTP clients for 60+ languages.",
     "firstSeen": "2026-12-07"
+  },
+  "langbot-app/LangBot": {
+    "full_name": "langbot-app/LangBot",
+    "name": "LangBot",
+    "url": "https://github.com/langbot-app/LangBot",
+    "source": "github-trending",
+    "sourceUrl": "https://github.com/trending?since=weekly",
+    "description": "",
+    "descriptionEn": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+    "firstSeen": "2026-12-10"
+  },
+  "laravel/rust": {
+    "full_name": "laravel/rust",
+    "name": "rust",
+    "url": "https://github.com/laravel/rust",
+    "source": "github-trending",
+    "sourceUrl": "https://github.com/trending?since=weekly",
+    "description": "",
+    "descriptionEn": "Laravel Rust is a full-stack web framework for ambitious applications.",
+    "firstSeen": "2026-12-10"
+  },
+  "laravel/rust-framework": {
+    "full_name": "laravel/rust-framework",
+    "name": "rust-framework",
+    "url": "https://github.com/laravel/rust-framework",
+    "source": "github-trending",
+    "sourceUrl": "https://github.com/trending?since=weekly",
+    "description": "",
+    "descriptionEn": "Laravel is a web application framework for building ambitious applications. This is the framework implementation in Rust.",
+    "firstSeen": "2026-12-10"
   },
   "larpcity/larp": {
     "full_name": "larpcity/larp",
@@ -788,6 +908,16 @@
     "description": "基于 Swift 与 Metal 的 Apple Silicon 本地推理引擎，专为大型 Qwen MoE 模型优化。",
     "descriptionEn": "Swiftlet is a Swift and Metal runtime that runs large Qwen Mixture-of-Experts models locally on Apple devices by streaming expert weights from storage, enabling 35B and 80B models to run with low RAM, including on iPhone.",
     "firstSeen": "2026-08-03"
+  },
+  "LewisOrton/tailremote": {
+    "full_name": "LewisOrton/tailremote",
+    "name": "tailremote",
+    "url": "https://github.com/LewisOrton/tailremote",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "0.4 MB native remote desktop (win+mac), ultra-low-latency, butter smooth, built on Tailscale.",
+    "firstSeen": "2026-12-10"
   },
   "libracoder/kiri": {
     "full_name": "libracoder/kiri",
@@ -839,6 +969,16 @@
     "descriptionEn": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
     "firstSeen": "2026-12-08"
   },
+  "matheusmongarde/zapflow": {
+    "full_name": "matheusmongarde/zapflow",
+    "name": "zapflow",
+    "url": "https://github.com/matheusmongarde/zapflow",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "🤖 Seu WhatsApp virou CRM. Grátis e open source: atendimento, funil Kanban, Pix, agenda e agentes de IA (Claude, GPT, Gemini) rodando no seu PC ou VPS.",
+    "firstSeen": "2026-12-10"
+  },
   "mdiri-ai/SoduWork": {
     "full_name": "mdiri-ai/SoduWork",
     "name": "SoduWork",
@@ -848,6 +988,16 @@
     "description": "面向团队的自托管多 Agent 协作与多执行引擎调度平台。",
     "descriptionEn": "The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted.",
     "firstSeen": "2026-12-07"
+  },
+  "meka-im/google-trends-for-agent": {
+    "full_name": "meka-im/google-trends-for-agent",
+    "name": "google-trends-for-agent",
+    "url": "https://github.com/meka-im/google-trends-for-agent",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "Open-source (MIT) pytrends alternative for AI agents, CLI & MCP — calibrated daily search volume via 59 Google Ads anchors",
+    "firstSeen": "2026-12-10"
   },
   "Microck/openvector": {
     "full_name": "Microck/openvector",
