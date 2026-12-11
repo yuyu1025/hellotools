@@ -29,6 +29,16 @@
     "descriptionEn": "Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.",
     "firstSeen": "2026-12-08"
   },
+  "51bodila/all-uncensored-ai": {
+    "full_name": "51bodila/all-uncensored-ai",
+    "name": "all-uncensored-ai",
+    "url": "https://github.com/51bodila/all-uncensored-ai",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+    "firstSeen": "2026-12-11"
+  },
   "adrbn/bo2-mac": {
     "full_name": "adrbn/bo2-mac",
     "name": "bo2-mac",
@@ -359,6 +369,16 @@
     "descriptionEn": "An open-source, faster Devin alternative",
     "firstSeen": "2026-11-20"
   },
+  "dmtrKovalenko/fframes": {
+    "full_name": "dmtrKovalenko/fframes",
+    "name": "fframes",
+    "url": "https://github.com/dmtrKovalenko/fframes",
+    "source": "github-trending",
+    "sourceUrl": "https://github.com/trending?since=weekly",
+    "description": "",
+    "descriptionEn": "programmatic video rendering framework that is actually fast",
+    "firstSeen": "2026-12-11"
+  },
   "drumih/turbo-fieldfare": {
     "full_name": "drumih/turbo-fieldfare",
     "name": "turbo-fieldfare",
@@ -458,6 +478,16 @@
     "description": "",
     "descriptionEn": "Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates for system stats, AI coding, media and automation, in 13 languages. USB or paired Wi-Fi. No cloud required.",
     "firstSeen": "2026-12-07"
+  },
+  "ethanplusai/sellbird": {
+    "full_name": "ethanplusai/sellbird",
+    "name": "sellbird",
+    "url": "https://github.com/ethanplusai/sellbird",
+    "source": "github-trending",
+    "sourceUrl": "https://github.com/trending?since=weekly",
+    "description": "",
+    "descriptionEn": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
+    "firstSeen": "2026-12-11"
   },
   "Fanqi89/dsh-craft-anything": {
     "full_name": "Fanqi89/dsh-craft-anything",
@@ -589,6 +619,16 @@
     "descriptionEn": "Browser editor for homelab network diagrams that knows switch ports, VLANs, servers and VMs. Describe your lab or let an AI do it, then fine-tune by drag and drop. C#/Blazor.",
     "firstSeen": "2026-12-08"
   },
+  "govijr/fix-storage": {
+    "full_name": "govijr/fix-storage",
+    "name": "fix-storage",
+    "url": "https://github.com/govijr/fix-storage",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "A CLI to fix your mac's & linux machine's storage problems, just run fix-storage.",
+    "firstSeen": "2026-12-11"
+  },
   "govijr/terminal-mac": {
     "full_name": "govijr/terminal-mac",
     "name": "terminal-mac",
@@ -689,6 +729,16 @@
     "descriptionEn": "An MobileGestalt editor for iOS 27.x, featuring region-code tweaks, device presets, backups.",
     "firstSeen": "2026-12-07"
   },
+  "Hut-hzf/ung220z-tool": {
+    "full_name": "Hut-hzf/ung220z-tool",
+    "name": "ung220z-tool",
+    "url": "https://github.com/Hut-hzf/ung220z-tool",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "ung220z-tool 是一个针对 UNG220Z，另含中兴/烽火/华为/九联多厂商适配、固件指纹识别与分家族排障建议的一键凭据提取工具，仅限在你自己的设备上用于找回忘记的管理密码、迁移宽带配置或安全自查。",
+    "firstSeen": "2026-12-11"
+  },
   "hypit-ai/hypit": {
     "full_name": "hypit-ai/hypit",
     "name": "hypit",
@@ -768,6 +818,16 @@
     "description": "",
     "descriptionEn": "Open-source, local-first observability and evals for AI agents: see what Claude Code, Codex, Cursor and others did and what it cost.",
     "firstSeen": "2026-12-10"
+  },
+  "jackwener/OpenCLI": {
+    "full_name": "jackwener/OpenCLI",
+    "name": "OpenCLI",
+    "url": "https://github.com/jackwener/OpenCLI",
+    "source": "github-trending",
+    "sourceUrl": "https://github.com/trending?since=weekly",
+    "description": "",
+    "descriptionEn": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
+    "firstSeen": "2026-12-11"
   },
   "jesdga95/basalt": {
     "full_name": "jesdga95/basalt",
