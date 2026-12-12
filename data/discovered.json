@@ -489,6 +489,16 @@
     "descriptionEn": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
     "firstSeen": "2026-12-11"
   },
+  "Eynnzerr/TelemetryCleaner": {
+    "full_name": "Eynnzerr/TelemetryCleaner",
+    "name": "TelemetryCleaner",
+    "url": "https://github.com/Eynnzerr/TelemetryCleaner",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "基于 Shizuku 免 Root 清除国产安卓 SystemHelper、RegService 等系统预装隐私数据收集模块",
+    "firstSeen": "2026-12-12"
+  },
   "Fanqi89/dsh-craft-anything": {
     "full_name": "Fanqi89/dsh-craft-anything",
     "name": "dsh-craft-anything",
@@ -889,6 +899,16 @@
     "descriptionEn": "A drawing app built for agent/human collaboration",
     "firstSeen": "2026-11-11"
   },
+  "koala73/worldmonitor": {
+    "full_name": "koala73/worldmonitor",
+    "name": "worldmonitor",
+    "url": "https://github.com/koala73/worldmonitor",
+    "source": "github-trending",
+    "sourceUrl": "https://github.com/trending?since=weekly",
+    "description": "",
+    "descriptionEn": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+    "firstSeen": "2026-12-12"
+  },
   "Koimsurai/Arke": {
     "full_name": "Koimsurai/Arke",
     "name": "Arke",
@@ -1089,6 +1109,16 @@
     "descriptionEn": "Open-source Grok Bot alternative with a virtual machine that bots can use",
     "firstSeen": "2026-12-07"
   },
+  "mingzi206-gh/GemBridge": {
+    "full_name": "mingzi206-gh/GemBridge",
+    "name": "GemBridge",
+    "url": "https://github.com/mingzi206-gh/GemBridge",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "Bridge cloud AI clients (Gemini Web, Claude Web) to your local repos over HTTPS. Native Remote MCP (/mcp + OAuth 2.1), Local MCP Hub, loopback console, and automatic checkpoints in 2 Python deps. Run with uvx gembridge up.",
+    "firstSeen": "2026-12-12"
+  },
   "Minireel/HGhub": {
     "full_name": "Minireel/HGhub",
     "name": "HGhub",
@@ -1239,6 +1269,16 @@
     "descriptionEn": "The best way to control Claude Code, Codex and more from any computer or phone",
     "firstSeen": "2026-12-07"
   },
+  "PurpleDoubleD/locally-uncensored": {
+    "full_name": "PurpleDoubleD/locally-uncensored",
+    "name": "locally-uncensored",
+    "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+    "source": "github-trending",
+    "sourceUrl": "https://github.com/trending?since=weekly",
+    "description": "",
+    "descriptionEn": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+    "firstSeen": "2026-12-12"
+  },
   "rddmwmddr/android-ad-cleaner": {
     "full_name": "rddmwmddr/android-ad-cleaner",
     "name": "android-ad-cleaner",
@@ -1329,6 +1369,16 @@
     "descriptionEn": "Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a CLI and a web board, agents use MCP.",
     "firstSeen": "2026-12-09"
   },
+  "sherwinvishesh/Intelligent-Model-Router": {
+    "full_name": "sherwinvishesh/Intelligent-Model-Router",
+    "name": "Intelligent-Model-Router",
+    "url": "https://github.com/sherwinvishesh/Intelligent-Model-Router",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "Stop paying top-model prices for easy prompts. A free, open-source router scores every prompt on your machine and sends it to the cheapest model that can do it. Up to 76% less.",
+    "firstSeen": "2026-12-12"
+  },
   "simplexai-labs/linger": {
     "full_name": "simplexai-labs/linger",
     "name": "linger",
@@ -1408,6 +1458,16 @@
     "description": "面向生成式界面（Generative UI）的开放协议标准与前端组件库。",
     "descriptionEn": "The Open Standard for Generative UI",
     "firstSeen": "2026-12-07"
+  },
+  "tiann/iDroid": {
+    "full_name": "tiann/iDroid",
+    "name": "iDroid",
+    "url": "https://github.com/tiann/iDroid",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "Open an app. You're in iOS.",
+    "firstSeen": "2026-12-12"
   },
   "trailhq/Trail-Code": {
     "full_name": "trailhq/Trail-Code",
