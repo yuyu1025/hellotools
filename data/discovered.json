@@ -179,6 +179,16 @@
     "descriptionEn": "The cross-harness, self-improving memory layer for AI agents. Join our community: https://discord.com/invite/zdNChS2fBu",
     "firstSeen": "2026-12-09"
   },
+  "Azzurriii/egron": {
+    "full_name": "Azzurriii/egron",
+    "name": "egron",
+    "url": "https://github.com/Azzurriii/egron",
+    "source": "show-hn",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50865651",
+    "description": "",
+    "descriptionEn": "An open source application firewall and network monitor for macOS.",
+    "firstSeen": "2026-12-12"
+  },
   "BaaRai/ARTEX": {
     "full_name": "BaaRai/ARTEX",
     "name": "ARTEX",
@@ -579,6 +589,16 @@
     "descriptionEn": "Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.",
     "firstSeen": "2026-12-07"
   },
+  "gelenmedya/rustyfiles": {
+    "full_name": "gelenmedya/rustyfiles",
+    "name": "rustyfiles",
+    "url": "https://github.com/gelenmedya/rustyfiles",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust.",
+    "firstSeen": "2026-12-13"
+  },
   "Gentleman-Programming/gentle-shell-gpui": {
     "full_name": "Gentleman-Programming/gentle-shell-gpui",
     "name": "gentle-shell-gpui",
@@ -708,6 +728,16 @@
     "description": "",
     "descriptionEn": "不压缩包 Evihcra：生成更大的标准压缩包，不填充无效数据。C++ / Win32 + GDI+ / CLI。",
     "firstSeen": "2026-12-09"
+  },
+  "hindsightai/hindsight": {
+    "full_name": "hindsightai/hindsight",
+    "name": "hindsight",
+    "url": "https://github.com/hindsightai/hindsight",
+    "source": "github-trending",
+    "sourceUrl": "https://github.com/trending?since=weekly",
+    "description": "",
+    "descriptionEn": "Hindsight: Agent Memory That Learns",
+    "firstSeen": "2026-12-13"
   },
   "HKUDS/CLI-Anything": {
     "full_name": "HKUDS/CLI-Anything",
@@ -918,6 +948,16 @@
     "description": "",
     "descriptionEn": "A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
     "firstSeen": "2026-12-10"
+  },
+  "krisgfx9/Wireless-Device-Battery-Monitor": {
+    "full_name": "krisgfx9/Wireless-Device-Battery-Monitor",
+    "name": "Wireless-Device-Battery-Monitor",
+    "url": "https://github.com/krisgfx9/Wireless-Device-Battery-Monitor",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "Show the battery level of wireless mice, headsets, keyboards and controllers on the Windows 10/11 taskbar. Lightweight tray app, no vendor software needed. Supports Logitech, Razer, SteelSeries, Corsair, HyperX, Glorious, PS4/PS5 DualSense, Xbox and Bluetooth devices.",
+    "firstSeen": "2026-12-13"
   },
   "l0ng-ai/openidea": {
     "full_name": "l0ng-ai/openidea",
@@ -1269,6 +1309,26 @@
     "descriptionEn": "The best way to control Claude Code, Codex and more from any computer or phone",
     "firstSeen": "2026-12-07"
   },
+  "pithings/unkernel": {
+    "full_name": "pithings/unkernel",
+    "name": "unkernel",
+    "url": "https://github.com/pithings/unkernel",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "A real Linux kernel, compiled to WebAssembly. It boots to a shell in less than a second.",
+    "firstSeen": "2026-12-13"
+  },
+  "plainprince/pwb": {
+    "full_name": "plainprince/pwb",
+    "name": "pwb",
+    "url": "https://github.com/plainprince/pwb",
+    "source": "show-hn",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50864434",
+    "description": "",
+    "descriptionEn": "PlainWeb: a Rust-based decentralized, serverless web stack: onion routed domains, peer-attested credit economy, blind-signature privacy, CRDT-based gossip network merge and a browser for custom compressed .pwb bundles",
+    "firstSeen": "2026-12-12"
+  },
   "PurpleDoubleD/locally-uncensored": {
     "full_name": "PurpleDoubleD/locally-uncensored",
     "name": "locally-uncensored",
@@ -1398,6 +1458,16 @@
     "description": "免费开源的跨平台刺绣制版软件，可将 SVG 矢量图转换为绣花机针迹文件。",
     "descriptionEn": "Free, open-source embroidery software for Mac and Windows. Turn SVG artwork into machine embroidery, edit stitches visually, and create designs with AI agents via MCP.",
     "firstSeen": "2026-11-12"
+  },
+  "skuza-oss/vodka": {
+    "full_name": "skuza-oss/vodka",
+    "name": "vodka",
+    "url": "https://github.com/skuza-oss/vodka",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
+    "firstSeen": "2026-12-13"
   },
   "snuri00/ps2-web-recomp": {
     "full_name": "snuri00/ps2-web-recomp",
@@ -1648,6 +1718,16 @@
     "description": "单文件 Rust 本地 AI 搜索引擎与 MCP 服务，支持代码、文档、日志与 JSONL 索引。",
     "descriptionEn": "AI search engine and MCP server for bots and agents. One Rust binary indexes code, docs, logs, JSONL/CSV and PDFs for BM25 full-text, vector and hybrid search, code search without grep, agent memory and RAG. Elasticsearch-compatible API; Corpus Hub serves hundreds of reference memory corpora.",
     "firstSeen": "2026-12-07"
+  },
+  "xuliang2024/wechat-notify-agent": {
+    "full_name": "xuliang2024/wechat-notify-agent",
+    "name": "wechat-notify-agent",
+    "url": "https://github.com/xuliang2024/wechat-notify-agent",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "企业微信推送与微信通知网关（Server酱 / PushPlus 开源替代）— Claude Code / AI Agent 一条 HTTP 发消息直达个人微信 | Self-hosted WeCom / WeChat notification & push gateway",
+    "firstSeen": "2026-12-13"
   },
   "yaojingang/GEOInflow": {
     "full_name": "yaojingang/GEOInflow",
