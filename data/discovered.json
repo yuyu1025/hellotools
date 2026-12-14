@@ -79,6 +79,16 @@
     "descriptionEn": "Find known secrets in your AI coding agent sessions (Claude Code, Codex, Cursor), then guard the next one with local hooks that trace risky commands to the content that dictated them. Open source, no telemetry.",
     "firstSeen": "2026-11-05"
   },
+  "alesha-pro/llm.asm": {
+    "full_name": "alesha-pro/llm.asm",
+    "name": "llm.asm",
+    "url": "https://github.com/alesha-pro/llm.asm",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
+    "firstSeen": "2026-12-14"
+  },
   "alexeyw/lot-map": {
     "full_name": "alexeyw/lot-map",
     "name": "lot-map",
@@ -298,6 +308,26 @@
     "description": "为编程 Agent 提供一次性隔离 Linux 虚拟机的安全沙箱，不直接碰宿主机。",
     "descriptionEn": "Give coding agents a disposable Linux VM, not your laptop",
     "firstSeen": "2026-07-13"
+  },
+  "clipy-recorder/claude-code-screen-recorder": {
+    "full_name": "clipy-recorder/claude-code-screen-recorder",
+    "name": "claude-code-screen-recorder",
+    "url": "https://github.com/clipy-recorder/claude-code-screen-recorder",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "Screen recorder for Claude Code: show Claude your screen and talk it through. One-command setup for a Record button, /record and /watch. Open source, powered by Clipy.",
+    "firstSeen": "2026-12-14"
+  },
+  "clipy-recorder/video-to-markdown": {
+    "full_name": "clipy-recorder/video-to-markdown",
+    "name": "video-to-markdown",
+    "url": "https://github.com/clipy-recorder/video-to-markdown",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "Convert any video to Markdown for AI agents: YouTube, Loom or MP4 to a timestamped transcript, key moments and screenshots. Open source, no account. Powered by Clipy.",
+    "firstSeen": "2026-12-14"
   },
   "cloveric/tarobird": {
     "full_name": "cloveric/tarobird",
@@ -1219,6 +1249,16 @@
     "descriptionEn": "The fast all-in-one Node.js toolkit",
     "firstSeen": "2026-06-24"
   },
+  "nvdriver/nvdriver": {
+    "full_name": "nvdriver/nvdriver",
+    "name": "nvdriver",
+    "url": "https://github.com/nvdriver/nvdriver",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "Clean-room Rust Linux kernel driver for NVIDIA GPUs (Maxwell through Blackwell) with stock 580/620 CUDA, NVML, Vulkan, and DRM/KMS compatibility",
+    "firstSeen": "2026-12-14"
+  },
   "omnigent-ai/omnigent": {
     "full_name": "omnigent-ai/omnigent",
     "name": "omnigent",
@@ -1388,6 +1428,16 @@
     "description": "",
     "descriptionEn": "Optical UI, damped-spring choreography, 512K shallow-water vial, pixel mascots & dual-mode thought suite for Antigravity (GPL-3.0)",
     "firstSeen": "2026-12-08"
+  },
+  "rokartur/rscode": {
+    "full_name": "rokartur/rscode",
+    "name": "rscode",
+    "url": "https://github.com/rokartur/rscode",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "Visual Studio Code, rebuilt in Rust",
+    "firstSeen": "2026-12-14"
   },
   "RoutineMiku/apkstart": {
     "full_name": "RoutineMiku/apkstart",
@@ -1718,6 +1768,16 @@
     "description": "单文件 Rust 本地 AI 搜索引擎与 MCP 服务，支持代码、文档、日志与 JSONL 索引。",
     "descriptionEn": "AI search engine and MCP server for bots and agents. One Rust binary indexes code, docs, logs, JSONL/CSV and PDFs for BM25 full-text, vector and hybrid search, code search without grep, agent memory and RAG. Elasticsearch-compatible API; Corpus Hub serves hundreds of reference memory corpora.",
     "firstSeen": "2026-12-07"
+  },
+  "xsser/agx": {
+    "full_name": "xsser/agx",
+    "name": "agx",
+    "url": "https://github.com/xsser/agx",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "2x your Antigravity & Gemini quota — Bridge Gemini Web Agent (4 Carbon Deep Think) into Antigravity Subagents, Tailscale HTTPS MCP, Vertex AI SDK & Terminal TUI.",
+    "firstSeen": "2026-12-14"
   },
   "xuliang2024/wechat-notify-agent": {
     "full_name": "xuliang2024/wechat-notify-agent",
