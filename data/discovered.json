@@ -269,6 +269,26 @@
     "descriptionEn": "Tool for automatic PS5 executables porting to Linux and Windows",
     "firstSeen": "2026-12-07"
   },
+  "brunnojob/cifuse": {
+    "full_name": "brunnojob/cifuse",
+    "name": "cifuse",
+    "url": "https://github.com/brunnojob/cifuse",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "Turn noisy CI logs into grouped failures, exact evidence and investigation steps. Offline CLI, reusable GitHub Action and bilingual browser workbench. No API keys.",
+    "firstSeen": "2026-12-15"
+  },
+  "brunnojob/reporelief": {
+    "full_name": "brunnojob/reporelief",
+    "name": "reporelief",
+    "url": "https://github.com/brunnojob/reporelief",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "Turn repository maintenance into an actionable plan. Local-first CLI + browser workbench for docs, testing gaps, change impact and CI readiness. Zero dependencies.",
+    "firstSeen": "2026-12-15"
+  },
   "carloslfu/slotstream": {
     "full_name": "carloslfu/slotstream",
     "name": "slotstream",
@@ -318,6 +338,16 @@
     "description": "",
     "descriptionEn": "Screen recorder for Claude Code: show Claude your screen and talk it through. One-command setup for a Record button, /record and /watch. Open source, powered by Clipy.",
     "firstSeen": "2026-12-14"
+  },
+  "clipy-recorder/codex-screen-recorder": {
+    "full_name": "clipy-recorder/codex-screen-recorder",
+    "name": "codex-screen-recorder",
+    "url": "https://github.com/clipy-recorder/codex-screen-recorder",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "Screen recorder for OpenAI Codex: show Codex your screen and talk it through, or let it watch any video. One-command setup. Open source, powered by Clipy.",
+    "firstSeen": "2026-12-15"
   },
   "clipy-recorder/video-to-markdown": {
     "full_name": "clipy-recorder/video-to-markdown",
@@ -569,6 +599,16 @@
     "descriptionEn": "Real time event intelligence, fraud and risk decisioning for financial behavior.",
     "firstSeen": "2026-11-03"
   },
+  "flectar/mail": {
+    "full_name": "flectar/mail",
+    "name": "mail",
+    "url": "https://github.com/flectar/mail",
+    "source": "github-trending",
+    "sourceUrl": "https://github.com/trending?since=weekly",
+    "description": "",
+    "descriptionEn": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
+    "firstSeen": "2026-12-15"
+  },
   "franzenzenhofer/big-arrow-on-the-screen": {
     "full_name": "franzenzenhofer/big-arrow-on-the-screen",
     "name": "big-arrow-on-the-screen",
@@ -709,6 +749,16 @@
     "descriptionEn": "Your Real iPhone or iOS Simulator in your Terminal.",
     "firstSeen": "2026-12-10"
   },
+  "Gradiated/grad": {
+    "full_name": "Gradiated/grad",
+    "name": "grad",
+    "url": "https://github.com/Gradiated/grad",
+    "source": "show-hn",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50893397",
+    "description": "",
+    "descriptionEn": "Open-source post-training stack for developers. Train, evaluate and ship task-specific models.",
+    "firstSeen": "2026-12-14"
+  },
   "gulivan/worker755": {
     "full_name": "gulivan/worker755",
     "name": "worker755",
@@ -778,6 +828,16 @@
     "description": "自动将各类桌面与应用软件封装成 Agent 原生命令行接口的工具集。",
     "descriptionEn": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
     "firstSeen": "2026-12-07"
+  },
+  "HKUDS/Game-Anything": {
+    "full_name": "HKUDS/Game-Anything",
+    "name": "Game-Anything",
+    "url": "https://github.com/HKUDS/Game-Anything",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "Game-Anything: Play Games. Learn Anything",
+    "firstSeen": "2026-12-15"
   },
   "HolyArrs/HolyArrs": {
     "full_name": "HolyArrs/HolyArrs",
@@ -908,6 +968,16 @@
     "description": "",
     "descriptionEn": "Local inference engine optimized for NVIDIA Blackwell",
     "firstSeen": "2026-12-07"
+  },
+  "JJordan0C/owlr-ai": {
+    "full_name": "JJordan0C/owlr-ai",
+    "name": "owlr-ai",
+    "url": "https://github.com/JJordan0C/owlr-ai",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "Watch Claude Code and Codex edit your code live in VS Code: every edit replayed, one group per prompt.",
+    "firstSeen": "2026-12-15"
   },
   "jub0t/Concat": {
     "full_name": "jub0t/Concat",
@@ -1198,6 +1268,16 @@
     "description": "",
     "descriptionEn": "Plug-in media player",
     "firstSeen": "2026-12-07"
+  },
+  "mxhm11cr/WSM": {
+    "full_name": "mxhm11cr/WSM",
+    "name": "WSM",
+    "url": "https://github.com/mxhm11cr/WSM",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "Run Mac apps on Windows in their own windows, with Xcode, iOS Simulator and desktop integration. macOS 27 support is experimental. Download only from the official repository: https://github.com/mxhm11cr/WSM/releases",
+    "firstSeen": "2026-12-15"
   },
   "NandhaKishorM/laya": {
     "full_name": "NandhaKishorM/laya",
