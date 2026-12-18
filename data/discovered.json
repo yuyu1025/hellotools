@@ -1439,6 +1439,16 @@
     "descriptionEn": "Peach: Local-first video metadata scraper and media manager.",
     "firstSeen": "2026-12-07"
   },
+  "Peteroooooooo/remote-control": {
+    "full_name": "Peteroooooooo/remote-control",
+    "name": "remote-control",
+    "url": "https://github.com/Peteroooooooo/remote-control",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "Account-free cross-platform remote desktop, terminal and AI Agent control (Windows, macOS, Linux, Android, iOS).",
+    "firstSeen": "2026-12-18"
+  },
   "pibotspace/PiBot": {
     "full_name": "pibotspace/PiBot",
     "name": "PiBot",
@@ -1588,6 +1598,16 @@
     "description": "",
     "descriptionEn": "The open source ServerOS panel: one place to run the Linux servers you already own.",
     "firstSeen": "2026-12-08"
+  },
+  "shanraisshan/claude-code-best-practice": {
+    "full_name": "shanraisshan/claude-code-best-practice",
+    "name": "claude-code-best-practice",
+    "url": "https://github.com/shanraisshan/claude-code-best-practice",
+    "source": "github-trending",
+    "sourceUrl": "https://github.com/trending?since=weekly",
+    "description": "",
+    "descriptionEn": "from vibe coding to agentic engineering - practice makes claude perfect",
+    "firstSeen": "2026-12-18"
   },
   "sherwinvishesh/clara": {
     "full_name": "sherwinvishesh/clara",
