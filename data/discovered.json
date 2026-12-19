@@ -1289,6 +1289,16 @@
     "descriptionEn": "Plug-in media player",
     "firstSeen": "2026-12-07"
   },
+  "mirabase/mirabase": {
+    "full_name": "mirabase/mirabase",
+    "name": "mirabase",
+    "url": "https://github.com/mirabase/mirabase",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "An open-source context system for AI agents and teams. Agentic Dropbox with memory and more: people and agents share versioned files and knowledge, and each agent gets cited context for its task.",
+    "firstSeen": "2026-12-19"
+  },
   "mxhm11cr/WSM": {
     "full_name": "mxhm11cr/WSM",
     "name": "WSM",
@@ -1509,6 +1519,16 @@
     "descriptionEn": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
     "firstSeen": "2026-12-12"
   },
+  "Ray-lea/Argus": {
+    "full_name": "Ray-lea/Argus",
+    "name": "Argus",
+    "url": "https://github.com/Ray-lea/Argus",
+    "source": "github-trending",
+    "sourceUrl": "https://github.com/trending?since=weekly",
+    "description": "",
+    "descriptionEn": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+    "firstSeen": "2026-12-19"
+  },
   "rddmwmddr/android-ad-cleaner": {
     "full_name": "rddmwmddr/android-ad-cleaner",
     "name": "android-ad-cleaner",
@@ -1579,6 +1599,16 @@
     "descriptionEn": "Windows 上的安卓应用运行器：双击 APK 即装，应用以独立窗口与桌面图标运行，自持 QEMU 运行时",
     "firstSeen": "2026-12-07"
   },
+  "rustyardorg/rustyard": {
+    "full_name": "rustyardorg/rustyard",
+    "name": "rustyard",
+    "url": "https://github.com/rustyardorg/rustyard",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.",
+    "firstSeen": "2026-12-19"
+  },
   "seeARMS/keystone": {
     "full_name": "seeARMS/keystone",
     "name": "keystone",
@@ -1628,6 +1658,16 @@
     "description": "",
     "descriptionEn": "Stop paying top-model prices for easy prompts. A free, open-source router scores every prompt on your machine and sends it to the cheapest model that can do it. Up to 76% less.",
     "firstSeen": "2026-12-12"
+  },
+  "shiyu-coder/Kronos": {
+    "full_name": "shiyu-coder/Kronos",
+    "name": "Kronos",
+    "url": "https://github.com/shiyu-coder/Kronos",
+    "source": "github-trending",
+    "sourceUrl": "https://github.com/trending?since=weekly",
+    "description": "",
+    "descriptionEn": "Kronos: A Foundation Model for the Language of Financial Markets",
+    "firstSeen": "2026-12-19"
   },
   "simplexai-labs/linger": {
     "full_name": "simplexai-labs/linger",
@@ -1949,6 +1989,16 @@
     "descriptionEn": "2x your Antigravity & Gemini quota — Bridge Gemini Web Agent (4 Carbon Deep Think) into Antigravity Subagents, Tailscale HTTPS MCP, Vertex AI SDK & Terminal TUI.",
     "firstSeen": "2026-12-14"
   },
+  "xuliang2024/lowb": {
+    "full_name": "xuliang2024/lowb",
+    "name": "lowb",
+    "url": "https://github.com/xuliang2024/lowb",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API 中转站可用率，内置 AI Agent 采购 CLI。AI subscription & API relay price comparison tracker.",
+    "firstSeen": "2026-12-19"
+  },
   "xuliang2024/wechat-notify-agent": {
     "full_name": "xuliang2024/wechat-notify-agent",
     "name": "wechat-notify-agent",
@@ -1998,6 +2048,16 @@
     "description": "",
     "descriptionEn": "Peat: a fork of Neon's open-source serverless Postgres, kept on the latest PostgreSQL (19), with a Kubernetes operator. Not affiliated with Neon or Databricks.",
     "firstSeen": "2026-11-28"
+  },
+  "zed-industries/gpui": {
+    "full_name": "zed-industries/gpui",
+    "name": "gpui",
+    "url": "https://github.com/zed-industries/gpui",
+    "source": "github-trending",
+    "sourceUrl": "https://github.com/trending?since=weekly",
+    "description": "",
+    "descriptionEn": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+    "firstSeen": "2026-12-19"
   },
   "Zen-Labs-Corp/hatamoto": {
     "full_name": "Zen-Labs-Corp/hatamoto",
