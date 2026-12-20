@@ -899,6 +899,16 @@
     "descriptionEn": "HyScribe: Drop-in WordPress Rust replacement",
     "firstSeen": "2026-12-03"
   },
+  "HyunSeob/droidpod": {
+    "full_name": "HyunSeob/droidpod",
+    "name": "droidpod",
+    "url": "https://github.com/HyunSeob/droidpod",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "Give your AI agent a real phone. Turn a spare Android into a remote MCP server — one APK, no PC, no root.",
+    "firstSeen": "2026-12-20"
+  },
   "INK-Q/agy-fast": {
     "full_name": "INK-Q/agy-fast",
     "name": "agy-fast",
@@ -1609,6 +1619,16 @@
     "descriptionEn": "Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.",
     "firstSeen": "2026-12-19"
   },
+  "SakanaAI/SakanaCode": {
+    "full_name": "SakanaAI/SakanaCode",
+    "name": "SakanaCode",
+    "url": "https://github.com/SakanaAI/SakanaCode",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "Sakana Code: An open-source, extensible coding agent from Sakana AI. It includes Sakana Code CLI, a frontend-agnostic Rust core, and plugin SDKs.",
+    "firstSeen": "2026-12-20"
+  },
   "seeARMS/keystone": {
     "full_name": "seeARMS/keystone",
     "name": "keystone",
@@ -1709,6 +1729,16 @@
     "descriptionEn": "PS2 games in the browser: static recompilation to WebAssembly with a native runtime",
     "firstSeen": "2026-10-12"
   },
+  "stencil-hq/tern": {
+    "full_name": "stencil-hq/tern",
+    "name": "tern",
+    "url": "https://github.com/stencil-hq/tern",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "⌥ Terminal with the workspace wired in. Built by Stencil Labs.",
+    "firstSeen": "2026-12-20"
+  },
   "storytold/craft-anything": {
     "full_name": "storytold/craft-anything",
     "name": "craft-anything",
@@ -1808,6 +1838,16 @@
     "description": "",
     "descriptionEn": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
     "firstSeen": "2026-12-16"
+  },
+  "V3sr/chonk.cpp": {
+    "full_name": "V3sr/chonk.cpp",
+    "name": "chonk.cpp",
+    "url": "https://github.com/V3sr/chonk.cpp",
+    "source": "show-hn",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50956530",
+    "description": "",
+    "descriptionEn": "CUDA extensions for llama.cpp that cache MoE experts in VRAM and overlap PCIe transfers with inference.",
+    "firstSeen": "2026-12-18"
   },
   "valentderah/totk-pc-recomp": {
     "full_name": "valentderah/totk-pc-recomp",
