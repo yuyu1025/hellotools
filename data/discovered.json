@@ -309,6 +309,16 @@
     "descriptionEn": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
     "firstSeen": "2026-12-07"
   },
+  "chen9965/shift": {
+    "full_name": "chen9965/shift",
+    "name": "shift",
+    "url": "https://github.com/chen9965/shift",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "Open-source coding agent harness. Run competing patches in parallel, design tests independently, and compare diffs in Git worktrees. CLI, MCP server, web and desktop.",
+    "firstSeen": "2026-12-21"
+  },
   "chutingyean/Agent-Cockpit": {
     "full_name": "chutingyean/Agent-Cockpit",
     "name": "Agent-Cockpit",
@@ -408,6 +418,16 @@
     "description": "把完整 NES 处理器逻辑编译进开源大语言模型权重里的硬核实验项目。",
     "descriptionEn": "An NES CPU compiled into the weights of a stock Qwen3.5 model",
     "firstSeen": "2026-10-30"
+  },
+  "deepseek-ai/3FS": {
+    "full_name": "deepseek-ai/3FS",
+    "name": "3FS",
+    "url": "https://github.com/deepseek-ai/3FS",
+    "source": "github-trending",
+    "sourceUrl": "https://github.com/trending?since=weekly",
+    "description": "",
+    "descriptionEn": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+    "firstSeen": "2026-12-21"
   },
   "deepseek-ai/dsh-superagent-prototype": {
     "full_name": "deepseek-ai/dsh-superagent-prototype",
@@ -859,6 +879,16 @@
     "descriptionEn": "One self-hosted app for your shows, movies and music.",
     "firstSeen": "2026-11-10"
   },
+  "horizon-rust/horizon": {
+    "full_name": "horizon-rust/horizon",
+    "name": "horizon",
+    "url": "https://github.com/horizon-rust/horizon",
+    "source": "github-trending",
+    "sourceUrl": "https://github.com/trending?since=weekly",
+    "description": "",
+    "descriptionEn": "Minecraft 26.3 rewritten in Rust.",
+    "firstSeen": "2026-12-21"
+  },
   "huami1314/GestaltX": {
     "full_name": "huami1314/GestaltX",
     "name": "GestaltX",
@@ -998,6 +1028,16 @@
     "description": "",
     "descriptionEn": "Watch Claude Code and Codex edit your code live in VS Code: every edit replayed, one group per prompt.",
     "firstSeen": "2026-12-15"
+  },
+  "jonathanmuller/NoModem": {
+    "full_name": "jonathanmuller/NoModem",
+    "name": "NoModem",
+    "url": "https://github.com/jonathanmuller/NoModem",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
+    "firstSeen": "2026-12-21"
   },
   "jub0t/Concat": {
     "full_name": "jub0t/Concat",
@@ -1568,6 +1608,16 @@
     "description": "",
     "descriptionEn": "Self-hosted observability: metrics, logs, traces, dashboards and alerts. Stores data in PostgreSQL or ClickHouse. Accepts OpenTelemetry data.",
     "firstSeen": "2026-12-09"
+  },
+  "RitOnchain/opentick": {
+    "full_name": "RitOnchain/opentick",
+    "name": "opentick",
+    "url": "https://github.com/RitOnchain/opentick",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM, 0 dependencies. No signup, no API keys.",
+    "firstSeen": "2026-12-21"
   },
   "rivet-dev/open-orange": {
     "full_name": "rivet-dev/open-orange",
