@@ -1039,6 +1039,16 @@
     "descriptionEn": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
     "firstSeen": "2026-12-21"
   },
+  "jordanful/supergif": {
+    "full_name": "jordanful/supergif",
+    "name": "supergif",
+    "url": "https://github.com/jordanful/supergif",
+    "source": "show-hn",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50950997",
+    "description": "",
+    "descriptionEn": "A GIF encoder written in Rust. 26–32% smaller files at comparable image quality, using the same GIF89a format since 1989.",
+    "firstSeen": "2026-12-18"
+  },
   "jub0t/Concat": {
     "full_name": "jub0t/Concat",
     "name": "Concat",
@@ -1569,6 +1579,16 @@
     "descriptionEn": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
     "firstSeen": "2026-12-12"
   },
+  "qybaihe/skyphone": {
+    "full_name": "qybaihe/skyphone",
+    "name": "skyphone",
+    "url": "https://github.com/qybaihe/skyphone",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time.",
+    "firstSeen": "2026-12-22"
+  },
   "Ray-lea/Argus": {
     "full_name": "Ray-lea/Argus",
     "name": "Argus",
@@ -1708,6 +1728,16 @@
     "description": "",
     "descriptionEn": "from vibe coding to agentic engineering - practice makes claude perfect",
     "firstSeen": "2026-12-18"
+  },
+  "shellus/phonelink": {
+    "full_name": "shellus/phonelink",
+    "name": "phonelink",
+    "url": "https://github.com/shellus/phonelink",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "用闲置安卓机在浏览器里接打电话、收发短信、切换 BeeSIM。Self-hosted Android calls and SMS over WebRTC.",
+    "firstSeen": "2026-12-22"
   },
   "sherwinvishesh/clara": {
     "full_name": "sherwinvishesh/clara",
