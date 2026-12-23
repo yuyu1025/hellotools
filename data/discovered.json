@@ -1,4 +1,14 @@
 {
+  "0x4m4/hexstrike-ai": {
+    "full_name": "0x4m4/hexstrike-ai",
+    "name": "hexstrike-ai",
+    "url": "https://github.com/0x4m4/hexstrike-ai",
+    "source": "github-trending",
+    "sourceUrl": "https://github.com/trending?since=weekly",
+    "description": "",
+    "descriptionEn": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
+    "firstSeen": "2026-12-23"
+  },
   "0xdeadf1sh/AssemblyForNeovim": {
     "full_name": "0xdeadf1sh/AssemblyForNeovim",
     "name": "AssemblyForNeovim",
@@ -39,6 +49,16 @@
     "descriptionEn": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
     "firstSeen": "2026-12-11"
   },
+  "ACE-Music/ACE-Music-V1-Flash": {
+    "full_name": "ACE-Music/ACE-Music-V1-Flash",
+    "name": "ACE-Music-V1-Flash",
+    "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+    "firstSeen": "2026-12-23"
+  },
   "adrbn/bo2-mac": {
     "full_name": "adrbn/bo2-mac",
     "name": "bo2-mac",
@@ -58,6 +78,16 @@
     "description": "",
     "descriptionEn": "MuseLink securely connects Muse to Windows, Linux & macOS via Muse's official custom connector — no Muse account credentials. Per-Muse tokens, folder-scoped access, sandboxed commands, remote approval.",
     "firstSeen": "2026-12-10"
+  },
+  "AFangTeam/TriBody-Agents": {
+    "full_name": "AFangTeam/TriBody-Agents",
+    "name": "TriBody-Agents",
+    "url": "https://github.com/AFangTeam/TriBody-Agents",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "Multi-agent cockpit and 3D orbit with automatic Antigravity quota and activity tracking. 三体多 Agent 监工台，自动同步反重力额度与忙闲。",
+    "firstSeen": "2026-12-23"
   },
   "agentes-chat/agentes-chat": {
     "full_name": "agentes-chat/agentes-chat",
@@ -148,6 +178,16 @@
     "description": "",
     "descriptionEn": "Open-source screen recorder and video messaging for Show-First Work.",
     "firstSeen": "2026-12-09"
+  },
+  "anomalyco/blood": {
+    "full_name": "anomalyco/blood",
+    "name": "blood",
+    "url": "https://github.com/anomalyco/blood",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "A stupidly fast language for building anything.",
+    "firstSeen": "2026-12-23"
   },
   "anywhere-labs/dsh-desktop": {
     "full_name": "anywhere-labs/dsh-desktop",
@@ -409,6 +449,16 @@
     "descriptionEn": "Agentic ASPM, the open source Snyk alternative. A full security audit in one command",
     "firstSeen": "2026-12-09"
   },
+  "danieldaeschle/rusty-teams": {
+    "full_name": "danieldaeschle/rusty-teams",
+    "name": "rusty-teams",
+    "url": "https://github.com/danieldaeschle/rusty-teams",
+    "source": "github-trending",
+    "sourceUrl": "https://github.com/trending?since=weekly",
+    "description": "",
+    "descriptionEn": "A fast, native Microsoft Teams chat client.",
+    "firstSeen": "2026-12-23"
+  },
   "dbreunig/nesformer": {
     "full_name": "dbreunig/nesformer",
     "name": "nesformer",
@@ -669,6 +719,16 @@
     "descriptionEn": "Private AI meeting notes that stay on your computer. No meeting bot. Free and open source for Mac, Windows and Linux. An alternative to Granola, Otter and Fireflies.",
     "firstSeen": "2026-11-11"
   },
+  "ftooling/fcode": {
+    "full_name": "ftooling/fcode",
+    "name": "fcode",
+    "url": "https://github.com/ftooling/fcode",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "Native Rust coding-agent harness: CLI, Ratatui TUI, Tauri v2 Desktop, MCP, ACP, and built-in /swarm",
+    "firstSeen": "2026-12-23"
+  },
   "gary23w/f-ck_data_brokers": {
     "full_name": "gary23w/f-ck_data_brokers",
     "name": "f-ck_data_brokers",
@@ -869,6 +929,16 @@
     "descriptionEn": "Game-Anything: Play Games. Learn Anything",
     "firstSeen": "2026-12-15"
   },
+  "HKUDS/Vibe-Trading": {
+    "full_name": "HKUDS/Vibe-Trading",
+    "name": "Vibe-Trading",
+    "url": "https://github.com/HKUDS/Vibe-Trading",
+    "source": "github-trending",
+    "sourceUrl": "https://github.com/trending?since=weekly",
+    "description": "",
+    "descriptionEn": "\"Vibe-Trading: Your Personal Trading Agent\"",
+    "firstSeen": "2026-12-23"
+  },
   "HolyArrs/HolyArrs": {
     "full_name": "HolyArrs/HolyArrs",
     "name": "HolyArrs",
@@ -898,6 +968,16 @@
     "description": "",
     "descriptionEn": "An MobileGestalt editor for iOS 27.x, featuring region-code tweaks, device presets, backups.",
     "firstSeen": "2026-12-07"
+  },
+  "HuhDept/WinRust": {
+    "full_name": "HuhDept/WinRust",
+    "name": "WinRust",
+    "url": "https://github.com/HuhDept/WinRust",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe.",
+    "firstSeen": "2026-12-23"
   },
   "Hut-hzf/ung220z-tool": {
     "full_name": "Hut-hzf/ung220z-tool",
@@ -1008,6 +1088,16 @@
     "description": "",
     "descriptionEn": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
     "firstSeen": "2026-12-11"
+  },
+  "JacobTheJacobs/claude-lean": {
+    "full_name": "JacobTheJacobs/claude-lean",
+    "name": "claude-lean",
+    "url": "https://github.com/JacobTheJacobs/claude-lean",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "Claude Code token optimizer. Reduce background requests, prompt overhead and AI coding costs. Benchmarked, open source, no telemetry.",
+    "firstSeen": "2026-12-23"
   },
   "jesdga95/basalt": {
     "full_name": "jesdga95/basalt",
@@ -2218,5 +2308,15 @@
     "description": "",
     "descriptionEn": "VERY experimental Nintendo Switch 2 emulator",
     "firstSeen": "2026-12-07"
+  },
+  "zou172866/Antigravity-agy-dart": {
+    "full_name": "zou172866/Antigravity-agy-dart",
+    "name": "Antigravity-agy-dart",
+    "url": "https://github.com/zou172866/Antigravity-agy-dart",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "Zero-dependency context, prompt-cache, and session-rescue harness for AI coding agents — Google Antigravity, OpenAI Codex (GTP-dart), Claude Code, and DeepSeek Harness.",
+    "firstSeen": "2026-12-23"
   }
 }
