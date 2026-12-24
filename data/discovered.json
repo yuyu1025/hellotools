@@ -429,6 +429,16 @@
     "descriptionEn": "Open-source, self-hosted ADE (agentic development environment) that works like a chat app (IM). Supports Codex, Claude Code, DeepSeek and other terminal agents; your phone picks up any task from your computer at any time. Free on macOS, Windows, iOS, Android.",
     "firstSeen": "2026-12-09"
   },
+  "corpdock-ai/corpdock": {
+    "full_name": "corpdock-ai/corpdock",
+    "name": "corpdock",
+    "url": "https://github.com/corpdock-ai/corpdock",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "CorpDock (企坞) — 面向中小企业的轻量开源企业级 AI Agent 工作台｜2C4G 单机 Docker 3分钟部署 · 飞书/钉钉/企微三端融合 · 多模型/Ollama · 79% KV缓存 · 10接口可插拔 · 通用HITL审批 | Self-Hosted Enterprise AI Agent",
+    "firstSeen": "2026-12-24"
+  },
   "Crokily/pi-durable-bot": {
     "full_name": "Crokily/pi-durable-bot",
     "name": "pi-durable-bot",
@@ -598,6 +608,16 @@
     "description": "",
     "descriptionEn": "US federal income tax forms and instructions as cited, executable, machine-checkable data.",
     "firstSeen": "2026-10-28"
+  },
+  "erfanzar/inferrax": {
+    "full_name": "erfanzar/inferrax",
+    "name": "inferrax",
+    "url": "https://github.com/erfanzar/inferrax",
+    "source": "show-hn",
+    "sourceUrl": "https://news.ycombinator.com/item?id=51022963",
+    "description": "",
+    "descriptionEn": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
+    "firstSeen": "2026-12-23"
   },
   "erkamyaman/safe-anything": {
     "full_name": "erkamyaman/safe-anything",
@@ -1019,6 +1039,16 @@
     "descriptionEn": "Give your AI agent a real phone. Turn a spare Android into a remote MCP server — one APK, no PC, no root.",
     "firstSeen": "2026-12-20"
   },
+  "ihou/DiffCode": {
+    "full_name": "ihou/DiffCode",
+    "name": "DiffCode",
+    "url": "https://github.com/ihou/DiffCode",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "An IDE-grade Git diff, without the IDE. A lightweight native app for Mac, Windows and Linux (about 5 MB to download, 30–50 MB of memory) for reviewing changes — yours, your teammates' or your coding agent's — and committing exactly what you mean.",
+    "firstSeen": "2026-12-24"
+  },
   "INK-Q/agy-fast": {
     "full_name": "INK-Q/agy-fast",
     "name": "agy-fast",
@@ -1168,6 +1198,26 @@
     "description": "",
     "descriptionEn": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
     "firstSeen": "2026-12-08"
+  },
+  "kalil0321/reverse-api-engineer": {
+    "full_name": "kalil0321/reverse-api-engineer",
+    "name": "reverse-api-engineer",
+    "url": "https://github.com/kalil0321/reverse-api-engineer",
+    "source": "github-trending",
+    "sourceUrl": "https://github.com/trending?since=weekly",
+    "description": "",
+    "descriptionEn": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+    "firstSeen": "2026-12-24"
+  },
+  "khang99kl/ai-pentest": {
+    "full_name": "khang99kl/ai-pentest",
+    "name": "ai-pentest",
+    "url": "https://github.com/khang99kl/ai-pentest",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "AI渗透 是面向授权资产的 Web 安全评估工具包（ShopSec Editable Edition）：被动检查、SPA/JS AST 端点枚举、参数 fuzzing、OpenAPI 测试、验证重放，并导出 HTML/JSON/DOCX/SARIF/PDF 报告。",
+    "firstSeen": "2026-12-24"
   },
   "KKKKhazix/agent-autoloop": {
     "full_name": "KKKKhazix/agent-autoloop",
@@ -1599,6 +1649,16 @@
     "descriptionEn": "Peach: Local-first video metadata scraper and media manager.",
     "firstSeen": "2026-12-07"
   },
+  "pepedd864/open-remote": {
+    "full_name": "pepedd864/open-remote",
+    "name": "open-remote",
+    "url": "https://github.com/pepedd864/open-remote",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "OpenRemote · 开源跨平台远程桌面，支持局域网免账号直连和自托管。 | Cross-platform, open-source remote desktop with account-free LAN pairing and self-hosting.",
+    "firstSeen": "2026-12-24"
+  },
   "Peteroooooooo/remote-control": {
     "full_name": "Peteroooooooo/remote-control",
     "name": "remote-control",
@@ -1778,6 +1838,16 @@
     "description": "",
     "descriptionEn": "Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.",
     "firstSeen": "2026-12-19"
+  },
+  "saadkamal/opensky": {
+    "full_name": "saadkamal/opensky",
+    "name": "opensky",
+    "url": "https://github.com/saadkamal/opensky",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
+    "firstSeen": "2026-12-24"
   },
   "SakanaAI/SakanaCode": {
     "full_name": "SakanaAI/SakanaCode",
@@ -1968,6 +2038,16 @@
     "description": "面向生成式界面（Generative UI）的开放协议标准与前端组件库。",
     "descriptionEn": "The Open Standard for Generative UI",
     "firstSeen": "2026-12-07"
+  },
+  "thom-heinrich/piratecontextprotocol": {
+    "full_name": "thom-heinrich/piratecontextprotocol",
+    "name": "piratecontextprotocol",
+    "url": "https://github.com/thom-heinrich/piratecontextprotocol",
+    "source": "show-hn",
+    "sourceUrl": "https://news.ycombinator.com/item?id=51012583",
+    "description": "",
+    "descriptionEn": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it's evil) because opening a link is the one thing almost every AI agent can do. Created by Thom Heinrich.",
+    "firstSeen": "2026-12-22"
   },
   "tiann/iDroid": {
     "full_name": "tiann/iDroid",
