@@ -19,6 +19,16 @@
     "descriptionEn": "Small lua script that shows inline assembly in neovim (x64, aarch64) for C, C++, and Rust.",
     "firstSeen": "2026-11-11"
   },
+  "1jehuang/jcode": {
+    "full_name": "1jehuang/jcode",
+    "name": "jcode",
+    "url": "https://github.com/1jehuang/jcode",
+    "source": "github-trending",
+    "sourceUrl": "https://github.com/trending?since=weekly",
+    "description": "",
+    "descriptionEn": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+    "firstSeen": "2026-12-25"
+  },
   "21stware/bowel": {
     "full_name": "21stware/bowel",
     "name": "bowel",
@@ -189,6 +199,16 @@
     "descriptionEn": "A stupidly fast language for building anything.",
     "firstSeen": "2026-12-23"
   },
+  "anomalyco/rune": {
+    "full_name": "anomalyco/rune",
+    "name": "rune",
+    "url": "https://github.com/anomalyco/rune",
+    "source": "github-trending",
+    "sourceUrl": "https://github.com/trending?since=weekly",
+    "description": "",
+    "descriptionEn": "Rune: Native UI framework",
+    "firstSeen": "2026-12-25"
+  },
   "anywhere-labs/dsh-desktop": {
     "full_name": "anywhere-labs/dsh-desktop",
     "name": "dsh-desktop",
@@ -269,6 +289,16 @@
     "descriptionEn": "A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI.",
     "firstSeen": "2026-12-08"
   },
+  "bharinosha/espectre": {
+    "full_name": "bharinosha/espectre",
+    "name": "espectre",
+    "url": "https://github.com/bharinosha/espectre",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "espectre — adapted from a trending project",
+    "firstSeen": "2026-12-25"
+  },
   "bilawalsidhu/gods-eye-view": {
     "full_name": "bilawalsidhu/gods-eye-view",
     "name": "gods-eye-view",
@@ -328,6 +358,16 @@
     "description": "",
     "descriptionEn": "Turn repository maintenance into an actionable plan. Local-first CLI + browser workbench for docs, testing gaps, change impact and CI readiness. Zero dependencies.",
     "firstSeen": "2026-12-15"
+  },
+  "bubugx/lumo": {
+    "full_name": "bubugx/lumo",
+    "name": "lumo",
+    "url": "https://github.com/bubugx/lumo",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "Lumo · 本地优先的 AI 工作台，支持 Agent 协作、插件扩展与私有部署",
+    "firstSeen": "2026-12-25"
   },
   "carloslfu/slotstream": {
     "full_name": "carloslfu/slotstream",
@@ -1129,6 +1169,16 @@
     "descriptionEn": "Claude Code token optimizer. Reduce background requests, prompt overhead and AI coding costs. Benchmarked, open source, no telemetry.",
     "firstSeen": "2026-12-23"
   },
+  "Jakubantalik/transitions.dev": {
+    "full_name": "Jakubantalik/transitions.dev",
+    "name": "transitions.dev",
+    "url": "https://github.com/Jakubantalik/transitions.dev",
+    "source": "github-trending",
+    "sourceUrl": "https://github.com/trending?since=weekly",
+    "description": "",
+    "descriptionEn": "UI motion agent, a library of 66+ crafted transitions, skills that fits your workflow.",
+    "firstSeen": "2026-12-25"
+  },
   "jesdga95/basalt": {
     "full_name": "jesdga95/basalt",
     "name": "basalt",
@@ -1158,6 +1208,16 @@
     "description": "",
     "descriptionEn": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
     "firstSeen": "2026-12-21"
+  },
+  "joranemla/reverse-api-engineer": {
+    "full_name": "joranemla/reverse-api-engineer",
+    "name": "reverse-api-engineer",
+    "url": "https://github.com/joranemla/reverse-api-engineer",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "reverse-api-engineer — adapted from a trending project",
+    "firstSeen": "2026-12-25"
   },
   "jordanful/supergif": {
     "full_name": "jordanful/supergif",
@@ -1399,6 +1459,16 @@
     "descriptionEn": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
     "firstSeen": "2026-12-08"
   },
+  "manurueda/dardo": {
+    "full_name": "manurueda/dardo",
+    "name": "dardo",
+    "url": "https://github.com/manurueda/dardo",
+    "source": "show-hn",
+    "sourceUrl": "https://news.ycombinator.com/item?id=51011192",
+    "description": "",
+    "descriptionEn": "Tell your Mac what to do. An open-source voice and screen agent in Rust that thinks with your Claude or ChatGPT plan, an API key or a model of your own.",
+    "firstSeen": "2026-12-22"
+  },
   "matheusmongarde/zapflow": {
     "full_name": "matheusmongarde/zapflow",
     "name": "zapflow",
@@ -1418,6 +1488,16 @@
     "description": "面向团队的自托管多 Agent 协作与多执行引擎调度平台。",
     "descriptionEn": "The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted.",
     "firstSeen": "2026-12-07"
+  },
+  "Meenic/firing-order": {
+    "full_name": "Meenic/firing-order",
+    "name": "firing-order",
+    "url": "https://github.com/Meenic/firing-order",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "Engines you can drive from your terminal. Every sound is simulated live in C++",
+    "firstSeen": "2026-12-25"
   },
   "meka-im/google-trends-for-agent": {
     "full_name": "meka-im/google-trends-for-agent",
@@ -2018,6 +2098,16 @@
     "description": "面向 AI Agent 工具调用的统一路由与注册聚合层。",
     "descriptionEn": "OpenRouter for agent tools. Join community here: https://discord.gg/6mQYYfFMAn",
     "firstSeen": "2026-12-07"
+  },
+  "synvia-corp/Open-Higgsfield": {
+    "full_name": "synvia-corp/Open-Higgsfield",
+    "name": "Open-Higgsfield",
+    "url": "https://github.com/synvia-corp/Open-Higgsfield",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "Free, open-source alternative to Higgsfield: AI image, video and audio studio with 240+ models (Seedance, Kling, Veo, FLUX, Wan, MiniMax), AI agent, Ads/Shorts studios, CLI + MCP. Self-host or run on your own GPU. MIT.",
+    "firstSeen": "2026-12-25"
   },
   "Tencent/LoopForge": {
     "full_name": "Tencent/LoopForge",
