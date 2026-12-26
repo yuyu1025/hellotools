@@ -119,6 +119,16 @@
     "descriptionEn": "Find known secrets in your AI coding agent sessions (Claude Code, Codex, Cursor), then guard the next one with local hooks that trace risky commands to the content that dictated them. Open source, no telemetry.",
     "firstSeen": "2026-11-05"
   },
+  "alekseevgrigory/mcp-inspector": {
+    "full_name": "alekseevgrigory/mcp-inspector",
+    "name": "mcp-inspector",
+    "url": "https://github.com/alekseevgrigory/mcp-inspector",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "Mcp Inspector is a debugging tool that connects to MCP servers and shows the tools and resources each one exposes.",
+    "firstSeen": "2026-12-26"
+  },
   "alesha-pro/llm.asm": {
     "full_name": "alesha-pro/llm.asm",
     "name": "llm.asm",
@@ -1039,6 +1049,16 @@
     "descriptionEn": "Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe.",
     "firstSeen": "2026-12-23"
   },
+  "hungmukherjee/dhi-mike": {
+    "full_name": "hungmukherjee/dhi-mike",
+    "name": "dhi-mike",
+    "url": "https://github.com/hungmukherjee/dhi-mike",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "Dhi Mike is a background utility built by its solo developer for Windows users who want a lightweight always-on companion, with quick-access hotkeys and a simple settings panel for daily tasks.",
+    "firstSeen": "2026-12-26"
+  },
   "Hut-hzf/ung220z-tool": {
     "full_name": "Hut-hzf/ung220z-tool",
     "name": "ung220z-tool",
@@ -1088,6 +1108,16 @@
     "description": "",
     "descriptionEn": "An IDE-grade Git diff, without the IDE. A lightweight native app for Mac, Windows and Linux (about 5 MB to download, 30–50 MB of memory) for reviewing changes — yours, your teammates' or your coding agent's — and committing exactly what you mean.",
     "firstSeen": "2026-12-24"
+  },
+  "imetn/homelab-os": {
+    "full_name": "imetn/homelab-os",
+    "name": "homelab-os",
+    "url": "https://github.com/imetn/homelab-os",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "OpenWrt 家用网关控制台 / A self-hosted console for OpenWrt home gateways",
+    "firstSeen": "2026-12-26"
   },
   "INK-Q/agy-fast": {
     "full_name": "INK-Q/agy-fast",
@@ -1778,6 +1808,16 @@
     "description": "从电脑或手机统一操控 Claude Code、Codex 等多个本地编程 Agent 的图形界面。",
     "descriptionEn": "The best way to control Claude Code, Codex and more from any computer or phone",
     "firstSeen": "2026-12-07"
+  },
+  "pingdotgg/t3os": {
+    "full_name": "pingdotgg/t3os",
+    "name": "t3os",
+    "url": "https://github.com/pingdotgg/t3os",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "An OS for your agents. Pretty sloppy. Early alpha. Be careful.",
+    "firstSeen": "2026-12-26"
   },
   "pithings/unkernel": {
     "full_name": "pithings/unkernel",
