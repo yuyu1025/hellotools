@@ -349,6 +349,16 @@
     "descriptionEn": "Tool for automatic PS5 executables porting to Linux and Windows",
     "firstSeen": "2026-12-07"
   },
+  "bradleyn95/beckhoff-twincat": {
+    "full_name": "bradleyn95/beckhoff-twincat",
+    "name": "beckhoff-twincat",
+    "url": "https://github.com/bradleyn95/beckhoff-twincat",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "For automation engineers deploying Beckhoff hardware, TwinCAT 3 is the Windows suite that programs PLCs, motion control, and I/O from a single IDE.",
+    "firstSeen": "2026-12-27"
+  },
   "brunnojob/cifuse": {
     "full_name": "brunnojob/cifuse",
     "name": "cifuse",
@@ -578,6 +588,16 @@
     "description": "",
     "descriptionEn": "An open-source, faster Devin alternative",
     "firstSeen": "2026-11-20"
+  },
+  "Ding-megan2004/soundtoys-decapitator": {
+    "full_name": "Ding-megan2004/soundtoys-decapitator",
+    "name": "soundtoys-decapitator",
+    "url": "https://github.com/Ding-megan2004/soundtoys-decapitator",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "Soundtoys Decapitator brings the company's analog saturation modeler to Windows mixing sessions, with five distinct distortion characters and a tone control for shaping driven signals.",
+    "firstSeen": "2026-12-27"
   },
   "dmtrKovalenko/fframes": {
     "full_name": "dmtrKovalenko/fframes",
@@ -879,6 +899,16 @@
     "descriptionEn": "Browser editor for homelab network diagrams that knows switch ports, VLANs, servers and VMs. Describe your lab or let an AI do it, then fine-tune by drag and drop. C#/Blazor.",
     "firstSeen": "2026-12-08"
   },
+  "google/GNM": {
+    "full_name": "google/GNM",
+    "name": "GNM",
+    "url": "https://github.com/google/GNM",
+    "source": "github-trending",
+    "sourceUrl": "https://github.com/trending?since=weekly",
+    "description": "",
+    "descriptionEn": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+    "firstSeen": "2026-12-27"
+  },
   "govijr/fix-storage": {
     "full_name": "govijr/fix-storage",
     "name": "fix-storage",
@@ -929,6 +959,16 @@
     "descriptionEn": "A browser game where an AI manager thinks you are its subagent. Play at worker755.com",
     "firstSeen": "2026-11-22"
   },
+  "hacksider/Deep-Live-Cam": {
+    "full_name": "hacksider/Deep-Live-Cam",
+    "name": "Deep-Live-Cam",
+    "url": "https://github.com/hacksider/Deep-Live-Cam",
+    "source": "github-trending",
+    "sourceUrl": "https://github.com/trending?since=weekly",
+    "description": "",
+    "descriptionEn": "real time face swap and one-click video deepfake with only a single image",
+    "firstSeen": "2026-12-27"
+  },
   "havenicec/google-qr-sms-helper": {
     "full_name": "havenicec/google-qr-sms-helper",
     "name": "google-qr-sms-helper",
@@ -968,6 +1008,16 @@
     "description": "",
     "descriptionEn": "不压缩包 Evihcra：生成更大的标准压缩包，不填充无效数据。C++ / Win32 + GDI+ / CLI。",
     "firstSeen": "2026-12-09"
+  },
+  "Highdeeplab81/lazygit": {
+    "full_name": "Highdeeplab81/lazygit",
+    "name": "lazygit",
+    "url": "https://github.com/Highdeeplab81/lazygit",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "For terminal-based developers, Lazygit is the Go app that stages commits, resolves conflicts, and browses branches with keyboard shortcuts.",
+    "firstSeen": "2026-12-27"
   },
   "hindsightai/hindsight": {
     "full_name": "hindsightai/hindsight",
@@ -1128,6 +1178,16 @@
     "description": "",
     "descriptionEn": "Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40%) without affecting native UI or diffs.",
     "firstSeen": "2026-12-08"
+  },
+  "italianconcerto/roguelm": {
+    "full_name": "italianconcerto/roguelm",
+    "name": "roguelm",
+    "url": "https://github.com/italianconcerto/roguelm",
+    "source": "show-hn",
+    "sourceUrl": "https://news.ycombinator.com/item?id=51051890",
+    "description": "",
+    "descriptionEn": "Refusal removal for open-weight LLMs by rotating MLP neurons",
+    "firstSeen": "2026-12-25"
   },
   "itsthecsguy/ratchet": {
     "full_name": "itsthecsguy/ratchet",
@@ -1359,6 +1419,16 @@
     "descriptionEn": "Show the battery level of wireless mice, headsets, keyboards and controllers on the Windows 10/11 taskbar. Lightweight tray app, no vendor software needed. Supports Logitech, Razer, SteelSeries, Corsair, HyperX, Glorious, PS4/PS5 DualSense, Xbox and Bluetooth devices.",
     "firstSeen": "2026-12-13"
   },
+  "KrisWuli006/k-graph-saas": {
+    "full_name": "KrisWuli006/k-graph-saas",
+    "name": "k-graph-saas",
+    "url": "https://github.com/KrisWuli006/k-graph-saas",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "GraphRAG 企业知识库与知识图谱｜从 PDF、Word 和网页抽取实体与关系，支持 RAG 问答、知识图谱可视化、跨文档溯源和 Docker 私有化部署。Self-hosted, multi-tenant knowledge graph SaaS. Combine Neo4j and Milvus for hybrid search and document Q&A with source citations. Includes an MCP server.",
+    "firstSeen": "2026-12-27"
+  },
   "l0ng-ai/openidea": {
     "full_name": "l0ng-ai/openidea",
     "name": "openidea",
@@ -1509,6 +1579,16 @@
     "descriptionEn": "🤖 Seu WhatsApp virou CRM. Grátis e open source: atendimento, funil Kanban, Pix, agenda e agentes de IA (Claude, GPT, Gemini) rodando no seu PC ou VPS.",
     "firstSeen": "2026-12-10"
   },
+  "MaxGramser/homeassistant_espscreen": {
+    "full_name": "MaxGramser/homeassistant_espscreen",
+    "name": "homeassistant_espscreen",
+    "url": "https://github.com/MaxGramser/homeassistant_espscreen",
+    "source": "show-hn",
+    "sourceUrl": "https://news.ycombinator.com/item?id=51059526",
+    "description": "",
+    "descriptionEn": "Tessera: beautiful, easy touch screens for Home Assistant on affordable ESP32 panels, 2.8 to 10.1 inch (CYD, Guition, Waveshare). Drag-and-drop editor, no YAML, no MQTT.",
+    "firstSeen": "2026-12-26"
+  },
   "mdiri-ai/SoduWork": {
     "full_name": "mdiri-ai/SoduWork",
     "name": "SoduWork",
@@ -1608,6 +1688,16 @@
     "description": "",
     "descriptionEn": "An open-source context system for AI agents and teams. Agentic Dropbox with memory and more: people and agents share versioned files and knowledge, and each agent gets cited context for its task.",
     "firstSeen": "2026-12-19"
+  },
+  "MukeshHarris2/embarcadero-dbartisan-2024": {
+    "full_name": "MukeshHarris2/embarcadero-dbartisan-2024",
+    "name": "embarcadero-dbartisan-2024",
+    "url": "https://github.com/MukeshHarris2/embarcadero-dbartisan-2024",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "Dbartisan 2024; database administration and development IDE for Windows desktop; schema browsing, SQL editing and cross-platform object management. DBAs and data engineers.",
+    "firstSeen": "2026-12-27"
   },
   "mxhm11cr/WSM": {
     "full_name": "mxhm11cr/WSM",
@@ -1848,6 +1938,16 @@
     "description": "",
     "descriptionEn": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
     "firstSeen": "2026-12-12"
+  },
+  "querywarm2/oracle-sql-developer": {
+    "full_name": "querywarm2/oracle-sql-developer",
+    "name": "oracle-sql-developer",
+    "url": "https://github.com/querywarm2/oracle-sql-developer",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "For database developers and DBAs, Oracle SQL Developer is the free IDE for browsing schemas, writing and running SQL, and tuning PL/SQL.",
+    "firstSeen": "2026-12-27"
   },
   "qybaihe/skyphone": {
     "full_name": "qybaihe/skyphone",
@@ -2149,6 +2249,16 @@
     "descriptionEn": "Free, open-source alternative to Higgsfield: AI image, video and audio studio with 240+ models (Seedance, Kling, Veo, FLUX, Wan, MiniMax), AI agent, Ads/Shorts studios, CLI + MCP. Self-host or run on your own GPU. MIT.",
     "firstSeen": "2026-12-25"
   },
+  "TargetZero1/paperbat": {
+    "full_name": "TargetZero1/paperbat",
+    "name": "paperbat",
+    "url": "https://github.com/TargetZero1/paperbat",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "Free, offline PDF editor built in pure Rust. 6.3 MB desktop app (Tauri + Leptos WASM), 36-command CLI, and 23-tool sandboxed MCP server.",
+    "firstSeen": "2026-12-27"
+  },
   "Tencent/LoopForge": {
     "full_name": "Tencent/LoopForge",
     "name": "LoopForge",
@@ -2238,6 +2348,16 @@
     "description": "",
     "descriptionEn": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
     "firstSeen": "2026-12-07"
+  },
+  "Vargascharles87/jetbrains-fleet-1-30": {
+    "full_name": "Vargascharles87/jetbrains-fleet-1-30",
+    "name": "jetbrains-fleet-1-30",
+    "url": "https://github.com/Vargascharles87/jetbrains-fleet-1-30",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "For developers switching editors, JetBrains Fleet 1.30 is the lightweight IDE that opens projects instantly and adds language tooling as needed.",
+    "firstSeen": "2026-12-27"
   },
   "vercel-labs/ui": {
     "full_name": "vercel-labs/ui",
