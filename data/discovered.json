@@ -159,6 +159,16 @@
     "descriptionEn": "Free, open-source macOS disk cleaner made for developers' Macs. Explains every gigabyte in plain English with a danger level, never sends your data anywhere, and removes nothing you have not confirmed.",
     "firstSeen": "2026-12-09"
   },
+  "amy-online/segger-j-link": {
+    "full_name": "amy-online/segger-j-link",
+    "name": "segger-j-link",
+    "url": "https://github.com/amy-online/segger-j-link",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "For embedded firmware developers, Segger J Link is the debug probe that flashes and steps through code on ARM microcontrollers over USB and JTAG or SWD.",
+    "firstSeen": "2026-12-28"
+  },
   "anefzaoui/misterdownloadmanager": {
     "full_name": "anefzaoui/misterdownloadmanager",
     "name": "misterdownloadmanager",
@@ -749,6 +759,16 @@
     "descriptionEn": "Craft Anything for DeepSeek Harness: mcp__craft__* MCP bridge to the local craft-anything CLI, with a clean-room/deep mode switch in the composer, a status page, a CLI runner and a SHA256-verified installer. 把 Craft Anything 接入 DSH 的插件。",
     "firstSeen": "2026-12-09"
   },
+  "FastGroup799/ti-code-composer-studio": {
+    "full_name": "FastGroup799/ti-code-composer-studio",
+    "name": "ti-code-composer-studio",
+    "url": "https://github.com/FastGroup799/ti-code-composer-studio",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "TI Code Composer Studio; embedded firmware IDE for Windows desktop; C/C++ compilation, real-time debugging and hardware trace analysis. Embedded systems engineers.",
+    "firstSeen": "2026-12-28"
+  },
   "figma/mcp-server-guide": {
     "full_name": "figma/mcp-server-guide",
     "name": "mcp-server-guide",
@@ -818,6 +838,26 @@
     "description": "",
     "descriptionEn": "Native Rust coding-agent harness: CLI, Ratatui TUI, Tauri v2 Desktop, MCP, ACP, and built-in /swarm",
     "firstSeen": "2026-12-23"
+  },
+  "fursonek/smooth": {
+    "full_name": "fursonek/smooth",
+    "name": "smooth",
+    "url": "https://github.com/fursonek/smooth",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+    "firstSeen": "2026-12-28"
+  },
+  "Gamer92000/echo-dot-assist": {
+    "full_name": "Gamer92000/echo-dot-assist",
+    "name": "echo-dot-assist",
+    "url": "https://github.com/Gamer92000/echo-dot-assist",
+    "source": "github-trending",
+    "sourceUrl": "https://github.com/trending?since=weekly",
+    "description": "",
+    "descriptionEn": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
+    "firstSeen": "2026-12-28"
   },
   "gary23w/f-ck_data_brokers": {
     "full_name": "gary23w/f-ck_data_brokers",
@@ -1148,6 +1188,16 @@
     "description": "",
     "descriptionEn": "Give your AI agent a real phone. Turn a spare Android into a remote MCP server — one APK, no PC, no root.",
     "firstSeen": "2026-12-20"
+  },
+  "Idesouth/slate-digital-virtual-mix-rack": {
+    "full_name": "Idesouth/slate-digital-virtual-mix-rack",
+    "name": "slate-digital-virtual-mix-rack",
+    "url": "https://github.com/Idesouth/slate-digital-virtual-mix-rack",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "For mixing engineers, Slate Digital Virtual Mix Rack is the Windows plugin that combines console emulations and processors into one modular channel strip.",
+    "firstSeen": "2026-12-28"
   },
   "ihou/DiffCode": {
     "full_name": "ihou/DiffCode",
@@ -1809,6 +1859,26 @@
     "descriptionEn": "OpenAI Plugins",
     "firstSeen": "2026-12-16"
   },
+  "opendev50/devart-dbforge-studio-sql-server-7": {
+    "full_name": "opendev50/devart-dbforge-studio-sql-server-7",
+    "name": "devart-dbforge-studio-sql-server-7",
+    "url": "https://github.com/opendev50/devart-dbforge-studio-sql-server-7",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "For SQL Server database developers, Devart dbForge Studio for SQL Server is the Windows IDE that handles schema design, query building, and data editing in one place.",
+    "firstSeen": "2026-12-28"
+  },
+  "openhackai/OpenHack": {
+    "full_name": "openhackai/OpenHack",
+    "name": "OpenHack",
+    "url": "https://github.com/openhackai/OpenHack",
+    "source": "github-trending",
+    "sourceUrl": "https://github.com/trending?since=weekly",
+    "description": "",
+    "descriptionEn": "The #1 Open Source Pentest Harness",
+    "firstSeen": "2026-12-28"
+  },
   "opensetlabs/openset-llm": {
     "full_name": "opensetlabs/openset-llm",
     "name": "openset-llm",
@@ -1818,6 +1888,16 @@
     "description": "",
     "descriptionEn": "Fast local LLM inference on plain CPUs. No GPU, 8 GB of RAM. OpenAI-compatible server.",
     "firstSeen": "2026-12-08"
+  },
+  "oscott21/jetbrains-dataspell-2024-3": {
+    "full_name": "oscott21/jetbrains-dataspell-2024-3",
+    "name": "jetbrains-dataspell-2024-3",
+    "url": "https://github.com/oscott21/jetbrains-dataspell-2024-3",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "JetBrains DataSpell 2024.3; data science IDE for the Windows desktop; Jupyter notebook support, DataFrame inspection and SQL cells. Python and R analysts.",
+    "firstSeen": "2026-12-28"
   },
   "Parcha-ai/agentrun": {
     "full_name": "Parcha-ai/agentrun",
@@ -1838,6 +1918,16 @@
     "description": "",
     "descriptionEn": "A browser built for agents - no focus stealing, a tiny footprint, all tabs in one view.",
     "firstSeen": "2026-11-14"
+  },
+  "paynekevin/dbeaver-ultimate-24": {
+    "full_name": "paynekevin/dbeaver-ultimate-24",
+    "name": "dbeaver-ultimate-24",
+    "url": "https://github.com/paynekevin/dbeaver-ultimate-24",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "For database administrators and analysts, DBeaver Ultimate 24 is the Windows client that connects to any SQL database and manages schemas, queries, and data migrations.",
+    "firstSeen": "2026-12-28"
   },
   "peach-mitao/peach": {
     "full_name": "peach-mitao/peach",
@@ -1978,6 +2068,16 @@
     "description": "",
     "descriptionEn": "关掉国产安卓手机系统里的广告、热搜、资讯推荐和营销推送。不 root，可还原，支持 AI 智能体一键执行。",
     "firstSeen": "2026-12-07"
+  },
+  "Redbuildstone21/razorsql-10": {
+    "full_name": "Redbuildstone21/razorsql-10",
+    "name": "razorsql-10",
+    "url": "https://github.com/Redbuildstone21/razorsql-10",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "RazorSQL is a database query and administration tool that lets developers browse, edit, and run SQL across dozens of database engines from one interface.",
+    "firstSeen": "2026-12-28"
   },
   "reladraw/reladraw": {
     "full_name": "reladraw/reladraw",
@@ -2188,6 +2288,16 @@
     "description": "将 PS2 游戏静态重编译为 WebAssembly，直接在浏览器中以原生性能运行。",
     "descriptionEn": "PS2 games in the browser: static recompilation to WebAssembly with a native runtime",
     "firstSeen": "2026-10-12"
+  },
+  "spytensor/muster": {
+    "full_name": "spytensor/muster",
+    "name": "muster",
+    "url": "https://github.com/spytensor/muster",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "Open-source alternative to Tencent WorkBuddy and Microsoft Agent 365. An enterprise agent workspace with the control plane built in: web, desktop and iOS clients, agent registry, policy gateway, approvals, traces, audit log. Sign-in with Feishu, WeCom, DingTalk or SSO. Self-hosted, built on OpenClaw.",
+    "firstSeen": "2026-12-28"
   },
   "stencil-hq/tern": {
     "full_name": "stencil-hq/tern",
@@ -2418,6 +2528,16 @@
     "description": "",
     "descriptionEn": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
     "firstSeen": "2026-12-16"
+  },
+  "Wan-Video/Wan2.2": {
+    "full_name": "Wan-Video/Wan2.2",
+    "name": "Wan2.2",
+    "url": "https://github.com/Wan-Video/Wan2.2",
+    "source": "github-trending",
+    "sourceUrl": "https://github.com/trending?since=monthly",
+    "description": "",
+    "descriptionEn": "Wan: Open and Advanced Large-Scale Video Generative Models",
+    "firstSeen": "2026-12-28"
   },
   "Wangdev0/ebti": {
     "full_name": "Wangdev0/ebti",
