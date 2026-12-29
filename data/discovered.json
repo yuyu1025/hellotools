@@ -189,6 +189,16 @@
     "descriptionEn": "中文版 AI 姿势参考图库 · 1439 组 / 2878 张图片 / 完整汉化 · 零依赖静态画廊",
     "firstSeen": "2026-12-07"
   },
+  "ankitro5s6392/bruno": {
+    "full_name": "ankitro5s6392/bruno",
+    "name": "bruno",
+    "url": "https://github.com/ankitro5s6392/bruno",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "Bruno is an API client built by usebruno for exploring and testing HTTP requests, with a local-first collection format and Git-friendly file storage, available as a Windows desktop app.",
+    "firstSeen": "2026-12-29"
+  },
   "ankurmans/caldrin-search-oss": {
     "full_name": "ankurmans/caldrin-search-oss",
     "name": "caldrin-search-oss",
@@ -228,6 +238,16 @@
     "description": "",
     "descriptionEn": "Rune: Native UI framework",
     "firstSeen": "2026-12-25"
+  },
+  "anthropics/sandbox-runtime": {
+    "full_name": "anthropics/sandbox-runtime",
+    "name": "sandbox-runtime",
+    "url": "https://github.com/anthropics/sandbox-runtime",
+    "source": "github-trending",
+    "sourceUrl": "https://github.com/trending?since=weekly",
+    "description": "",
+    "descriptionEn": "A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.",
+    "firstSeen": "2026-12-29"
   },
   "anywhere-labs/dsh-desktop": {
     "full_name": "anywhere-labs/dsh-desktop",
@@ -269,6 +289,16 @@
     "descriptionEn": "The cross-harness, self-improving memory layer for AI agents. Join our community: https://discord.com/invite/zdNChS2fBu",
     "firstSeen": "2026-12-09"
   },
+  "azakhary/humanoit": {
+    "full_name": "azakhary/humanoit",
+    "name": "humanoit",
+    "url": "https://github.com/azakhary/humanoit",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
+    "firstSeen": "2026-12-29"
+  },
   "Azzurriii/egron": {
     "full_name": "Azzurriii/egron",
     "name": "egron",
@@ -298,6 +328,16 @@
     "description": "百度开源的长文档一次性端到端 OCR 解析引擎。",
     "descriptionEn": "Unlimited OCR Works: Welcome the Era of One-shot Long-horizon Parsing.",
     "firstSeen": "2026-12-07"
+  },
+  "bearplus321/fossil": {
+    "full_name": "bearplus321/fossil",
+    "name": "fossil",
+    "url": "https://github.com/bearplus321/fossil",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "Fossil is a version control system that tracks source code changes and syncs repositories across machines with built-in wiki and bug tracking.",
+    "firstSeen": "2026-12-29"
   },
   "beautifulrem/tdl-next": {
     "full_name": "beautifulrem/tdl-next",
@@ -348,6 +388,16 @@
     "description": "",
     "descriptionEn": "Autonomous Hacking Agent for Red Team",
     "firstSeen": "2026-12-10"
+  },
+  "boxd-sh/virtax": {
+    "full_name": "boxd-sh/virtax",
+    "name": "virtax",
+    "url": "https://github.com/boxd-sh/virtax",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "Fast microVMs with orchestration, storage and networking under one API.",
+    "firstSeen": "2026-12-29"
   },
   "boykopovar/AnyPS5": {
     "full_name": "boykopovar/AnyPS5",
@@ -498,6 +548,16 @@
     "description": "",
     "descriptionEn": "Open-source, self-hosted ADE (agentic development environment) that works like a chat app (IM). Supports Codex, Claude Code, DeepSeek and other terminal agents; your phone picks up any task from your computer at any time. Free on macOS, Windows, iOS, Android.",
     "firstSeen": "2026-12-09"
+  },
+  "coolcloud64/arduino-cli": {
+    "full_name": "coolcloud64/arduino-cli",
+    "name": "arduino-cli",
+    "url": "https://github.com/coolcloud64/arduino-cli",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "Compiles and uploads sketches to Arduino boards from the command line with Arduino CLI.",
+    "firstSeen": "2026-12-29"
   },
   "corpdock-ai/corpdock": {
     "full_name": "corpdock-ai/corpdock",
@@ -749,6 +809,16 @@
     "descriptionEn": "基于 Shizuku 免 Root 清除国产安卓 SystemHelper、RegService 等系统预装隐私数据收集模块",
     "firstSeen": "2026-12-12"
   },
+  "facebookresearch/stem-fission": {
+    "full_name": "facebookresearch/stem-fission",
+    "name": "stem-fission",
+    "url": "https://github.com/facebookresearch/stem-fission",
+    "source": "show-hn",
+    "sourceUrl": "https://news.ycombinator.com/item?id=51094636",
+    "description": "",
+    "descriptionEn": "Stem Fission is a state of the art audio source separation model. It takes a song as input, and splits it into vocals, bass, drums, and other instruments.",
+    "firstSeen": "2026-12-28"
+  },
   "Fanqi89/dsh-craft-anything": {
     "full_name": "Fanqi89/dsh-craft-anything",
     "name": "dsh-craft-anything",
@@ -798,6 +868,16 @@
     "description": "",
     "descriptionEn": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
     "firstSeen": "2026-12-15"
+  },
+  "FloresKemal/new-relic": {
+    "full_name": "FloresKemal/new-relic",
+    "name": "new-relic",
+    "url": "https://github.com/FloresKemal/new-relic",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "Monitors applications, infrastructure and logs with alerts and dashboards in the observability platform New Relic.",
+    "firstSeen": "2026-12-29"
   },
   "franzenzenhofer/big-arrow-on-the-screen": {
     "full_name": "franzenzenhofer/big-arrow-on-the-screen",
@@ -939,6 +1019,16 @@
     "descriptionEn": "Browser editor for homelab network diagrams that knows switch ports, VLANs, servers and VMs. Describe your lab or let an AI do it, then fine-tune by drag and drop. C#/Blazor.",
     "firstSeen": "2026-12-08"
   },
+  "google-gemini/demolab": {
+    "full_name": "google-gemini/demolab",
+    "name": "demolab",
+    "url": "https://github.com/google-gemini/demolab",
+    "source": "github-trending",
+    "sourceUrl": "https://github.com/trending?since=monthly",
+    "description": "",
+    "descriptionEn": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+    "firstSeen": "2026-12-29"
+  },
   "google/GNM": {
     "full_name": "google/GNM",
     "name": "GNM",
@@ -948,6 +1038,16 @@
     "description": "",
     "descriptionEn": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
     "firstSeen": "2026-12-27"
+  },
+  "google/or-tools": {
+    "full_name": "google/or-tools",
+    "name": "or-tools",
+    "url": "https://github.com/google/or-tools",
+    "source": "github-trending",
+    "sourceUrl": "https://github.com/trending?since=weekly",
+    "description": "",
+    "descriptionEn": "Google's Operations Research tools:",
+    "firstSeen": "2026-12-29"
   },
   "govijr/fix-storage": {
     "full_name": "govijr/fix-storage",
@@ -1419,6 +1519,16 @@
     "descriptionEn": "AI渗透 是面向授权资产的 Web 安全评估工具包（ShopSec Editable Edition）：被动检查、SPA/JS AST 端点枚举、参数 fuzzing、OpenAPI 测试、验证重放，并导出 HTML/JSON/DOCX/SARIF/PDF 报告。",
     "firstSeen": "2026-12-24"
   },
+  "khanhcole/slate-digital-fg-x": {
+    "full_name": "khanhcole/slate-digital-fg-x",
+    "name": "slate-digital-fg-x",
+    "url": "https://github.com/khanhcole/slate-digital-fg-x",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "Models, mixes and masters virtual analog drum tones in the Windows plugin Slate Digital FG-X.",
+    "firstSeen": "2026-12-29"
+  },
   "KKKKhazix/agent-autoloop": {
     "full_name": "KKKKhazix/agent-autoloop",
     "name": "agent-autoloop",
@@ -1819,6 +1929,16 @@
     "descriptionEn": "Clean-room Rust Linux kernel driver for NVIDIA GPUs (Maxwell through Blackwell) with stock 580/620 CUDA, NVML, Vulkan, and DRM/KMS compatibility",
     "firstSeen": "2026-12-14"
   },
+  "NVIDIA/NOCA": {
+    "full_name": "NVIDIA/NOCA",
+    "name": "NOCA",
+    "url": "https://github.com/NVIDIA/NOCA",
+    "source": "github-trending",
+    "sourceUrl": "https://github.com/trending?since=weekly",
+    "description": "",
+    "descriptionEn": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+    "firstSeen": "2026-12-29"
+  },
   "omnigent-ai/omnigent": {
     "full_name": "omnigent-ai/omnigent",
     "name": "omnigent",
@@ -1859,6 +1979,16 @@
     "descriptionEn": "OpenAI Plugins",
     "firstSeen": "2026-12-16"
   },
+  "opendatalab/MinerU": {
+    "full_name": "opendatalab/MinerU",
+    "name": "MinerU",
+    "url": "https://github.com/opendatalab/MinerU",
+    "source": "github-trending",
+    "sourceUrl": "https://github.com/trending?since=weekly",
+    "description": "",
+    "descriptionEn": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+    "firstSeen": "2026-12-29"
+  },
   "opendev50/devart-dbforge-studio-sql-server-7": {
     "full_name": "opendev50/devart-dbforge-studio-sql-server-7",
     "name": "devart-dbforge-studio-sql-server-7",
@@ -1898,6 +2028,26 @@
     "description": "",
     "descriptionEn": "JetBrains DataSpell 2024.3; data science IDE for the Windows desktop; Jupyter notebook support, DataFrame inspection and SQL cells. Python and R analysts.",
     "firstSeen": "2026-12-28"
+  },
+  "oy-ai/konyok": {
+    "full_name": "oy-ai/konyok",
+    "name": "konyok",
+    "url": "https://github.com/oy-ai/konyok",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "Local LLM inference engine in Rust for Macs with Apple silicon. More than 2x llama.cpp at 64 parallel requests. OpenAI-compatible server, GGUF, continuous batching, MTP.",
+    "firstSeen": "2026-12-29"
+  },
+  "Panniantong/Agent-Reach": {
+    "full_name": "Panniantong/Agent-Reach",
+    "name": "Agent-Reach",
+    "url": "https://github.com/Panniantong/Agent-Reach",
+    "source": "github-trending",
+    "sourceUrl": "https://github.com/trending?since=weekly",
+    "description": "",
+    "descriptionEn": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+    "firstSeen": "2026-12-29"
   },
   "Parcha-ai/agentrun": {
     "full_name": "Parcha-ai/agentrun",
