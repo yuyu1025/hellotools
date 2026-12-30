@@ -549,6 +549,16 @@
     "descriptionEn": "Open-source, self-hosted ADE (agentic development environment) that works like a chat app (IM). Supports Codex, Claude Code, DeepSeek and other terminal agents; your phone picks up any task from your computer at any time. Free on macOS, Windows, iOS, Android.",
     "firstSeen": "2026-12-09"
   },
+  "colombo-77/Trapman": {
+    "full_name": "colombo-77/Trapman",
+    "name": "Trapman",
+    "url": "https://github.com/colombo-77/Trapman",
+    "source": "show-hn",
+    "sourceUrl": "https://news.ycombinator.com/item?id=51102137",
+    "description": "",
+    "descriptionEn": "Endless honeypot maze for AI attack agents",
+    "firstSeen": "2026-12-29"
+  },
   "coolcloud64/arduino-cli": {
     "full_name": "coolcloud64/arduino-cli",
     "name": "arduino-cli",
@@ -878,6 +888,16 @@
     "description": "",
     "descriptionEn": "Monitors applications, infrastructure and logs with alerts and dashboards in the observability platform New Relic.",
     "firstSeen": "2026-12-29"
+  },
+  "forgeblack07/termius": {
+    "full_name": "forgeblack07/termius",
+    "name": "termius",
+    "url": "https://github.com/forgeblack07/termius",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "For sysadmins managing mixed server fleets, Termius is the Windows SSH client that organizes hosts into vaults and syncs sessions across devices.",
+    "firstSeen": "2026-12-30"
   },
   "franzenzenhofer/big-arrow-on-the-screen": {
     "full_name": "franzenzenhofer/big-arrow-on-the-screen",
@@ -1539,6 +1559,16 @@
     "descriptionEn": "让你的命令行 Agent 在后台自己接活、自己跟进到底；平时不烦你，遇到拿不准的事才发卡片找你拍板。",
     "firstSeen": "2026-12-08"
   },
+  "kklemon/gpucc": {
+    "full_name": "kklemon/gpucc",
+    "name": "gpucc",
+    "url": "https://github.com/kklemon/gpucc",
+    "source": "show-hn",
+    "sourceUrl": "https://news.ycombinator.com/item?id=51079151",
+    "description": "",
+    "descriptionEn": "An experimental fully GPU-based C compiler",
+    "firstSeen": "2026-12-27"
+  },
   "klad-app/klad": {
     "full_name": "klad-app/klad",
     "name": "klad",
@@ -1649,6 +1679,16 @@
     "descriptionEn": "Cage：为 Claude 特化的轻量化虚拟机，彻底杜绝网络泄露。多平台适配，支持多账号管理、远程部署、移动端操控。",
     "firstSeen": "2026-12-07"
   },
+  "LeoBernazzoli/co-op": {
+    "full_name": "LeoBernazzoli/co-op",
+    "name": "co-op",
+    "url": "https://github.com/LeoBernazzoli/co-op",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "Catch the merge conflict before your coding agent writes it. Plugin for teams on Claude Code, Codex and other coding agents, with a small relay your team runs.",
+    "firstSeen": "2026-12-30"
+  },
   "leonickson1/Swiftlet": {
     "full_name": "leonickson1/Swiftlet",
     "name": "Swiftlet",
@@ -1728,6 +1768,16 @@
     "description": "",
     "descriptionEn": "Tell your Mac what to do. An open-source voice and screen agent in Rust that thinks with your Claude or ChatGPT plan, an API key or a model of your own.",
     "firstSeen": "2026-12-22"
+  },
+  "martinezmarta25/jetbrains-rustrover-2024-3": {
+    "full_name": "martinezmarta25/jetbrains-rustrover-2024-3",
+    "name": "jetbrains-rustrover-2024-3",
+    "url": "https://github.com/martinezmarta25/jetbrains-rustrover-2024-3",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "JetBrains RustRover 2024.3 is an IDE for Rust development on Windows. Includes a dedicated debugger, Cargo integration and AI-assisted code completion.",
+    "firstSeen": "2026-12-30"
   },
   "matheusmongarde/zapflow": {
     "full_name": "matheusmongarde/zapflow",
@@ -2028,6 +2078,16 @@
     "description": "",
     "descriptionEn": "JetBrains DataSpell 2024.3; data science IDE for the Windows desktop; Jupyter notebook support, DataFrame inspection and SQL cells. Python and R analysts.",
     "firstSeen": "2026-12-28"
+  },
+  "owl-real1993/bbedit": {
+    "full_name": "owl-real1993/bbedit",
+    "name": "bbedit",
+    "url": "https://github.com/owl-real1993/bbedit",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "Bare Bones Software's Bbedit brings its longstanding text and code editor to Windows, with grep-based multi-file search and a built-in HTML and CSS preview.",
+    "firstSeen": "2026-12-30"
   },
   "oy-ai/konyok": {
     "full_name": "oy-ai/konyok",
@@ -2339,6 +2399,16 @@
     "descriptionEn": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models. By Colin Armstrong.",
     "firstSeen": "2026-12-08"
   },
+  "semyonrodriguez/synchro-arts-vocalign-ultra": {
+    "full_name": "semyonrodriguez/synchro-arts-vocalign-ultra",
+    "name": "synchro-arts-vocalign-ultra",
+    "url": "https://github.com/semyonrodriguez/synchro-arts-vocalign-ultra",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "Synchro Arts Vocalign Ultra; vocal alignment plugin for the Windows desktop; time alignment, pitch correction and multitrack sync. Audio post and music producers.",
+    "firstSeen": "2026-12-30"
+  },
   "serveroshq/panel": {
     "full_name": "serveroshq/panel",
     "name": "panel",
@@ -2498,6 +2568,16 @@
     "description": "面向 AI Agent 工具调用的统一路由与注册聚合层。",
     "descriptionEn": "OpenRouter for agent tools. Join community here: https://discord.gg/6mQYYfFMAn",
     "firstSeen": "2026-12-07"
+  },
+  "syncshort/devart-dbforge-studio-oracle-6": {
+    "full_name": "syncshort/devart-dbforge-studio-oracle-6",
+    "name": "devart-dbforge-studio-oracle-6",
+    "url": "https://github.com/syncshort/devart-dbforge-studio-oracle-6",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "DbForge Studio for Oracle is a database development IDE for Oracle on Windows. Includes PL/SQL editing, schema comparison, and data export.",
+    "firstSeen": "2026-12-30"
   },
   "synvia-corp/Open-Higgsfield": {
     "full_name": "synvia-corp/Open-Higgsfield",
