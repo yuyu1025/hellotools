@@ -769,6 +769,16 @@
     "descriptionEn": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
     "firstSeen": "2026-12-23"
   },
+  "erkamyaman/blood-native": {
+    "full_name": "erkamyaman/blood-native",
+    "name": "blood-native",
+    "url": "https://github.com/erkamyaman/blood-native",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "Build native iOS and Android apps in Blood with Expo. Up to 13× faster than React Native.",
+    "firstSeen": "2026-12-31"
+  },
   "erkamyaman/safe-anything": {
     "full_name": "erkamyaman/safe-anything",
     "name": "safe-anything",
@@ -2918,6 +2928,16 @@
     "description": "面向多人团队的实时协作编程 Agent 调度面板。",
     "descriptionEn": "Multiplayer agent harness for teams",
     "firstSeen": "2026-12-07"
+  },
+  "yetone/alma": {
+    "full_name": "yetone/alma",
+    "name": "alma",
+    "url": "https://github.com/yetone/alma",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+    "firstSeen": "2026-12-31"
   },
   "yungSNAT/reformed-agent": {
     "full_name": "yungSNAT/reformed-agent",
