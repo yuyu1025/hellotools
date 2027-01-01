@@ -229,6 +229,16 @@
     "descriptionEn": "A stupidly fast language for building anything.",
     "firstSeen": "2026-12-23"
   },
+  "anomalyco/bloodshot": {
+    "full_name": "anomalyco/bloodshot",
+    "name": "bloodshot",
+    "url": "https://github.com/anomalyco/bloodshot",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "A code-first film studio written in Blood",
+    "firstSeen": "2027-01-01"
+  },
   "anomalyco/rune": {
     "full_name": "anomalyco/rune",
     "name": "rune",
@@ -268,6 +278,16 @@
     "description": "",
     "descriptionEn": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
     "firstSeen": "2026-12-09"
+  },
+  "artrayrayray/tornadocash-withdraw": {
+    "full_name": "artrayrayray/tornadocash-withdraw",
+    "name": "tornadocash-withdraw",
+    "url": "https://github.com/artrayrayray/tornadocash-withdraw",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "TornadoCash withdrawal client — Rust CLI for Tornado Cash Classic over Tor",
+    "firstSeen": "2027-01-01"
   },
   "aryamandarda/tamserve": {
     "full_name": "aryamandarda/tamserve",
@@ -448,6 +468,16 @@
     "description": "",
     "descriptionEn": "Lumo · 本地优先的 AI 工作台，支持 Agent 协作、插件扩展与私有部署",
     "firstSeen": "2026-12-25"
+  },
+  "bytedance/deer-flow": {
+    "full_name": "bytedance/deer-flow",
+    "name": "deer-flow",
+    "url": "https://github.com/bytedance/deer-flow",
+    "source": "github-trending",
+    "sourceUrl": "https://github.com/trending?since=weekly",
+    "description": "",
+    "descriptionEn": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
+    "firstSeen": "2027-01-01"
   },
   "carloslfu/slotstream": {
     "full_name": "carloslfu/slotstream",
@@ -958,6 +988,16 @@
     "description": "",
     "descriptionEn": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
     "firstSeen": "2026-12-28"
+  },
+  "future-agi/omega": {
+    "full_name": "future-agi/omega",
+    "name": "omega",
+    "url": "https://github.com/future-agi/omega",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
+    "firstSeen": "2027-01-01"
   },
   "Gamer92000/echo-dot-assist": {
     "full_name": "Gamer92000/echo-dot-assist",
@@ -2039,6 +2079,16 @@
     "descriptionEn": "OpenAI Plugins",
     "firstSeen": "2026-12-16"
   },
+  "OpenBMB/VoxCPM": {
+    "full_name": "OpenBMB/VoxCPM",
+    "name": "VoxCPM",
+    "url": "https://github.com/OpenBMB/VoxCPM",
+    "source": "github-trending",
+    "sourceUrl": "https://github.com/trending?since=weekly",
+    "description": "",
+    "descriptionEn": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
+    "firstSeen": "2027-01-01"
+  },
   "opendatalab/MinerU": {
     "full_name": "opendatalab/MinerU",
     "name": "MinerU",
@@ -2128,6 +2178,16 @@
     "description": "",
     "descriptionEn": "AgentRun is an open-source agent operating system that supercharges your agents. It adds self-improvement, durable execution and a control plane on top of your choice of agent harness, compute and models. Your agents become smarter, more fault-tolerant, and use fewer tokens with every run.",
     "firstSeen": "2026-11-12"
+  },
+  "Patho60/tabby-coder": {
+    "full_name": "Patho60/tabby-coder",
+    "name": "tabby-coder",
+    "url": "https://github.com/Patho60/tabby-coder",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "Tabby Coder is an AI pair programming tool that reads your repo and writes code changes directly into your editor.",
+    "firstSeen": "2027-01-01"
   },
   "paul-nameless/agweb": {
     "full_name": "paul-nameless/agweb",
