@@ -1789,6 +1789,16 @@
     "descriptionEn": "让同一想法，长出更多实现方案！鲸挑细选 AgentCompare：在 DSH Desktop/Web 主对话中比较 2–4 版回答、文件与网页；中英双语，同步上下文，保留选择理由并审查采用。Compare 2–4 answers, files or live pages in DSH.",
     "firstSeen": "2026-12-09"
   },
+  "LinhNet1992/runpod-cli": {
+    "full_name": "LinhNet1992/runpod-cli",
+    "name": "runpod-cli",
+    "url": "https://github.com/LinhNet1992/runpod-cli",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "Runpod Cli; command line tool for GPU cloud workloads; pod management, template deployment and volume operations. ML engineers and DevOps teams.",
+    "firstSeen": "2027-01-02"
+  },
   "Lumidarin/agy-capsule": {
     "full_name": "Lumidarin/agy-capsule",
     "name": "agy-capsule",
@@ -1798,6 +1808,16 @@
     "description": "",
     "descriptionEn": "Context usage, model quotas, token breakdowns, and generation metrics — right in your Antigravity composer.",
     "firstSeen": "2026-12-09"
+  },
+  "lusor-ai/phone-cli": {
+    "full_name": "lusor-ai/phone-cli",
+    "name": "phone-cli",
+    "url": "https://github.com/lusor-ai/phone-cli",
+    "source": "github-search",
+    "sourceUrl": null,
+    "description": "",
+    "descriptionEn": "Control real iPhones (iOS 27+, zero Xcode) and Androids from the command line or MCP.",
+    "firstSeen": "2027-01-02"
   },
   "magnitudedev/magnitude": {
     "full_name": "magnitudedev/magnitude",
